@@ -245,7 +245,8 @@ body:has(.reference:not([open])) .toc a[href^="#tab-"] { display:none }
 .product h3 a { text-decoration:none }
 .product h3 a:hover { text-decoration:underline }
 .guide-head h1 span { display:inline-block; max-width:100%; word-break:keep-all }
-a[href^="https://"]::after { content:"↗"; font-size:.88em; margin-left:.25em }
+a[href^="https://soyorica.booth.pm/"]::after,
+a[href^="https://youtu.be/"]::after { content:"↗"; font-size:.88em; margin-left:.25em }
 #results h3 { margin:16px 0 4px }
 .faq-links { display:flex; flex-wrap:wrap; gap:4px 20px; margin:16px 0 }
 .faq-links a { display:inline-flex; align-items:center; min-height:44px; font-weight:600; text-decoration:underline }

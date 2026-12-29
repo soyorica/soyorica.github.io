@@ -110,7 +110,7 @@ function setupCatalogue() {
       version.hidden = i !== index;
       buttons[i].setAttribute("aria-pressed", String(i === index));
     });
-    graphTitle.href = versions[index].querySelector("a").href;
+    graphTitle.setAttribute("href", versions[index].querySelector("a").getAttribute("href"));
     graphTitle.setAttribute("aria-label", versions[index].dataset.name + text(" の使い方"," usage"));
     const state = new URLSearchParams({edition: index === 1 ? "lite" : "full"});
     if (input.value) state.set("q", input.value);
