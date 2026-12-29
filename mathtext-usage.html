@@ -1,62 +1,28 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MathText の使い方 | Soyorica</title>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script src="assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="メインメニュー">
-          <a href="index.html">トップ</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">利用にあたって</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="mathtext-usage.html" lang="ja" aria-current="true">日本語</a>
-          <span>/</span>
-          <a href="en/mathtext-usage.html" lang="en" data-language-switch>EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="このページの内容">
-          <p>このページの内容</p>
-          <ul>
-            <li>
-              <a href="#mathtext-first">基本的な使い方</a>
-            </li>
-            <li>
-              <a href="#mathtext-examples">数式の入力例</a>
-            </li>
-            <li>
-              <a href="#animation-settings">アニメーションの設定</a>
-            </li>
-            <li>
-              <a href="#related">関連ページ</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="この製品のページ">
-          <a href="mathtext-install.html">インストール</a>
-          <a href="mathtext-usage.html" aria-current="page">使い方</a>
-          <a href="mathtext-faq.html">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="mathtext">MathText の使い方</h1>
-        <p>LaTeX 形式の数式記法を使って、数式を映像内に表示するジェネレーターです。LaTeX のすべての機能に対応するものではありません。</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MathText の使い方 | Soyorica</title>
+  <meta name="description" content="LaTeX 形式の数式記法を使って、数式を映像内に表示するジェネレーターです。LaTeX のすべての機能に対応するものではありません。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="mathtext-usage.html" lang="ja" aria-current="true">日本語</a><a href="en/mathtext-usage.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="mathtext"><span>MathText</span> <span>の使い方</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="mathtext-usage.html" aria-current="page">使い方</a><a href="mathtext-install.html">インストール</a><a href="mathtext-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#mathtext-first">基本的な使い方</a><a href="#mathtext-examples">数式の入力例</a><a href="#parameters">パラメータ一覧</a><a href="#related">関連ページ</a></nav></details></aside>
+    <article>
+      <p>LaTeX 形式の数式記法を使って、数式を映像内に表示するジェネレーターです。LaTeX のすべての機能に対応するものではありません。</p>
         <h2 id="mathtext-first">基本的な使い方</h2>
         <ol>
           <li>
@@ -77,11 +43,7 @@
             <code>Appearance</code>
             の <code>Base Color</code> で基本の色を調整します。
           </li>
-          <li>
-            <code>Write Animation</code>
-            の<code>WriteProgress</code>を使用して、登場アニメーションを追加することができます。
-          </li>
-          <li>
+          <li><code>Animation</code> の <code>Write</code> に 0 → 1 のキーフレームを設定すると、数式が順に現れます。</li><li>
             Fusion では <code>Shift + Space</code> で <code>MathText</code> を追加します。単独出力は <code>MediaOut</code> へ、映像に重ねる場合は <code>Merge</code> へ接続します。
           </li>
         </ol>
@@ -136,36 +98,22 @@
             数式が表示されない場合は、括弧の対応やコマンドの綴りを確認し、短い式で試してください。また、画面に表示されるエラーメッセージを確認してください。
           </li>
         </ul>
-        <h2 id="animation-settings">アニメーションの設定</h2>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">設定</th>
-                <th scope="col">内容</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Write</td>
-                <td>登場アニメーションの進行度</td>
-              </tr>
-              <tr>
-                <td>Erase</td>
-                <td>退場アニメーションの進行度</td>
-              </tr>
-              <tr>
-                <td>Charactor Lag</td>
-                <td>各文字のアニメーション開始時点をどの程度重ねるか</td>
-              </tr>
-              <tr>
-                <td>Outline width</td>
-                <td>アニメーションの際の線の太さ。アニメーション終了後に表示される文字の線の太さには影響しない</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <h2 id="related">関連ページ</h2>
+        <details class="reference"><summary><h2 id="parameters">パラメータ一覧</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="パラメータ名や説明で絞り込む" placeholder="パラメータ名や説明で絞り込む"></label><span role="status"></span></div><p>インスペクタの表示名で探せます。選んだモードやオンにした機能によって、表示される項目が変わります。</p><details class="param-section"><summary><h3 id="param-math">Math</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-math-formula" data-group="Math"><dt>Formula</dt><dd>表示する数式を入力します。分数なら \frac{1}{2} のように記述します。</dd></div>
+<div id="param-math-size" data-group="Math"><dt>Size</dt><dd>分数や添字を含む数式全体の大きさを調整します。</dd></div>
+<div id="param-math-position-x" data-group="Math"><dt>Position X</dt><dd>式の中心の横位置です。0.5 で中央、値を上げると右へ移動します。</dd></div>
+<div id="param-math-position-y" data-group="Math"><dt>Position Y</dt><dd>式の中心の縦位置です。0.5 で中央、値を上げると上へ移動します。</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="param-appearance">Appearance</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-appearance-base-color" data-group="Appearance"><dt>Base Color</dt><dd>色を指定していない文字や記号の基本色です。</dd></div>
+<div id="param-appearance-color-1-4" data-group="Appearance"><dt>Color 1–4</dt><dd>部分的に使う4色を登録します。例として {\color{2}x} の x には Color 2 が適用されます。</dd></div>
+<div id="param-appearance-red-green-blue" data-group="Appearance"><dt>Red / Green / Blue</dt><dd>選んだ色の赤・緑・青の各成分を調整します。</dd></div>
+<div id="param-appearance-alpha" data-group="Appearance"><dt>Alpha</dt><dd>選んだ色の不透明度です。0 で透明、1 で不透明になります。</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="animation-settings">Animation</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="animation-settings-write" data-group="Animation"><dt>Write</dt><dd>文字を描く進み具合です。開始時を 0、終了時を 1 にしてキーフレームを打つと、式が現れます。</dd></div>
+<div id="animation-settings-erase" data-group="Animation"><dt>Erase</dt><dd>消す進み具合です。Write を 1 にしたまま 0 から 1 に動かすと、式が消えます。</dd></div>
+<div id="animation-settings-character-lag" data-group="Animation"><dt>Character Lag</dt><dd>隣の文字が動き始めるまでの間隔です。0 で一斉に、1 で順番に動きます。</dd></div>
+<div id="animation-settings-outline-width" data-group="Animation"><dt>Outline Width</dt><dd>書き出し・消去中の輪郭線の太さです。完成した文字の太さは変わりません。</dd></div>
+</dl></section></details></details><h2 id="related">関連ページ</h2>
         <ul>
           <li>
             <a href="mathtext-install.html">MathText のインストール</a>
@@ -174,17 +122,12 @@
             <a href="mathtext-faq.html">MathText のFAQ</a>
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">お問い合わせ</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
 </html>

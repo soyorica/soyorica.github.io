@@ -1,62 +1,28 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MathText Usage | Soyorica</title>
-    <link rel="stylesheet" href="../assets/style.css">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <script src="../assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">Using Our Products</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="../mathtext-usage.html" lang="ja" data-language-switch>日本語</a>
-          <span>/</span>
-          <a href="mathtext-usage.html" lang="en" aria-current="true">EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="On this page">
-          <p>On this page</p>
-          <ul>
-            <li>
-              <a href="#mathtext-first">Basic usage</a>
-            </li>
-            <li>
-              <a href="#mathtext-examples">Formula examples</a>
-            </li>
-            <li>
-              <a href="#animation-settings">Animation settings</a>
-            </li>
-            <li>
-              <a href="#related">Related pages</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="Product pages">
-          <a href="mathtext-install.html">Installation</a>
-          <a href="mathtext-usage.html" aria-current="page">Usage</a>
-          <a href="mathtext-faq.html">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="mathtext">MathText Usage</h1>
-        <p>A generator for displaying equations using LaTeX-style notation. It does not implement all LaTeX features.</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MathText Usage | Soyorica</title>
+  <meta name="description" content="A generator for displaying equations using LaTeX-style notation. It does not implement all LaTeX features.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../mathtext-usage.html" lang="ja" data-language-switch>日本語</a><a href="mathtext-usage.html" lang="en" aria-current="true">EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="mathtext"><span>MathText</span> <span>Usage</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="mathtext-usage.html" aria-current="page">Usage</a><a href="mathtext-install.html">Install</a><a href="mathtext-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#mathtext-first">Basic usage</a><a href="#mathtext-examples">Formula examples</a><a href="#parameters">Parameters</a><a href="#related">Related pages</a></nav></details></aside>
+    <article>
+      <p>A generator for displaying equations using LaTeX-style notation. It does not implement all LaTeX features.</p>
         <h2 id="mathtext-first">Basic usage</h2>
         <ol>
           <li>
@@ -66,7 +32,7 @@
             On the Edit page, drag <code>MathText</code> from Effects → Titles onto a track above your footage.
           </li>
           <li>
-            Enter an expression in the Inspector&#x27;s <code>Formula</code> field, for example <code>\frac{1}{2}</code>.
+            Enter an expression in the Inspector's <code>Formula</code> field, for example <code>\frac{1}{2}</code>.
           </li>
           <li>
             Adjust <code>Size</code>, then use <code>Position X</code> / <code>Position Y</code> to place the equation.
@@ -74,10 +40,7 @@
           <li>
             Set the main color with <code>Base Color</code> under <code>Appearance</code>.
           </li>
-          <li>
-            Use <code>WriteProgress</code> under <code>Write Animation</code> to add an entrance animation.
-          </li>
-          <li>
+          <li>Under <code>Animation</code>, keyframe <code>Write</code> from 0 to 1 to reveal the equation.</li><li>
             In Fusion, add <code>MathText</code> using <code>Shift + Space</code>. Connect it to <code>MediaOut</code> for standalone output, or to <code>Merge</code> to composite it over footage.
           </li>
         </ol>
@@ -132,36 +95,22 @@
             If an expression does not appear, check matching braces and command spelling, then try a shorter expression. Also check the error message displayed on screen.
           </li>
         </ul>
-        <h2 id="animation-settings">Animation settings</h2>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Table (scroll horizontally)">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Setting</th>
-                <th scope="col">Purpose</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Write</td>
-                <td>Progress of the entrance animation</td>
-              </tr>
-              <tr>
-                <td>Erase</td>
-                <td>Progress of the exit animation</td>
-              </tr>
-              <tr>
-                <td>Charactor Lag</td>
-                <td>How much the animation start times of individual characters overlap</td>
-              </tr>
-              <tr>
-                <td>Outline width</td>
-                <td>Line width during the animation; does not affect the line width of the characters displayed after the animation ends</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <h2 id="related">Related pages</h2>
+        <details class="reference"><summary><h2 id="parameters">Parameters</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="Filter by name or description" placeholder="Filter by name or description"></label><span role="status"></span></div><p>Look up controls by their Inspector labels. Some controls appear only in certain modes or when a feature is enabled.</p><details class="param-section"><summary><h3 id="param-math">Math</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-math-formula" data-group="Math"><dt>Formula</dt><dd>Enter a formula such as \frac{1}{2} for a fraction.</dd></div>
+<div id="param-math-size" data-group="Math"><dt>Size</dt><dd>Scale the entire expression, including fractions and subscripts.</dd></div>
+<div id="param-math-position-x" data-group="Math"><dt>Position X</dt><dd>Set the horizontal center. Start at 0.5 and increase to move right.</dd></div>
+<div id="param-math-position-y" data-group="Math"><dt>Position Y</dt><dd>Set the vertical center. Start at 0.5 and increase to move up.</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="param-appearance">Appearance</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-appearance-base-color" data-group="Appearance"><dt>Base Color</dt><dd>Set the default color for symbols with no explicit color.</dd></div>
+<div id="param-appearance-color-1-4" data-group="Appearance"><dt>Color 1–4</dt><dd>Choose four reusable colors. In {\color{2}x}, the x uses Color 2.</dd></div>
+<div id="param-appearance-red-green-blue" data-group="Appearance"><dt>Red / Green / Blue</dt><dd>Adjust the red, green and blue components of the selected color.</dd></div>
+<div id="param-appearance-alpha" data-group="Appearance"><dt>Alpha</dt><dd>Set opacity for that color, from transparent at 0 to opaque at 1.</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="animation-settings">Animation</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="animation-settings-write" data-group="Animation"><dt>Write</dt><dd>Keyframe from 0 to 1 to draw the equation on screen.</dd></div>
+<div id="animation-settings-erase" data-group="Animation"><dt>Erase</dt><dd>Keep Write at 1 and animate Erase from 0 to 1 to remove the equation.</dd></div>
+<div id="animation-settings-character-lag" data-group="Animation"><dt>Character Lag</dt><dd>Stagger the characters. At 0 they animate together, at 1 they animate one at a time.</dd></div>
+<div id="animation-settings-outline-width" data-group="Animation"><dt>Outline Width</dt><dd>Adjust the outline during drawing or erasing. Finished glyphs keep their original weight.</dd></div>
+</dl></section></details></details><h2 id="related">Related pages</h2>
         <ul>
           <li>
             <a href="mathtext-install.html">MathText installation</a>
@@ -170,17 +119,12 @@
             <a href="mathtext-faq.html">MathText FAQ</a>
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">Contact</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
 </html>

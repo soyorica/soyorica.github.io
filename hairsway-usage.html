@@ -1,62 +1,28 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>HairSway の使い方 | Soyorica</title>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script src="assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="メインメニュー">
-          <a href="index.html">トップ</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">利用にあたって</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="hairsway-usage.html" lang="ja" aria-current="true">日本語</a>
-          <span>/</span>
-          <a href="en/hairsway-usage.html" lang="en" data-language-switch>EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="このページの内容">
-          <p>このページの内容</p>
-          <ul>
-            <li>
-              <a href="#hairsway-first">基本的な使い方</a>
-            </li>
-            <li>
-              <a href="#hairsway-settings">揺れの設定</a>
-            </li>
-            <li>
-              <a href="#hairsway-protection">顔や背景を保護する</a>
-            </li>
-            <li>
-              <a href="#related">関連ページ</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="この製品のページ">
-          <a href="hairsway-install.html">インストール</a>
-          <a href="hairsway-usage.html" aria-current="page">使い方</a>
-          <a href="hairsway-faq.html">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="hairsway">HairSway の使い方</h1>
-        <p>髪・衣服・紐などにピンを配置して、自然な揺れを加えるエフェクトです。最大8グループ、各グループ2〜6個のピンを使えます。</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HairSway の使い方 | Soyorica</title>
+  <meta name="description" content="髪・衣服・紐などにピンを配置して、自然な揺れを加えるエフェクトです。最大8グループ、各グループ2〜6個のピンを使えます。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="hairsway-usage.html" lang="ja" aria-current="true">日本語</a><a href="en/hairsway-usage.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="hairsway"><span>HairSway</span> <span>の使い方</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="hairsway-usage.html" aria-current="page">使い方</a><a href="hairsway-install.html">インストール</a><a href="hairsway-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#hairsway-first">基本的な使い方</a><a href="#hairsway-protection">顔や背景を保護する</a><a href="#parameters">パラメータ一覧</a><a href="#related">関連ページ</a></nav></details></aside>
+    <article>
+      <p>髪・衣服・紐などにピンを配置して、自然な揺れを加えるエフェクトです。最大8グループ、各グループ2〜6個のピンを使えます。</p>
         <h2 id="hairsway-first">基本的な使い方</h2>
         <ol>
           <li>
@@ -64,7 +30,7 @@
             に従って HairSwayをインストールします。
           </li>
           <li>
-            Fusionクリップを作成し、Fusionページへ移動します。
+            Fusionクリップを作成し、Fusion ページへ移動します。
           </li>
           <li>
             動かしたい画像を取り込みます。この際、動かしたい部分とそれ以外の部分で別のノードとなるようにしてください。
@@ -81,59 +47,14 @@
             と <code>Speed</code> を調整し、タイムラインを再生して揺れを確認します。
           </li>
           <li>
-            別の毛束も揺らす場合は、<code>Sway2</code>以降の <code>Enable Sway</code> を有効にしてピンを配置します。
+            別の毛束も揺らす場合は、<code>Sway 2</code>以降の <code>Enable Sway</code> を有効にしてピンを配置します。
           </li>
         </ol>
-        <h2 id="hairsway-settings">揺れの設定</h2>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">設定</th>
-                <th scope="col">内容</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Enable / Mix</td>
-                <td>エフェクト全体の有効・無効と適用率</td>
-              </tr>
-              <tr>
-                <td>Master Amount / Speed</td>
-                <td>全グループの揺れ幅・速度を一括調整</td>
-              </tr>
-              <tr>
-                <td>Frame Rate / Start Frame</td>
-                <td>動きの基準フレームレートと開始フレーム</td>
-              </tr>
-              <tr>
-                <td>Pin Count / Root Pin / Tip Pin</td>
-                <td>ピンの数と根元・毛先の配置</td>
-              </tr>
-              <tr>
-                <td>Sway Distance</td>
-                <td>揺れの振り幅</td>
-              </tr>
-              <tr>
-                <td>Influence Radius / Edge Feather</td>
-                <td>変形の影響範囲と境界のぼかし</td>
-              </tr>
-              <tr>
-                <td>Speed / Phase / Lag</td>
-                <td>速度・位相・先端へ向かう遅れ</td>
-              </tr>
-              <tr>
-                <td>Root Lock / Root Protection</td>
-                <td>根元付近の固定・保護</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
         <h2 id="hairsway-protection">顔や背景を保護する</h2>
         <ul>
           <li>
             <code>Protection</code>
-            タブの <code>Anchor 1〜4</code> を使い、動かしたくない顔や背景などを保護します。
+            タブの <code>Protection Pin 1〜4</code> を使い、動かしたくない顔や背景などを保護します。
           </li>
           <li>
             根元が動きすぎる場合は <code>Root Lock</code> / <code>Root Protection</code> を調整します。
@@ -142,7 +63,38 @@
             動作が重い場合は、不要なグループを無効にし、<code>Influence Radius</code> を必要な範囲に絞ります。
           </li>
         </ul>
-        <h2 id="related">関連ページ</h2>
+        <details class="reference"><summary><h2 id="parameters">パラメータ一覧</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="パラメータ名や説明で絞り込む" placeholder="パラメータ名や説明で絞り込む"></label><span role="status"></span></div><p>インスペクタの表示名で探せます。選んだモードやオンにした機能によって、表示される項目が変わります。</p><details class="param-section"><summary><h3 id="hairsway-settings">Sway</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="hairsway-settings-enable" data-group="Sway"><dt>Enable</dt><dd>すべての揺れを一括でオン・オフします。</dd></div>
+<div id="hairsway-settings-mix" data-group="Sway"><dt>Mix</dt><dd>変形の適用量です。0 で元の絵、1 で設定した揺れをそのまま反映します。</dd></div>
+<div id="hairsway-settings-master-amount" data-group="Sway"><dt>Master Amount</dt><dd>全グループの揺れ幅に掛ける倍率です。</dd></div>
+<div id="hairsway-settings-master-speed" data-group="Sway"><dt>Master Speed</dt><dd>全グループの揺れる速さに掛ける倍率です。</dd></div>
+<div id="hairsway-settings-frame-rate" data-group="Sway"><dt>Frame Rate</dt><dd>フレーム数を秒に換算する基準です。タイムラインの fps に合わせます。</dd></div>
+<div id="hairsway-settings-start-frame" data-group="Sway"><dt>Start Frame</dt><dd>全グループ共通の開始フレームです。</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="param-sway-1-8">Sway 1–8</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-sway-1-8-enable-sway-1-8" data-group="Sway 1–8"><dt>Enable Sway 1–8</dt><dd>このグループだけ揺れを有効にします。複数の毛束を別々に動かせます。</dd></div>
+<div id="param-sway-1-8-show-pins-in-viewer" data-group="Sway 1–8"><dt>Show Pins in Viewer</dt><dd>位置を調整するピンをビューアに表示します。非表示にしても揺れは続きます。</dd></div>
+<div id="param-sway-1-8-pin-count" data-group="Sway 1–8"><dt>Pin Count</dt><dd>根元を含むピンの数を 2〜6 個から選びます。曲がりが多い部分では増やします。</dd></div>
+<div id="param-sway-1-8-root-pin-fixed" data-group="Sway 1–8"><dt>Root Pin (fixed)</dt><dd>動かさない根元に置きます。</dd></div>
+<div id="param-sway-1-8-pin-2-5" data-group="Sway 1–8"><dt>Pin 2–5</dt><dd>毛束の形に沿って順に置きます。有効な最後のピンが先端です。</dd></div>
+<div id="param-sway-1-8-tip-pin" data-group="Sway 1–8"><dt>Tip Pin</dt><dd>6 個使う場合の先端です。毛先など最も大きく揺らす場所に置きます。</dd></div>
+<div id="param-sway-1-8-sway-distance-px" data-group="Sway 1–8"><dt>Sway Distance (px)</dt><dd>先端が左右に揺れる幅をピクセルで調整します。</dd></div>
+<div id="param-sway-1-8-influence-radius-px" data-group="Sway 1–8"><dt>Influence Radius (px)</dt><dd>ピンを結ぶ線からどこまで変形するかを決めます。隣の毛束が動くときは小さくします。</dd></div>
+<div id="param-sway-1-8-edge-feather" data-group="Sway 1–8"><dt>Edge Feather</dt><dd>値を上げると影響範囲の端で変形が緩やかに弱まります。</dd></div>
+<div id="param-sway-1-8-speed-cycles-sec" data-group="Sway 1–8"><dt>Speed (cycles/sec)</dt><dd>1 秒間に往復する回数です。</dd></div>
+<div id="param-sway-1-8-phase-degrees" data-group="Sway 1–8"><dt>Phase (degrees)</dt><dd>揺れ始めの位置を角度でずらします。180° ずらすと逆向きに揺れます。</dd></div>
+<div id="param-sway-1-8-tip-lag-degrees" data-group="Sway 1–8"><dt>Tip Lag (degrees)</dt><dd>根元に対する先端の揺れの遅れです。負の値で先端が先行します。</dd></div>
+<div id="param-sway-1-8-roundness" data-group="Sway 1–8"><dt>Roundness</dt><dd>揺れるときに先端を根元側へ引き込み、軌道に丸みを付けます。</dd></div>
+<div id="param-sway-1-8-decay-per-sec" data-group="Sway 1–8"><dt>Decay (per sec)</dt><dd>時間とともに揺れを弱めます。0 なら同じ振れ幅が続きます。</dd></div>
+<div id="param-sway-1-8-start-offset-frames" data-group="Sway 1–8"><dt>Start Offset (frames)</dt><dd>このグループの開始を Start Frame からずらします。正の値で遅く始まります。</dd></div>
+<div id="param-sway-1-8-root-lock" data-group="Sway 1–8"><dt>Root Lock</dt><dd>根元側の固定する区間を、毛束の長さに対する割合で指定します。</dd></div>
+<div id="param-sway-1-8-root-protection-px" data-group="Sway 1–8"><dt>Root Protection (px)</dt><dd>根元の周囲を円形に保護します。生え際が動くときは広げます。</dd></div>
+</dl></section></details><details class="param-section"><summary><h3 id="param-protection-protection-pin-1-4">Protection · Protection Pin 1–4</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><dl>
+<div id="param-protection-protection-pin-1-4-enable-protection" data-group="Protection · Protection Pin 1–4"><dt>Enable Protection</dt><dd>このピンによる保護を有効にします。</dd></div>
+<div id="param-protection-protection-pin-1-4-show-pin-in-viewer" data-group="Protection · Protection Pin 1–4"><dt>Show Pin in Viewer</dt><dd>保護ピンをビューアに表示し、ドラッグできるようにします。</dd></div>
+<div id="param-protection-protection-pin-1-4-protection-pin" data-group="Protection · Protection Pin 1–4"><dt>Protection Pin</dt><dd>顔や背景など、固定したい範囲の中心に置きます。</dd></div>
+<div id="param-protection-protection-pin-1-4-protection-radius-px" data-group="Protection · Protection Pin 1–4"><dt>Protection Radius (px)</dt><dd>保護する円の半径をピクセルで指定します。</dd></div>
+<div id="param-protection-protection-pin-1-4-edge-feather" data-group="Protection · Protection Pin 1–4"><dt>Edge Feather</dt><dd>保護する部分と揺れる部分の境界をなじませます。</dd></div>
+</dl></section></details></details><h2 id="related">関連ページ</h2>
         <ul>
           <li>
             <a href="hairsway-install.html">HairSway のインストール</a>
@@ -151,21 +103,16 @@
             <a href="hairsway-faq.html">HairSway のFAQ</a>
           </li>
           <li>
-            <a href="https://youtu.be/bD9DmsSuRzk?si=TjY4VFAWozVMDG2o">イラストの髪を自動で揺らす方法｜Davinci resolve</a>
-            （Youtubeへ遷移します）
+            <a href="https://youtu.be/bD9DmsSuRzk?si=TjY4VFAWozVMDG2o">イラストの髪を自動で揺らす方法｜DaVinci Resolve</a>
+
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">お問い合わせ</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
 </html>

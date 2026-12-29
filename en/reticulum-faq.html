@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum FAQ | Soyorica</title>
+  <meta name="description" content="Reticulum FAQ Frequently asked questions.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../reticulum-faq.html" lang="ja" data-language-switch>日本語</a><a href="reticulum-faq.html" lang="en" aria-current="true">EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="reticulum-usage.html">Usage</a><a href="reticulum-install.html">Install</a><a href="reticulum-faq.html" aria-current="page">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Installation questions</a><a href="#product">Product questions</a><a href="#support">Contact</a></nav></details></aside>
+    <article>
+      <h2 id="installation">Installation questions</h2>
+<details class="question"><summary><h3 id="bat-error">I cannot run install.bat.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>If it says <code>DaVinci Resolve is currently running.</code>, close DaVinci Resolve and run it again.</li>
+  <li>Otherwise, follow the <a href="reticulum-install.html#manual-installation">manual installation</a> steps.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="missing-plugin">The plugin does not appear after installation.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>Extract the entire ZIP, run <code>install.bat</code> from the extracted folder, then restart DaVinci Resolve.</p><ol><li>On the Edit page, press <code>Shift + Space</code> and search for <code>Reticulum</code>.</li><li>If you cannot find it, switch to the Fusion page, press <code>Shift + Space</code> and search for <code>Reticulum</code> again.</li></ol><p><strong>If it appears in Fusion</strong><br>Check that both <code>Reticulum.setting</code> and <code>Reticulum.png</code> are in this Generators folder.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>Copy</button>
+  <span class="copy-status" role="status"></span>
+</div><p><strong>If it is missing in Fusion too</strong><br>Check that <code>reticulum.fuse</code> is in this folder.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
+  <span class="copy-status" role="status"></span>
+</div><p>If a file is missing, close DaVinci Resolve, copy the missing file from the extracted package, then restart DaVinci Resolve.</p></div></details><details class="question"><summary><h3 id="platforms">Does it work on Mac / Linux?</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Reticulum supports Windows. It has not been tested on other systems.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="updates">How do I update or uninstall it?</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul><li>Close DaVinci Resolve. Run the new install.bat to update or the supplied uninstall.bat to remove Reticulum.</li><li>For manual removal, see the <a href="reticulum-install.html#manual-installation">installation folders</a> and remove only reticulum.fuse, Reticulum.setting and Reticulum.png.</li></ul></div></details><h2 id="product">Product questions</h2>
+<details class="question"><summary><h3 id="free-version">Does it work with the free version of DaVinci Resolve?</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Yes. It has been tested with the free version.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="nothing-shown">Nothing appears.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Nothing is drawn if <code>Shape</code> is <code>Image / Logo</code> with no image connected, or <code>OBJ File</code> with no file selected.</li>
+  <li>If you are using <code>Reveal</code>, move the playhead past its start frame.</li>
+  <li>If you are using <code>Camera3D Node</code>, check that the camera faces the shape. A <code>Camera3D</code> starts at the origin, so raise its <code>Translation Z</code> to pull it back.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="logo-shape">My logo or text doesn't take shape.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>On the Edit page, set Shape to Image / Logo and choose a file under Image File (PNG).</li><li><code>Logo Assemble</code> takes 48 frames from frame 0 to take shape. Check at frame 48 or later.</li>
+  <li>For fine text, raise <code>Point Count</code> and <code>Edge Emphasis</code>.</li>
+  <li>For images without transparency, set <code>Use Channel</code> to <code>Luminance</code>.</li>
+  <li>Other looks change <code>Shape</code> too, so the connected image stops being used. Set <code>Shape</code> back to <code>Image / Logo</code> to use it.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="obj-count"><code>Point Count</code> has no effect on my OBJ.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>With <code>Model Vertices</code>, the model sets the point count, so <code>Point Count</code> is hidden. Set <code>Points From</code> to <code>Surface Samples</code> to change it.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="facet-holes">My facets have holes.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>Cloud</code>, <code>Sphere Volume</code>, <code>Galaxy</code>, images and <code>Surface Samples</code> have no surface, so their facets are sparse. For facets with no holes, use shapes like <code>Sphere Surface</code> or <code>Torus</code>.</li>
+  <li>If you lowered <code>Facet Limit</code>, facets over the limit are left out.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="camera-follow">It doesn't follow my Camera3D.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Check that <code>Camera</code> is set to <code>Camera3D Node</code>, and that <code>Linked to</code> appears after you click <code>Link</code>.</li>
+  <li>Check that <code>Camera3D Name</code> matches the node's actual name. Click <code>Link</code> again after renaming it.</li>
+  <li>Movement from parent nodes isn't followed. Put the movement on the <code>Camera3D</code> itself.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="depth-merge">It doesn't go behind my 3D objects.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Check all three of these: <code>Z</code> under <code>Output Channels</code> on <code>Renderer3D</code>, <code>Output Depth (Z)</code> in Reticulum, and <code>Perform Depth Merge</code> on <code>Merge</code>.</li>
+  <li>Check that Reticulum is connected to <code>Foreground</code> and <code>Renderer3D</code> to <code>Background</code> on the <code>Merge</code>.</li>
+  <li>Check that Reticulum and <code>Renderer3D</code> use the same <code>Camera3D</code>.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="performance">Performance is slow.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Try the steps in <a href="reticulum-usage.html#performance">If rendering is slow</a>.</li>
+  <li>Turn on <code>Print Stats to Console</code> under <code>Advanced</code> to see processing times in the Console.</li>
+  <li>If your whole PC becomes unresponsive, stop playing or scrubbing and lower <code>Point Count</code>.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="gpu-message">It says <code>GPU rendering failed</code>.</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>GPU rendering failed, so Reticulum is rendering on the CPU. You still get an image, but much more slowly.</li>
+  <li>Update your GPU driver and restart DaVinci Resolve.</li>
+  <li>If that doesn't help, <a href="#support">contact us</a> with the Console message.</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="commercial">Can I use what I make commercially?</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>Yes. See <a href="terms.html">Using Our Products</a> for details.</li>
+</ul>
+</div></details><h2 id="support">Contact</h2>
+<ul>
+  <li>Email: <a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a></li>
+  <li>When asking about a product, please include the product name and your Windows and DaVinci Resolve versions.</li>
+  <li>For problems, the steps that cause it, any Console message and a screenshot without personal information all help.</li>
+</ul>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
+</html>

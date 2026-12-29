@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum FAQ | Soyorica</title>
+  <meta name="description" content="Reticulum FAQ よくある質問と回答。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="reticulum-faq.html" lang="ja" aria-current="true">日本語</a><a href="en/reticulum-faq.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="reticulum-usage.html">使い方</a><a href="reticulum-install.html">インストール</a><a href="reticulum-faq.html" aria-current="page">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#installation">インストールについて</a><a href="#product">製品について</a><a href="#support">お問い合わせ</a></nav></details></aside>
+    <article>
+      <h2 id="installation">インストールについて</h2>
+<details class="question"><summary><h3 id="bat-error">install.batを実行できません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>DaVinci Resolve is currently running.</code> と表示された場合は、DaVinci Resolve を終了してからもう一度実行してください。</li>
+  <li>それ以外の場合は、<a href="reticulum-install.html#manual-installation">手動インストール</a>の手順に従ってください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="missing-plugin">インストールしてもプラグインが表示されません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>ZIP をすべて展開し、展開したフォルダの <code>install.bat</code> を実行してから、DaVinci Resolve を再起動してください。</p><ol><li>エディットページで <code>Shift + Space</code> を押し、<code>Reticulum</code> を検索します。</li><li>見つからない場合は、Fusion ページでも <code>Shift + Space</code> を押し、<code>Reticulum</code> を検索します。</li></ol><p><strong>Fusion で見つかった場合</strong><br><code>Reticulum.setting</code> と <code>Reticulum.png</code> が、次の「ジェネレーター」用フォルダにあるか確認してください。</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>コピー</button>
+  <span class="copy-status" role="status"></span>
+</div><p><strong>Fusion でも見つからない場合</strong><br>次のフォルダに <code>reticulum.fuse</code> があるか確認してください。</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>コピー</button>
+  <span class="copy-status" role="status"></span>
+</div><p>ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。</p></div></details><details class="question"><summary><h3 id="platforms">Mac / Linux で使えますか？</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>対応OSはWindowsです。Windows以外での動作は確認していません。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="updates">更新・アンインストールはどうしますか？</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul><li>DaVinci Resolve を終了し、更新時は新版の <code>install.bat</code>、削除時は同梱の <code>uninstall.bat</code> を実行します。</li><li>手動で削除する場合は、<a href="reticulum-install.html#manual-installation">コピー先</a>から reticulum.fuse、Reticulum.setting、Reticulum.png のみを削除します。</li></ul></div></details><h2 id="product">製品について</h2>
+<details class="question"><summary><h3 id="free-version">DaVinci Resolve の無料版で使えますか？</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>はい。無料版で動作を確認しています。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="nothing-shown">何も表示されません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>Shape</code> が <code>Image / Logo</code> なのに画像がつながっていない、または <code>OBJ File</code> なのにファイルを選んでいない場合は、何も描かれません。</li>
+  <li><code>Reveal</code> を使っているときは、再生ヘッドを開始フレームより後ろに動かしてください。</li>
+  <li><code>Camera3D Node</code> を使っているときは、カメラが形の方を向いているか確認してください。<code>Camera3D</code> の初期位置は原点なので、<code>Translation Z</code> を上げて手前に引きます。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="logo-shape">ロゴやテキストの形になりません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>エディットページでは Shape を Image / Logo にして Image File (PNG) に画像を指定します。</li><li><code>Logo Assemble</code> は0フレーム目から48フレームかけて形になります。再生ヘッドを48フレーム以降に動かして確認してください。</li>
+  <li>文字が細かいときは <code>Point Count</code> と <code>Edge Emphasis</code> を上げてください。</li>
+  <li>透過のない画像は、<code>Use Channel</code> を <code>Luminance</code> にしてください。</li>
+  <li>他のルックを押すと <code>Shape</code> も切り替わり、接続した画像は使われなくなります。画像を使うには <code>Shape</code> を <code>Image / Logo</code> に戻してください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="obj-count">OBJで <code>Point Count</code> を変えても変わりません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>Model Vertices</code> では点の数がモデルで決まるので、<code>Point Count</code> は表示されません。<code>Points From</code> を <code>Surface Samples</code> にすると変更できます。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="facet-holes">面に穴が開きます。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>Cloud</code>、<code>Sphere Volume</code>、<code>Galaxy</code>、画像、<code>Surface Samples</code> は表面を持たない点の集まりなので、面はまばらになります。穴のない面には <code>Sphere Surface</code> や <code>Torus</code> などを使ってください。</li>
+  <li><code>Facet Limit</code> を下げていると、上限を超えた分の面が欠けます。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="camera-follow">Camera3D に追従しません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><code>Camera</code> が <code>Camera3D Node</code> になっていて、<code>Link</code> を押した後に <code>Linked to</code> の表示が出ているか確認してください。</li>
+  <li><code>Camera3D Name</code> が実際のノード名と一致しているか確認してください。ノード名を変えたら <code>Link</code> を押し直します。</li>
+  <li>親ノードの動きは反映されません。動きは <code>Camera3D</code> 自身に持たせてください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="depth-merge">3Dオブジェクトの奥に隠れません。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>次の3つをすべて確認してください。<code>Renderer3D</code> の <code>Output Channels</code> の <code>Z</code>、Reticulumの <code>Output Depth (Z)</code>、<code>Merge</code> の <code>Perform Depth Merge</code>。</li>
+  <li><code>Merge</code> の <code>Foreground</code> がReticulum、<code>Background</code> が <code>Renderer3D</code> になっているか確認してください。</li>
+  <li>Reticulumと <code>Renderer3D</code> が同じ <code>Camera3D</code> を使っているか確認してください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="performance">動作が重くなります。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li><a href="reticulum-usage.html#performance">動作が重いとき</a>の手順を試してください。</li>
+  <li><code>Advanced</code> の <code>Print Stats to Console</code> をオンにすると、処理時間をConsoleで確認できます。</li>
+  <li>PC全体の反応が悪くなったときは、再生やスクラブを止めて <code>Point Count</code> を下げてください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="gpu-message"><code>GPU rendering failed</code> と表示されます。</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>GPUでの描画に失敗したので、CPUで描画しています。映像は出ますが、大幅に遅くなります。</li>
+  <li>GPUドライバーを更新し、DaVinci Resolve を再起動してください。</li>
+  <li>解決しない場合は、Consoleのメッセージを添えて<a href="#support">お問い合わせ</a>ください。</li>
+</ul>
+</div></details><details class="question"><summary><h3 id="commercial">作った映像を商用利用できますか？</h3>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <li>はい。詳しくは<a href="terms.html">利用にあたって</a>を参照してください。</li>
+</ul>
+</div></details><h2 id="support">お問い合わせ</h2>
+<ul>
+  <li>連絡先：<a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a></li>
+  <li>製品に関するご質問では、製品名、Windows と DaVinci Resolve のバージョンをお知らせください。</li>
+  <li>不具合の場合は、発生する操作、Consoleのメッセージ、個人情報を含まないスクリーンショットもあると確認しやすくなります。</li>
+</ul>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
+</html>

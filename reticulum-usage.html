@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum の使い方 | Soyorica</title>
+  <meta name="description" content="3D 空間の点を線や面でつないで、ネットワーク映像を作ります。12 種類のルックから選ぶと、キーフレームなしで動きを試せます。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="reticulum-usage.html" lang="ja" aria-current="true">日本語</a><a href="en/reticulum-usage.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>の使い方</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="reticulum-usage.html" aria-current="page">使い方</a><a href="reticulum-install.html">インストール</a><a href="reticulum-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#first">基本的な使い方</a><a href="#looks">ルック</a><a href="#inspector">インスペクタの構成</a><details class="topics"><summary>目的別の手順<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="#guides">手順の一覧</a><a href="#network-background">ネットワークの背景を作る</a><a href="#logo-text">ロゴやテキストを粒子にする</a><a href="#obj-model">3Dモデルを使う</a><a href="#surfaces">線と面をきれいにつなぐ</a><a href="#transparent">他の映像に重ねる</a><a href="#camera3d">Fusionのカメラと連動する</a><a href="#composite-3d">3Dシーンと合成する</a><a href="#performance">動作が重いとき</a></details><a href="#parameters">パラメータ一覧</a><a href="#tab-controls">Controls</a><a href="#tab-style">Style</a><a href="#tab-motion">Motion</a><a href="#tab-camera">Camera</a><a href="#specs">仕様と制限</a><a href="#related">関連ページ</a></nav></details></aside>
+    <article>
+      <p>3D 空間の点を線や面でつないで、ネットワーク映像を作ります。12 種類のルックから選ぶと、キーフレームなしで動きを試せます。</p>
+<h2 id="first">基本的な使い方</h2>
+<ol>
+  <li><a href="reticulum-install.html#installation">インストール</a>に従って Reticulum をインストールします。</li>
+  <li>エディットページでは「エフェクト」→「ジェネレーター」から Reticulum をタイムラインに置き、インスペクタを開きます。</li>
+  <li>Fusion で使う場合は、Fusion クリップを開き、<code>Shift + Space</code> で <code>Reticulum</code> を検索して追加し、<code>MediaOut</code> につなぎます。</li>
+  <li><code>Controls</code> タブの <code>Looks</code> からルックを選びます。</li>
+  <li><code>Source</code> で形と点の数を、<code>Connections</code> で線のつながり方を調整します。</li>
+  <li><code>Style</code>、<code>Motion</code>、<code>Camera</code> タブで色や動きを整えます。</li>
+</ol>
+<h2 id="looks">ルック</h2>
+<p>ボタンを押すと、すべて調整済みの状態になります。どのルックも、ここから自由に変更できます。</p>
+<div class="reticulum-gallery">
+  <figure id="look-neural-cloud">
+    <img src="assets/reticulum/neural-cloud.jpg" alt="Neural Cloud" width="640" height="360" loading="lazy">
+    <figcaption><strong>Neural Cloud</strong><br>画面全体に広がる定番のネットワーク。手前と奥がほどよくボケて、背景映像に使いやすいルックです。</figcaption>
+  </figure>
+  <figure id="look-data-sphere">
+    <img src="assets/reticulum/data-sphere.jpg" alt="Data Sphere" width="640" height="360" loading="lazy">
+    <figcaption><strong>Data Sphere</strong><br>ゆっくり回る球体のワイヤーフレーム。うっすら面を重ねています。</figcaption>
+  </figure>
+  <figure id="look-low-poly-terrain">
+    <img src="assets/reticulum/low-poly-terrain.jpg" alt="Low Poly Terrain" width="640" height="360" loading="lazy">
+    <figcaption><strong>Low Poly Terrain</strong><br>陰影の付いたローポリの地形。カメラがゆっくり回り込みます。</figcaption>
+  </figure>
+  <figure id="look-tunnel-flight">
+    <img src="assets/reticulum/tunnel-flight.jpg" alt="Tunnel Flight" width="640" height="360" loading="lazy">
+    <figcaption><strong>Tunnel Flight</strong><br>ネットワークのトンネルを進む映像。モーションブラー付きなので、少し重めです。</figcaption>
+  </figure>
+  <figure id="look-galaxy-web">
+    <img src="assets/reticulum/galaxy-web.jpg" alt="Galaxy Web" width="640" height="360" loading="lazy">
+    <figcaption><strong>Galaxy Web</strong><br>渦巻き銀河のような形のネットワーク。またたく光の点が入ります。</figcaption>
+  </figure>
+  <figure id="look-double-helix">
+    <img src="assets/reticulum/double-helix.jpg" alt="Double Helix" width="640" height="360" loading="lazy">
+    <figcaption><strong>Double Helix</strong><br>DNAのような二重らせん。</figcaption>
+  </figure>
+  <figure id="look-crystal-facets">
+    <img src="assets/reticulum/crystal-facets.jpg" alt="Crystal Facets" width="640" height="360" loading="lazy">
+    <figcaption><strong>Crystal Facets</strong><br>面で構成したローポリの結晶。光の陰影がはっきり出ます。</figcaption>
+  </figure>
+  <figure id="look-golden-bokeh">
+    <img src="assets/reticulum/golden-bokeh.jpg" alt="Golden Bokeh" width="640" height="360" loading="lazy">
+    <figcaption><strong>Golden Bokeh</strong><br>金色の玉ボケが主役のルック。線はわずかに入ります。</figcaption>
+  </figure>
+  <figure id="look-network-pulse">
+    <img src="assets/reticulum/network-pulse.jpg" alt="Network Pulse" width="640" height="360" loading="lazy">
+    <figcaption><strong>Network Pulse</strong><br>球面のネットワークの中を、光のパルスが走ります。</figcaption>
+  </figure>
+  <figure id="look-logo-assemble">
+    <img src="assets/reticulum/logo-assemble.jpg" alt="Logo Assemble" width="640" height="360" loading="lazy">
+    <figcaption><strong>Logo Assemble</strong><br>接続した画像やテキストの形に粒子が集まります。0フレーム目から48フレームかけて形になります。</figcaption>
+  </figure>
+  <figure id="look-ocean-grid">
+    <img src="assets/reticulum/ocean-grid.jpg" alt="Ocean Grid" width="640" height="360" loading="lazy">
+    <figcaption><strong>Ocean Grid</strong><br>波打つグリッド。</figcaption>
+  </figure>
+  <figure id="look-ember-torus">
+    <img src="assets/reticulum/ember-torus.jpg" alt="Ember Torus" width="640" height="360" loading="lazy">
+    <figcaption><strong>Ember Torus</strong><br>燃えるような色のトーラス。ノイズでゆらぎます。</figcaption>
+  </figure>
+</div>
+<h2 id="inspector">インスペクタの構成</h2>
+<p>作業の順に、左のタブから進められます。いま効果のない項目は表示されません。たとえば <code>Facets</code> の設定は、<code>Enable Facets</code> をオンにすると現れます。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）">
+  <table>
+    <thead>
+      <tr><th scope="col">タブ</th><th scope="col">内容</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>Controls</code></td><td>ルックを選び、描く形とつながり方、配置を決めます。</td></tr>
+      <tr><td><code>Style</code></td><td>色、点、線、面、ビーム、グロー、背景、明るさを整えます。</td></tr>
+      <tr><td><code>Motion</code></td><td>時間による動きと登場アニメーションを設定します。</td></tr>
+      <tr><td><code>Camera</code></td><td>カメラ、奥行きの出力、ボケ、モーションブラー、レンズを設定します。</td></tr>
+    </tbody>
+  </table>
+</div>
+<p><code>Image</code> タブと <code>Settings</code> タブはFusionの標準のタブです。<code>Image</code> タブでは解像度などを変更できます。</p>
+<h2 id="guides">目的別の手順</h2>
+<h3 id="network-background">ネットワークの背景を作る</h3>
+<ol>
+  <li><code>Neural Cloud</code> を押します。</li>
+  <li>点の量を <code>Point Count</code> で、線の量を <code>Reach</code> で調整します。</li>
+  <li>色は <code>Style</code> タブの <code>Color A</code> と <code>Color B</code> で変えます。</li>
+  <li>別の並びにしたいときは、<code>Reseed</code> を押します。</li>
+</ol>
+<h3 id="logo-text">ロゴやテキストを粒子にする</h3>
+<p>エディットページでは Logo Assemble を選び、Image File (PNG) にロゴの PNG を指定します。Fusion では次の手順で画像や文字を接続します。</p><ol>
+  <li><code>Text+</code> や <code>MediaIn</code> を、Reticulumの入力につなぎます。<code>Shape</code> は自動で <code>Image / Logo</code> に切り替わります。</li>
+  <li><code>Logo Assemble</code> を押します。</li>
+  <li>文字が細かいときは <code>Point Count</code> を増やします。形がはっきりしないときは <code>Edge Emphasis</code> を上げます。</li>
+  <li>登場のタイミングは <code>Motion</code> タブの <code>Reveal</code> で変更します。</li>
+</ol>
+<ul>
+  <li><code>Logo Assemble</code> は0フレーム目から48フレームかけて形になります。序盤のフレームでは、まだ形になっていません。</li>
+  <li>透過のない画像は、<code>Use Channel</code> を <code>Luminance</code> にしてください。</li>
+  <li>内蔵カメラの初期設定なら、画像は元の画面位置どおりに表示されます。</li>
+</ul>
+<h3 id="obj-model">3Dモデルを使う</h3>
+<ol>
+  <li><code>Shape</code> を <code>OBJ File</code> にして、<code>OBJ File</code> でファイルを選びます。</li>
+  <li><code>Points From</code> を選びます。モデルの形を正確に見せるなら <code>Model Vertices</code>、点の数を自由に変えるなら <code>Surface Samples</code> です。</li>
+  <li>線が足りないときは、<code>Surface Samples</code> で <code>Reach</code> を上げます。</li>
+</ol>
+<h3 id="surfaces">線と面をきれいにつなぐ</h3>
+<ul>
+  <li><code>Sphere Surface</code>、<code>Cube Lattice</code>、<code>Grid Plane</code>、<code>Tunnel</code>、<code>Torus</code>、<code>Double Helix</code> は、形そのものの面を持っています。<code>Enable Facets</code> をオンにすると、穴のない面になります（<code>Cube Lattice</code> は外側のみ）。</li>
+  <li>物体のように見せるには、<code>Opacity</code> と <code>Solid</code> を1にします。</li>
+  <li>線をネットワークらしくしたいときは、<code>Lines Follow</code> を <code>Point Distance</code> にします。</li>
+  <li><code>Cloud</code>、<code>Sphere Volume</code>、<code>Galaxy</code> は表面を持たない点の集まりです。面はまばらになるので、線と点で見せるのに向いています。</li>
+</ul>
+<h3 id="transparent">他の映像に重ねる</h3>
+<ol>
+  <li><code>Style</code> タブの <code>Background</code> で <code>Type</code> を <code>Transparent</code> にします。</li>
+  <li><code>Merge</code> の <code>Foreground</code> にReticulumを、<code>Background</code> に映像をつなぎます。</li>
+</ol>
+<h3 id="camera3d">Fusionのカメラと連動する</h3>
+<ol>
+  <li><code>Camera3D</code> ノードを追加します。</li>
+  <li>Reticulumの <code>Camera</code> タブで、<code>Camera</code> を <code>Camera3D Node</code> にします。</li>
+  <li><code>Camera3D Name</code> にノード名（例: <code>Camera3D1</code>）を入力し、<code>Link</code> を押します。</li>
+  <li>ボタンの下の表示が、<code>Linked to Camera3D1</code> に変わります。</li>
+</ol>
+<ul>
+  <li>カメラの位置、回転、ピボット、ターゲット、画角が連動します。</li>
+  <li><code>Camera3D</code> の親ノードの動きは反映されません。親ノードを使う場合は、動きを <code>Camera3D</code> 自身に持たせてください。</li>
+  <li>ノード名、<code>Resolution Gate Fit</code>、回転順を変えたときは、もう一度 <code>Link</code> を押してください。</li>
+</ul>
+<h3 id="composite-3d">3Dシーンと合成する</h3>
+<p>Reticulumは2D映像を出力するノードなので、<code>Merge3D</code> にはつなげません。代わりに奥行き（Zチャンネル）を出力し、<code>Merge</code> で3Dオブジェクトと前後関係を合わせます。</p>
+<ol>
+  <li><code>Camera3D</code> と連動させます。</li>
+  <li>同じ <code>Camera3D</code> を使っている <code>Renderer3D</code> で、<code>Output Channels</code> の <code>Z</code> をオンにします。</li>
+  <li>Reticulumの <code>Output Depth (Z)</code> をオンにし、背景を <code>Transparent</code> にします。</li>
+  <li><code>Merge</code> の <code>Background</code> に <code>Renderer3D</code>、<code>Foreground</code> にReticulumをつなぎ、<code>Perform Depth Merge</code> をオンにします。</li>
+</ol>
+<ul>
+  <li>1ピクセルに持てる奥行きは1つなので、半透明の重なりは表現しきれません。</li>
+  <li>グローのにじみには奥行きがありません。3Dオブジェクトに重なる部分では、にじみが隠れることがあります。</li>
+  <li><code>Output Depth (Z)</code> をオンにすると、1080pで1フレームあたり約1秒遅くなります。</li>
+</ul>
+<h3 id="performance">動作が重いとき</h3>
+<p>効果が大きい順に試してください。</p>
+<ol>
+  <li><code>Output Depth (Z)</code> を使っていなければオフにする</li>
+  <li><code>Point Count</code> を下げる</li>
+  <li><code>Reach</code> と <code>Max per Point</code> を下げる</li>
+  <li><code>Blur Amount</code> と <code>Max Blur</code> を下げる</li>
+  <li><code>Samples</code> を下げる、または <code>Shutter Angle</code> を0にする</li>
+</ol>
+<details class="reference"><summary><h2 id="parameters">パラメータ一覧</h2>
+<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="パラメータ名や説明で絞り込む" placeholder="パラメータ名や説明で絞り込む"></label><span role="status"></span></div><p>Fusion の項目を基準にしています。エディットページでは一部の設定だけが表示されます。距離は Fusion の 3D 空間、ピクセル値は 1080p が基準です。</p>
+<p>スライダーにはキーフレームやエクスプレッションも使えます。</p>
+<details class="param-section"><summary><h2 id="tab-controls">Controls</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="controls-looks"><code>Looks</code></h3>
+<p>ボタンを押すと、形・動き・色・カメラの位置など、ほとんどの設定がそのルックの値に置き換わります。<a href="#looks">ルックの一覧</a>を参照してください。接続した画像とOBJファイルの指定は残ります。カメラの種類（<code>Built-in</code> か <code>Camera3D Node</code> か）も変わりません。</p>
+</section><section class="param-group"><h3 id="controls-source"><code>Source</code></h3>
+<p>描く形を決めます。項目は <code>Shape</code> に応じて切り替わります。</p>
+<dl>
+<div id="controls-source-shape" data-group="Controls · Source"><dt>Shape<small>初期値: <code>Cloud</code></small></dt><dd>点の配置を選びます。<br><code>Cloud</code>: 直方体の中にランダム。<br><code>Sphere Surface</code>: 球の表面に均等。<br><code>Sphere Volume</code>: 球の内部にランダム。<br><code>Cube Lattice</code>: 立方体の格子。<br><code>Grid Plane</code>: 水平な格子の平面。<br><code>Tunnel</code>: 筒の表面。<br><code>Torus</code>: ドーナツの表面。<br><code>Double Helix</code>: 二重らせん。<br><code>Galaxy</code>: 渦巻き。<br><code>Image / Logo</code>: 接続した画像の形。<br><code>OBJ File</code>: 3Dモデル。</dd></div>
+<div id="controls-source-source-image" data-group="Controls · Source"><dt>Source Image</dt><dd>ノードの入力です。<code>Text+</code> や <code>MediaIn</code> をつなぐと、<code>Shape</code> が自動で <code>Image / Logo</code> に切り替わります。他の形を選んでいる間、接続した画像は無視されます。</dd></div>
+<div id="controls-source-image-file-png" data-group="Controls · Source"><dt>Image File (PNG)</dt><dd>エディットページで Image / Logo を選んだときに、点で描く PNG 画像を指定します。</dd></div>
+<div id="controls-source-obj-file" data-group="Controls · Source"><dt>OBJ File</dt><dd><code>.obj</code> ファイルを選びます。モデルは中心がそろい、最も長い辺が <code>Size</code> 1で幅2になるように調整されます。材質やテクスチャは読み込みません。</dd></div>
+<div id="controls-source-points-from" data-group="Controls · Source"><dt>Points From<small>初期値: <code>Model Vertices</code></small></dt><dd><code>Model Vertices</code>: モデルの頂点をそのまま点にします。点の数はモデルで決まります。<br><code>Surface Samples</code>: 表面にランダムに点を置きます。<code>Point Count</code> で数を変えられます。</dd></div>
+<div id="controls-source-use-model-edges-and-faces" data-group="Controls · Source"><dt>Use Model Edges and Faces<small>初期値: オン</small></dt><dd>オンにするとモデルの辺を線に、面を <code>Facets</code> にします。オフにすると線を距離でつなぎます。<code>Model Vertices</code> のときだけ使えます。</dd></div>
+<div id="controls-source-even-brightness" data-group="Controls · Source"><dt>Even Brightness<small>初期値: 1</small></dt><dd>Model Vertices で頂点の密集した部分の点や線を暗くし、明るさの偏りを抑えます。</dd></div>
+<div id="controls-source-point-count" data-group="Controls · Source"><dt>Point Count<small>初期値: 700<br>範囲: 10 – 5000</small></dt><dd>点の数です。上限は30,000です。<code>Cube Lattice</code>、<code>Grid Plane</code>、<code>Tunnel</code>、<code>Torus</code> は格子に収まる数に自動でそろえます。増やすほど処理は重くなります。</dd></div>
+<div id="controls-source-size" data-group="Controls · Source"><dt>Size<small>初期値: 1<br>範囲: 0.1 – 3</small></dt><dd>全体の大きさです。内蔵カメラの初期設定で <code>Image / Logo</code> を <code>Size</code> 1にすると、画像は元の画面位置どおりに表示されます。</dd></div>
+<div id="controls-source-use-channel" data-group="Controls · Source"><dt>Use Channel<small>初期値: <code>Alpha</code></small></dt><dd>形の判定に使うチャンネルです。透過のある画像や <code>Text+</code> は <code>Alpha</code>、透過のない画像は <code>Luminance</code>（明るさ）を選びます。</dd></div>
+<div id="controls-source-threshold" data-group="Controls · Source"><dt>Threshold<small>初期値: 0.4<br>範囲: 0 – 1</small></dt><dd>この値より明るい（不透明な）部分に点を置きます。</dd></div>
+<div id="controls-source-invert" data-group="Controls · Source"><dt>Invert<small>初期値: オフ</small></dt><dd>画像の判定を反転します。白い背景の黒いロゴには Luminance と組み合わせます。</dd></div>
+<div id="controls-source-edge-emphasis" data-group="Controls · Source"><dt>Edge Emphasis<small>初期値: 0.5<br>範囲: 0 – 1</small></dt><dd>輪郭に集める点の割合です。上げると文字やロゴの形がはっきりします。</dd></div>
+<div id="controls-source-thickness" data-group="Controls · Source"><dt>Thickness<small>初期値: 0.03<br>範囲: 0 – 0.5</small></dt><dd>画像の形に与える奥行きの厚みです。0で平面になります。</dd></div>
+<div id="controls-source-jitter" data-group="Controls · Source"><dt>Jitter<small>初期値: 0<br>範囲: 0 – 0.5</small></dt><dd>各点の位置をランダムにずらします。<code>Grid Plane</code> に少し加えると、自然なローポリになります。<code>Image / Logo</code> と <code>OBJ File</code> では使いません。</dd></div>
+<div id="controls-source-lines-follow" data-group="Controls · Source"><dt>Lines Follow<small>初期値: <code>Shape</code></small></dt><dd>線のつなぎ方です。形を持つ形状（<code>Sphere Surface</code>、<code>Cube Lattice</code>、<code>Grid Plane</code>、<code>Tunnel</code>、<code>Torus</code>）で表示されます。<br><code>Point Distance</code>: 距離でつなぎます。ネットワークらしく見えます。<br><code>Shape</code>: 形に沿ってつなぎます。<br><code>Triangle Edges</code>: 面の三角形の辺をすべて線にします。<br>どの設定でも、<code>Facets</code> には形そのものの面を使います。</dd></div>
+<div id="controls-source-turns" data-group="Controls · Source"><dt>Turns<small>初期値: 1.35<br>範囲: 0.1 – 5</small></dt><dd><code>Galaxy</code> の腕が中心の周りを巻く回数です。</dd></div>
+<div id="controls-source-arms" data-group="Controls · Source"><dt>Arms<small>初期値: 3<br>範囲: 1 – 8</small></dt><dd><code>Galaxy</code> の腕の数です。</dd></div>
+<div id="controls-source-turns-2" data-group="Controls · Source"><dt>Turns<small>初期値: 3<br>範囲: 0.25 – 12</small></dt><dd><code>Double Helix</code> の巻き数です。</dd></div>
+<div id="controls-source-random-seed" data-group="Controls · Source"><dt>Random Seed<small>初期値: 1<br>範囲: 0 – 32767</small></dt><dd>ランダムな要素を決める番号です。同じ番号なら常に同じ結果になります。点の配置、ノイズと波の模様、点の大きさのばらつき、アクセント色の割り当て、ビームの経路、登場の順番が変わります。<code>Grid Plane</code> と <code>Cube Lattice</code> は、<code>Jitter</code>、ノイズ、波がすべて0なら配置が変わりません。</dd></div>
+<div id="controls-source-reseed" data-group="Controls · Source"><dt>Reseed</dt><dd><code>Random Seed</code> を新しい番号に変えます。</dd></div>
+</dl></section><section class="param-group"><h3 id="controls-connections"><code>Connections</code></h3>
+<p>点どうしをどの距離までつなぐかを決めます。線が形に沿う設定のときは、これらの項目は表示されません。</p>
+<dl>
+<div id="controls-connections-distance" data-group="Controls · Connections"><dt>Distance<small>初期値: <code>Auto (follows point spacing)</code></small></dt><dd><code>Auto (follows point spacing)</code>: 線の長さを点の間隔に合わせます。<code>Point Count</code> や <code>Size</code> を変えても、線の密度がおおむね保たれます。<br><code>Fixed</code>: 線の最大の長さを実寸で指定します。</dd></div>
+<div id="controls-connections-reach" data-group="Controls · Connections"><dt>Reach<small>初期値: 2.2<br>範囲: 1 – 6</small></dt><dd><code>Auto</code> のときの線の最大の長さです。点の平均間隔の何倍まで届くかを指定します。上げるほど線が増えます。</dd></div>
+<div id="controls-connections-max-distance" data-group="Controls · Connections"><dt>Max Distance<small>初期値: 0.32<br>範囲: 0 – 1.5</small></dt><dd><code>Fixed</code> のときの線の最大の長さです。</dd></div>
+<div id="controls-connections-min-distance" data-group="Controls · Connections"><dt>Min Distance<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>これより近い点どうしはつなぎません。密集した部分が真っ白になるのを防げます。</dd></div>
+<div id="controls-connections-max-per-point" data-group="Controls · Connections"><dt>Max per Point<small>初期値: 6<br>範囲: 1 – 24</small></dt><dd>1点から近い順に探す相手の数です。下げると線がすっきりします。相手側から選ばれた線も残るので、線の本数がこの値を超える点もあります。</dd></div>
+</dl></section><section class="param-group"><h3 id="controls-transform"><code>Transform</code></h3>
+<p>3D空間での形全体の配置です。Camera3Dと連動しているときは、Fusionの3D空間の座標として扱えます。</p>
+<dl>
+<div id="controls-transform-scale-x-y-z" data-group="Controls · Transform"><dt>Scale X / Y / Z<small>初期値: 1<br>範囲: 0 – 4</small></dt><dd>各軸の伸縮です。<code>Image / Logo</code> と <code>OBJ File</code> は比率を保つので使いません。</dd></div>
+<div id="controls-transform-position-x-y-z" data-group="Controls · Transform"><dt>Position X / Y / Z<small>初期値: 0<br>範囲: -3 – 3</small></dt><dd>位置です。</dd></div>
+<div id="controls-transform-rotation-x-y-z" data-group="Controls · Transform"><dt>Rotation X / Y / Z<small>初期値: 0<br>範囲: -180 – 180</small></dt><dd>向きです。単位は度です。<code>Motion</code> タブの <code>Spin</code> はこの向きに加算されます。</dd></div>
+</dl></section><section class="param-group"><h3 id="controls-advanced"><code>Advanced</code></h3>
+<dl>
+<div id="controls-advanced-line-limit" data-group="Controls · Advanced"><dt>Line Limit<small>初期値: 100000<br>範囲: 1000 – 100000</small></dt><dd>描く線の本数の上限です。超えた分は描かれません。処理を軽くするときだけ下げてください。</dd></div>
+<div id="controls-advanced-facet-limit" data-group="Controls · Advanced"><dt>Facet Limit<small>初期値: 60000<br>範囲: 500 – 60000</small></dt><dd>描く面の枚数の上限です。超えた分は描かれず、面に穴が開きます。処理を軽くするときだけ下げてください。</dd></div>
+<div id="controls-advanced-renderer" data-group="Controls · Advanced"><dt>Renderer<small>初期値: <code>GPU</code></small></dt><dd><code>GPU</code>: 通常はこちらを使います。<br><code>CPU (slow)</code>: GPUを使わずに描きます。かなり遅くなります。GPUでの描画に失敗したときは、この設定に関係なくCPUに切り替わり、Consoleにメッセージが出ます。</dd></div>
+<div id="controls-advanced-print-stats-to-console" data-group="Controls · Advanced"><dt>Print Stats to Console<small>初期値: オフ</small></dt><dd>フレームごとの点や線の数と処理時間をConsoleに出します。動作が重いときの原因調査に使います。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="style-color"><code>Color</code></h3>
+<dl>
+<div id="style-color-color-by" data-group="Style · Color"><dt>Color By<small>初期値: <code>Solid</code></small></dt><dd>色の決め方です。点の色は、線と面にも引き継がれます。<br><code>Solid</code>: <code>Color A</code> のみ。<br><code>Depth</code>: カメラに近いほど <code>Color A</code>、遠いほど <code>Color B</code>。<br><code>Height</code>: 下が <code>Color A</code>、上が <code>Color B</code>。<br><code>Radius</code>: 中心が <code>Color A</code>、外側が <code>Color B</code>。<br><code>Random</code>: 2色の間でランダム。<br><code>Source Image</code>: 接続した画像の色。<code>Image / Logo</code> のときに使います。</dd></div>
+<div id="style-color-color-a" data-group="Style · Color"><dt>Color A<small>初期値: 0.45, 0.85, 1</small></dt><dd>基本の色です。</dd></div>
+<div id="style-color-color-b" data-group="Style · Color"><dt>Color B<small>初期値: 0.3, 0.3, 1</small></dt><dd>グラデーションのもう一方の色です。</dd></div>
+<div id="style-color-accent-amount" data-group="Style · Color"><dt>Accent Amount<small>初期値: 0<br>範囲: 0 – 0.5</small></dt><dd>アクセント色にする点の割合です。0.05で5%です。</dd></div>
+<div id="style-color-accent-color" data-group="Style · Color"><dt>Accent Color<small>初期値: 1, 0.5, 0.7</small></dt><dd>アクセントの色です。どの点が選ばれるかは <code>Random Seed</code> で変わります。</dd></div>
+<div id="style-color-red-green-blue" data-group="Style · Color"><dt>Red / Green / Blue</dt><dd>各色の赤・緑・青の成分です。初期値の 3 つの数値もこの順で示しています。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-points"><code>Points</code></h3>
+<dl>
+<div id="style-points-enable-points" data-group="Style · Points"><dt>Enable Points<small>初期値: オン</small></dt><dd>点を描くかどうかです。</dd></div>
+<div id="style-points-size" data-group="Style · Points"><dt>Size<small>初期値: 4<br>範囲: 0.2 – 24</small></dt><dd>点の直径です。単位は1080pでのピクセルです。解像度に合わせて自動で変わるので、4Kでも同じ見た目になります。</dd></div>
+<div id="style-points-size-variation" data-group="Style · Points"><dt>Size Variation<small>初期値: 0.6<br>範囲: 0 – 1</small></dt><dd>点ごとの大きさのばらつきです。上げると少数の大きな点が目立ちます。</dd></div>
+<div id="style-points-opacity" data-group="Style · Points"><dt>Opacity<small>初期値: 1<br>範囲: 0 – 1</small></dt><dd>点の不透明度です。</dd></div>
+<div id="style-points-shape" data-group="Style · Points"><dt>Shape<small>初期値: <code>Disc</code></small></dt><dd><code>Disc</code>: くっきりした円。大きくボケると玉ボケになります。<br><code>Soft Glow</code>: 中心から柔らかく広がる光。<br><code>Ring</code>: 輪。<br><code>Sparkle</code>: 十字にきらめく光。</dd></div>
+<div id="style-points-smaller-when-far" data-group="Style · Points"><dt>Smaller When Far<small>初期値: オン</small></dt><dd>オンにすると、カメラから遠い点や線ほど細くなります。オフにすると距離によらず同じ太さです。</dd></div>
+<div id="style-points-twinkle" data-group="Style · Points"><dt>Twinkle<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>点の明滅の強さです。線と面にも影響します。</dd></div>
+<div id="style-points-twinkle-speed" data-group="Style · Points"><dt>Twinkle Speed<small>初期値: 2.5<br>範囲: 0 – 10</small></dt><dd>明滅の速さです。</dd></div>
+<div id="style-points-tint" data-group="Style · Points"><dt>Tint<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>点の色を <code>Tint Color</code> に近づける量です。1で完全に置き換わります。</dd></div>
+<div id="style-points-tint-color" data-group="Style · Points"><dt>Tint Color<small>初期値: 1, 1, 1</small></dt><dd>点専用の色です。線と面には影響しません。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-lines"><code>Lines</code></h3>
+<dl>
+<div id="style-lines-enable-lines" data-group="Style · Lines"><dt>Enable Lines<small>初期値: オン</small></dt><dd>線を描くかどうかです。</dd></div>
+<div id="style-lines-width" data-group="Style · Lines"><dt>Width<small>初期値: 1.2<br>範囲: 0.1 – 8</small></dt><dd>線の太さです。単位は1080pでのピクセルです。</dd></div>
+<div id="style-lines-opacity" data-group="Style · Lines"><dt>Opacity<small>初期値: 0.6<br>範囲: 0 – 1</small></dt><dd>線の不透明度です。</dd></div>
+<div id="style-lines-fade-by-length" data-group="Style · Lines"><dt>Fade by Length<small>初期値: 0.75<br>範囲: 0 – 1</small></dt><dd>長い線ほど薄くする量です。線がなめらかに現れたり消えたりするので、急に出現して見えるのを防ぎます。線が距離でつながるときに使います。</dd></div>
+<div id="style-lines-thin-by-length" data-group="Style · Lines"><dt>Thin by Length<small>初期値: 0.4<br>範囲: 0 – 1</small></dt><dd>長い線ほど細くする量です。線が距離でつながるときに使います。</dd></div>
+<div id="style-lines-tint" data-group="Style · Lines"><dt>Tint<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>線の色を <code>Tint Color</code> に近づける量です。</dd></div>
+<div id="style-lines-tint-color" data-group="Style · Lines"><dt>Tint Color<small>初期値: 1, 1, 1</small></dt><dd>線専用の色です。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-facets"><code>Facets</code></h3>
+<p>点をつないだ三角形の面です。<code>Sphere Surface</code>、<code>Cube Lattice</code>（外側のみ）、<code>Grid Plane</code>、<code>Tunnel</code>、<code>Torus</code>、<code>Double Helix</code> と、面を持つOBJモデルには穴のない面ができます。<code>Cloud</code>、<code>Sphere Volume</code>、<code>Galaxy</code>、画像、<code>Surface Samples</code> は、距離でつながった3点に面を張るのでまばらになります。</p>
+<dl>
+<div id="style-facets-enable-facets" data-group="Style · Facets"><dt>Enable Facets<small>初期値: オフ</small></dt><dd>面を描くかどうかです。</dd></div>
+<div id="style-facets-opacity" data-group="Style · Facets"><dt>Opacity<small>初期値: 0.15<br>範囲: 0 – 1</small></dt><dd>面の不透明度です。</dd></div>
+<div id="style-facets-solid" data-group="Style · Facets"><dt>Solid<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>0では面が光のように重なって透けます。1では最も手前の面だけが見え、その奥の面、線、点が隠れます。結晶や地形のような物体には1を使います。</dd></div>
+<div id="style-facets-shading" data-group="Style · Facets"><dt>Shading<small>初期値: 0.6<br>範囲: 0 – 1</small></dt><dd>光による陰影の強さです。</dd></div>
+<div id="style-facets-light-tilt" data-group="Style · Facets"><dt>Light Tilt<small>初期値: 50<br>範囲: -90 – 90</small></dt><dd>光の高さです。単位は度です。</dd></div>
+<div id="style-facets-light-pan" data-group="Style · Facets"><dt>Light Pan<small>初期値: 30<br>範囲: -180 – 180</small></dt><dd>光の水平方向の向きです。単位は度です。</dd></div>
+<div id="style-facets-tint" data-group="Style · Facets"><dt>Tint<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>面の色を <code>Tint Color</code> に近づける量です。</dd></div>
+<div id="style-facets-tint-color" data-group="Style · Facets"><dt>Tint Color<small>初期値: 1, 1, 1</small></dt><dd>面専用の色です。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-beams"><code>Beams</code></h3>
+<p>点の間を走る光のパルスです。</p>
+<dl>
+<div id="style-beams-enable-beams" data-group="Style · Beams"><dt>Enable Beams<small>初期値: オフ</small></dt><dd>ビームを描くかどうかです。</dd></div>
+<div id="style-beams-direction" data-group="Style · Beams"><dt>Direction<small>初期値: <code>Between Points</code></small></dt><dd><code>To Center</code>: 点から形の中心へ走ります。<br><code>Between Points</code>: 点から別の点へ走ります。</dd></div>
+<div id="style-beams-count" data-group="Style · Beams"><dt>Count<small>初期値: 24<br>範囲: 1 – 200</small></dt><dd>ビームの本数です。</dd></div>
+<div id="style-beams-width" data-group="Style · Beams"><dt>Width<small>初期値: 1.6<br>範囲: 0.1 – 8</small></dt><dd>ビームの太さです。単位は1080pでのピクセルです。</dd></div>
+<div id="style-beams-opacity" data-group="Style · Beams"><dt>Opacity<small>初期値: 0.9<br>範囲: 0 – 1</small></dt><dd>ビームの不透明度です。</dd></div>
+<div id="style-beams-speed" data-group="Style · Beams"><dt>Speed<small>初期値: 0.6<br>範囲: 0 – 4</small></dt><dd>パルスが走る速さです。</dd></div>
+<div id="style-beams-pulse-length" data-group="Style · Beams"><dt>Pulse Length<small>初期値: 0.25<br>範囲: 0.01 – 1</small></dt><dd>パルスの尾の長さです。経路全体を1とした割合です。</dd></div>
+<div id="style-beams-color" data-group="Style · Beams"><dt>Color<small>初期値: 0.4, 0.95, 1</small></dt><dd>ビームの色です。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-glow"><code>Glow</code></h3>
+<dl>
+<div id="style-glow-amount" data-group="Style · Glow"><dt>Amount<small>初期値: 0.6<br>範囲: 0 – 3</small></dt><dd>光のにじみの強さです。</dd></div>
+<div id="style-glow-radius" data-group="Style · Glow"><dt>Radius<small>初期値: 0.5<br>範囲: 0 – 1</small></dt><dd>にじみの広がりです。上げるほど遠くまで広がります。</dd></div>
+<div id="style-glow-threshold" data-group="Style · Glow"><dt>Threshold<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>この明るさより暗い部分をにじませません。0ではすべての点と線がにじみます。</dd></div>
+<div id="style-glow-saturation" data-group="Style · Glow"><dt>Saturation<small>初期値: 1<br>範囲: 0 – 2</small></dt><dd>にじみの色の鮮やかさです。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-background"><code>Background</code></h3>
+<dl>
+<div id="style-background-type" data-group="Style · Background"><dt>Type<small>初期値: <code>Transparent</code></small></dt><dd><code>Transparent</code>: 背景なし。他の映像に重ねるときに使います。<br><code>Solid</code>: <code>Color 1</code> の単色。<br><code>Radial Gradient</code>: 中心が <code>Color 1</code>、外側が <code>Color 2</code>。<br><code>Vertical Gradient</code>: 下が <code>Color 1</code>、上が <code>Color 2</code>。</dd></div>
+<div id="style-background-color-1" data-group="Style · Background"><dt>Color 1<small>初期値: 0.02, 0.03, 0.06</small></dt><dd>背景の1つ目の色です。</dd></div>
+<div id="style-background-color-2" data-group="Style · Background"><dt>Color 2<small>初期値: 0, 0, 0.01</small></dt><dd>背景の2つ目の色です。</dd></div>
+</dl></section><section class="param-group"><h3 id="style-exposure"><code>Exposure</code></h3>
+<dl>
+<div id="style-exposure-exposure" data-group="Style · Exposure"><dt>Exposure<small>初期値: 1<br>範囲: 0 – 4</small></dt><dd>点、線、面、グロー全体の明るさです。背景には影響しません。</dd></div>
+<div id="style-exposure-highlight-rolloff" data-group="Style · Exposure"><dt>Highlight Rolloff<small>初期値: 0.6<br>範囲: 0 – 1</small></dt><dd>明るい部分を滑らかに抑える量です。線が重なった部分が白く飛ぶのを防ぎます。0で無効です。</dd></div>
+<div id="style-exposure-dither" data-group="Style · Exposure"><dt>Dither<small>初期値: 1<br>範囲: 0 – 2</small></dt><dd>暗いグラデーションの縞模様（バンディング）を防ぐ、ごく弱いノイズです。通常は1のままにしてください。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-motion">Motion</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="motion-timing"><code>Timing</code></h3>
+<p>キーフレームを打たなくても動きます。動きはフレーム番号から計算するので、どのフレームを開いても常に同じ絵になります。</p>
+<dl>
+<div id="motion-timing-speed" data-group="Motion · Timing"><dt>Speed<small>初期値: 1<br>範囲: 0 – 3</small></dt><dd>動き全体の速さです。0で止まります。カメラの動きと <code>Reveal</code> には影響しません。</dd></div>
+<div id="motion-timing-time-offset" data-group="Motion · Timing"><dt>Time Offset<small>初期値: 0<br>範囲: 0 – 10</small></dt><dd>動きの開始位置を秒単位でずらします。同じ設定のノードを並べるときに、動きをずらせます。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-movement"><code>Movement</code></h3>
+<dl>
+<div id="motion-movement-wander" data-group="Motion · Movement"><dt>Wander<small>初期値: 0<br>範囲: 0 – 0.3</small></dt><dd>各点がその場で揺れる幅です。形はほとんど崩れません。<code>Image / Logo</code> と <code>OBJ File</code> では、形を保つために点の間隔に応じて自動で抑えます。</dd></div>
+<div id="motion-movement-wander-speed" data-group="Motion · Movement"><dt>Wander Speed<small>初期値: 0.6<br>範囲: 0 – 3</small></dt><dd>揺れの速さです。</dd></div>
+<div id="motion-movement-drift" data-group="Motion · Movement"><dt>Drift<small>初期値: 0<br>範囲: 0 – 0.3</small></dt><dd>各点をランダムな方向に動かす速さです。形の範囲の端で跳ね返ります。主に <code>Cloud</code> で使います。<code>Image / Logo</code> と <code>OBJ File</code> では使いません。</dd></div>
+<div id="motion-movement-flow-x-y-z" data-group="Motion · Movement"><dt>Flow X / Y / Z<small>初期値: 0<br>範囲: -2 – 2</small></dt><dd>全体を各軸の方向に流す速さです。単位は1秒あたりの距離です。端まで行った点は反対側から戻り、その前後は透明になります。<code>Image / Logo</code> と <code>OBJ File</code> では使いません。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-spin"><code>Spin</code></h3>
+<dl>
+<div id="motion-spin-spin-x-y-z" data-group="Motion · Spin"><dt>Spin X / Y / Z<small>初期値: 0<br>範囲: -90 – 90</small></dt><dd>形全体の回転の速さです。単位は1秒あたりの度数です。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-reveal"><code>Reveal</code></h3>
+<p>点が現れる登場アニメーションです。</p>
+<dl>
+<div id="motion-reveal-mode" data-group="Motion · Reveal"><dt>Mode<small>初期値: <code>Off</code></small></dt><dd><code>Off</code>: 使いません。<br><code>By Frame Range</code>: 指定したフレーム範囲で再生します。<br><code>By Progress Slider</code>: <code>Progress</code> にキーフレームを打って動かします。</dd></div>
+<div id="motion-reveal-style" data-group="Motion · Reveal"><dt>Style<small>初期値: <code>Assemble</code></small></dt><dd><code>Assemble</code>: 散らばった点が集まります。<br><code>Grow From Center</code>: 中心から広がります。<br><code>Sweep Left to Right</code>: 左から右へ順に現れます。<br><code>Fade</code>: その場で現れます。</dd></div>
+<div id="motion-reveal-start-frame" data-group="Motion · Reveal"><dt>Start Frame<small>初期値: 0<br>範囲: 0 – 300</small></dt><dd>始まるフレームです。</dd></div>
+<div id="motion-reveal-duration" data-group="Motion · Reveal"><dt>Duration<small>初期値: 60<br>範囲: 1 – 300</small></dt><dd>かかるフレーム数です。</dd></div>
+<div id="motion-reveal-progress" data-group="Motion · Reveal"><dt>Progress<small>初期値: 1<br>範囲: 0 – 1</small></dt><dd>進み具合です。0で何もなく、1で完成です。</dd></div>
+<div id="motion-reveal-scatter-distance" data-group="Motion · Reveal"><dt>Scatter Distance<small>初期値: 1<br>範囲: 0 – 4</small></dt><dd><code>Assemble</code> で点が散らばる距離です。</dd></div>
+<div id="motion-reveal-stagger" data-group="Motion · Reveal"><dt>Stagger<small>初期値: 0.5<br>範囲: 0 – 2</small></dt><dd>点ごとの開始のずれです。0ですべて同時です。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-noise"><code>Noise</code></h3>
+<p>なめらかなノイズで形を変形します。</p>
+<dl>
+<div id="motion-noise-amount-x-y-z" data-group="Motion · Noise"><dt>Amount X / Y / Z<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>各軸の変形の量です。地形を作るときは <code>Amount Y</code> だけを上げます。</dd></div>
+<div id="motion-noise-scale" data-group="Motion · Noise"><dt>Scale<small>初期値: 1.5<br>範囲: 0.1 – 6</small></dt><dd>模様の細かさです。上げるほど細かくなります。</dd></div>
+<div id="motion-noise-speed" data-group="Motion · Noise"><dt>Speed<small>初期値: 0.2<br>範囲: 0 – 2</small></dt><dd>模様が変化する速さです。0で止まります。</dd></div>
+<div id="motion-noise-detail" data-group="Motion · Noise"><dt>Detail<small>初期値: 2<br>範囲: 1 – 4</small></dt><dd>細部の重なりの数です。上げると起伏が複雑になり、少し重くなります。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-displace">Displace</h3><p>画像の明るさで点を移動します。まず Grid Plane を選び、One Map に濃淡のある画像を指定して Amount Y を動かすと変化が分かります。</p><dl>
+<div id="motion-displace-mode" data-group="Motion · Displace"><dt>Mode<small>初期値: Off</small></dt><dd>One Map は 1 枚の濃淡で各軸を、Map and Direction は角度と強さで移動を制御します。X, Y, Z Maps は軸別の画像を使います。</dd></div>
+<div id="motion-displace-displace-map-x" data-group="Motion · Displace"><dt>Displace Map / X</dt><dd>Fusion で濃淡を与える画像を接続します。3 枚使う場合は X 軸用です。白い部分ほど点が大きく移動します。</dd></div>
+<div id="motion-displace-displace-map-y-displace-map-z" data-group="Motion · Displace"><dt>Displace Map Y / Displace Map Z</dt><dd>Fusion で Y 軸と Z 軸の変位を決める画像をそれぞれ接続します。</dd></div>
+<div id="motion-displace-map-map-x-png" data-group="Motion · Displace"><dt>Map / Map X (PNG)</dt><dd>エディットページで全軸共通または X 軸用の PNG を選びます。</dd></div>
+<div id="motion-displace-map-y-png-map-z-png" data-group="Motion · Displace"><dt>Map Y (PNG) / Map Z (PNG)</dt><dd>エディットページで Y 軸と Z 軸用の PNG を個別に選びます。</dd></div>
+<div id="motion-displace-map-follows" data-group="Motion · Displace"><dt>Map Follows<small>初期値: Shape</small></dt><dd>Shape ではマップが形に沿って動き、Screen では画面上の位置で濃淡を読み取ります。</dd></div>
+<div id="motion-displace-invert-map" data-group="Motion · Displace"><dt>Invert Map<small>初期値: オフ</small></dt><dd>白と黒の働きを入れ替え、暗い部分ほど大きく動かします。</dd></div>
+<div id="motion-displace-amount-x-y-z" data-group="Motion · Displace"><dt>Amount X / Y / Z<small>初期値: 0 / 0.3 / 0</small></dt><dd>白い部分が各軸に沿って動く距離です。負の値で向きが逆になります。</dd></div>
+<div id="motion-displace-strength" data-group="Motion · Displace"><dt>Strength<small>初期値: 0.3</small></dt><dd>Map and Direction で指定した向きに動かす量です。</dd></div>
+<div id="motion-displace-angle" data-group="Motion · Displace"><dt>Angle<small>初期値: 90°</small></dt><dd>移動方向を指定します。0° は右、90° は上です。</dd></div>
+<div id="motion-displace-tilt" data-group="Motion · Displace"><dt>Tilt<small>初期値: 0°</small></dt><dd>移動方向を手前または奥へ傾けます。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-wave"><code>Wave</code></h3>
+<p>Y方向の波で形を揺らします。</p>
+<dl>
+<div id="motion-wave-amount" data-group="Motion · Wave"><dt>Amount<small>初期値: 0<br>範囲: 0 – 0.6</small></dt><dd>波の高さです。</dd></div>
+<div id="motion-wave-frequency" data-group="Motion · Wave"><dt>Frequency<small>初期値: 3<br>範囲: 0.1 – 12</small></dt><dd>波の細かさです。</dd></div>
+<div id="motion-wave-speed" data-group="Motion · Wave"><dt>Speed<small>初期値: 1<br>範囲: -5 – 5</small></dt><dd>波の速さです。マイナスにすると逆方向に進みます。</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-attractor"><code>Attractor</code></h3>
+<p>1点に引き寄せたり、遠ざけたりします。</p>
+<dl>
+<div id="motion-attractor-strength" data-group="Motion · Attractor"><dt>Strength<small>初期値: 0<br>範囲: -1 – 1</small></dt><dd>引き寄せる強さです。マイナスにすると遠ざけます。</dd></div>
+<div id="motion-attractor-radius" data-group="Motion · Attractor"><dt>Radius<small>初期値: 0.6<br>範囲: 0 – 3</small></dt><dd>効果の届く半径です。</dd></div>
+<div id="motion-attractor-center-x-y-z" data-group="Motion · Attractor"><dt>Center X / Y / Z<small>初期値: 0<br>範囲: -3 – 3</small></dt><dd>中心の位置です。回転と移動をかける前の座標です。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-camera">Camera</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="camera-camera"><code>Camera</code></h3>
+<dl>
+<div id="camera-camera-camera" data-group="Camera · Camera"><dt>Camera<small>初期値: <code>Built-in</code></small></dt><dd><code>Built-in</code>: Reticulumの内蔵カメラを使います。<br><code>Camera3D Node</code>: Fusionの <code>Camera3D</code> に連動します。</dd></div>
+<div id="camera-camera-distance" data-group="Camera · Camera"><dt>Distance<small>初期値: 3.2<br>範囲: 0.2 – 12</small></dt><dd><code>Built-in</code>: 注視点からの距離です。ピントもこの距離に合います。</dd></div>
+<div id="camera-camera-tilt" data-group="Camera · Camera"><dt>Tilt<small>初期値: 0<br>範囲: -89 – 89</small></dt><dd><code>Built-in</code>: 上下の角度です。プラスで上から見下ろします。</dd></div>
+<div id="camera-camera-pan" data-group="Camera · Camera"><dt>Pan<small>初期値: 0<br>範囲: -180 – 180</small></dt><dd><code>Built-in</code>: 水平に回り込む角度です。</dd></div>
+<div id="camera-camera-roll" data-group="Camera · Camera"><dt>Roll<small>初期値: 0<br>範囲: -180 – 180</small></dt><dd><code>Built-in</code>: カメラの傾きです。</dd></div>
+<div id="camera-camera-angle-of-view" data-group="Camera · Camera"><dt>Angle of View<small>初期値: 40<br>範囲: 5 – 120</small></dt><dd><code>Built-in</code>: 垂直方向の画角です。単位は度です。小さいと望遠、大きいと広角になります。</dd></div>
+<div id="camera-camera-auto-orbit" data-group="Camera · Camera"><dt>Auto Orbit<small>初期値: 0<br>範囲: -45 – 45</small></dt><dd><code>Built-in</code>: 自動で回り込む速さです。単位は1秒あたりの度数です。</dd></div>
+<div id="camera-camera-dolly" data-group="Camera · Camera"><dt>Dolly<small>初期値: 0<br>範囲: -1 – 1</small></dt><dd><code>Built-in</code>: 距離が変わる速さです。単位は1秒あたりの距離です。マイナスで近づきます。</dd></div>
+<div id="camera-camera-handheld" data-group="Camera · Camera"><dt>Handheld<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd><code>Built-in</code>: 手持ちカメラのようなゆるやかな揺れです。</dd></div>
+<div id="camera-camera-target-x-y-z" data-group="Camera · Camera"><dt>Target X / Y / Z<small>初期値: 0<br>範囲: -3 – 3</small></dt><dd><code>Built-in</code>: カメラが見る点です。</dd></div>
+<div id="camera-camera-camera3d-name" data-group="Camera · Camera"><dt>Camera3D Name<small>初期値: <code>Camera3D1</code></small></dt><dd>連動する <code>Camera3D</code> のノード名です。</dd></div>
+<div id="camera-camera-link" data-group="Camera · Camera"><dt>Link</dt><dd><code>Camera3D</code> に連動させます。ノード名を変えたときや、<code>Resolution Gate Fit</code> や回転順を変えたときは、もう一度押します。</dd></div>
+<div id="camera-camera-unlink" data-group="Camera · Camera"><dt>Unlink</dt><dd>連動を解除して <code>Built-in</code> に戻します。</dd></div>
+<div id="camera-camera-gate-fit" data-group="Camera · Camera"><dt>Gate Fit<small>初期値: <code>Height</code></small></dt><dd>カメラの縦横比と画面が異なるとき、どの辺を基準に画角を合わせるかを指定します。Link で Camera3D の設定を読み取ります。</dd></div>
+<div id="camera-camera-rotation-order" data-group="Camera · Camera"><dt>Rotation Order<small>初期値: <code>XYZ</code></small></dt><dd>X・Y・Z 軸の回転を適用する順番です。Camera3D と同じ順番にします。</dd></div>
+<div id="camera-camera-translation-x-y-z" data-group="Camera · Camera"><dt>Translation X / Y / Z<small>初期値: 0 / 0 / 5</small></dt><dd>リンクした Camera3D の各軸の位置です。以降の連動値は Camera3D 側で調整します。</dd></div>
+<div id="camera-camera-pivot-x-y-z" data-group="Camera · Camera"><dt>Pivot X / Y / Z<small>初期値: 0</small></dt><dd>カメラの回転の中心です。</dd></div>
+<div id="camera-camera-rotation-x-y-z" data-group="Camera · Camera"><dt>Rotation X / Y / Z<small>初期値: 0°</small></dt><dd>各軸周りのカメラの回転角です。</dd></div>
+<div id="camera-camera-angle-of-view-2" data-group="Camera · Camera"><dt>Angle of View<small>初期値: 19.264°</small></dt><dd>Camera3D が写す範囲の角度です。</dd></div>
+<div id="camera-camera-aov-type" data-group="Camera · Camera"><dt>AoV Type<small>初期値: 0</small></dt><dd>画角を測る方向を Camera3D の設定に合わせます。</dd></div>
+<div id="camera-camera-aperture-width-aperture-height" data-group="Camera · Camera"><dt>Aperture Width / Aperture Height<small>初期値: 0.831 / 0.468</small></dt><dd>仮想フィルムの幅と高さです。画角と合わせて構図に影響します。</dd></div>
+<div id="camera-camera-use-target" data-group="Camera · Camera"><dt>Use Target<small>初期値: 0</small></dt><dd>指定した目標点にカメラを向けるかどうかを反映します。</dd></div>
+<div id="camera-camera-target-x-y-z-2" data-group="Camera · Camera"><dt>Target X / Y / Z<small>初期値: 0</small></dt><dd>Use Target が有効なときに注視する点の座標です。</dd></div>
+</dl></section><section class="param-group"><h3 id="camera-3d-compositing"><code>3D Compositing</code></h3>
+<dl>
+<div id="camera-3d-compositing-output-depth-z" data-group="Camera · 3D Compositing"><dt>Output Depth (Z)<small>初期値: オフ</small></dt><dd>奥行き（Zチャンネル）を出力して、<code>Merge</code> で3Dオブジェクトと前後関係を合わせられるようにします。1080pで1フレームあたり約1秒遅くなるので、必要なときだけオンにしてください。手順は<a href="#composite-3d">3Dシーンと合成する</a>を参照してください。</dd></div>
+</dl></section><section class="param-group"><h3 id="camera-depth-of-field"><code>Depth of Field</code></h3>
+<dl>
+<div id="camera-depth-of-field-blur-amount" data-group="Camera · Depth of Field"><dt>Blur Amount<small>初期値: 20<br>範囲: 0 – 120</small></dt><dd>ボケの強さです。単位は1080pでのピクセルで、ピントから離れるほど大きくボケます。0でボケません。</dd></div>
+<div id="camera-depth-of-field-focus-offset" data-group="Camera · Depth of Field"><dt>Focus Offset<small>初期値: 0<br>範囲: -3 – 3</small></dt><dd>ピントの位置を前後にずらします。プラスで奥、マイナスで手前です。基準は <code>Built-in</code> では注視点、<code>Camera3D Node</code> では形の中心です。</dd></div>
+<div id="camera-depth-of-field-max-blur" data-group="Camera · Depth of Field"><dt>Max Blur<small>初期値: 40<br>範囲: 1 – 120</small></dt><dd>ボケの半径の上限です。単位は1080pでのピクセルです。極端にボケて重くなるのを防ぎます。</dd></div>
+<div id="camera-depth-of-field-bokeh-brightness" data-group="Camera · Depth of Field"><dt>Bokeh Brightness<small>初期値: 0.5<br>範囲: 0 – 1</small></dt><dd>ボケた点や線の明るさです。低いと物理的に近く暗めに、高いと明るい玉ボケになります。手前のボケが目立つときは下げてください。</dd></div>
+</dl></section><section class="param-group"><h3 id="camera-motion-blur"><code>Motion Blur</code></h3>
+<dl>
+<div id="camera-motion-blur-shutter-angle" data-group="Camera · Motion Blur"><dt>Shutter Angle<small>初期値: 0<br>範囲: 0 – 360</small></dt><dd>モーションブラーの強さです。0で無効、180が映画でよく使う値です。</dd></div>
+<div id="camera-motion-blur-samples" data-group="Camera · Motion Blur"><dt>Samples<small>初期値: 3<br>範囲: 1 – 16</small></dt><dd>ブレを作る分割数です。多いほどなめらかですが、処理時間はほぼこの数に比例して増えます。Fusionの <code>HiQ</code> がオフのときは省略します。</dd></div>
+</dl></section><section class="param-group"><h3 id="camera-lens"><code>Lens</code></h3>
+<dl>
+<div id="camera-lens-vignette" data-group="Camera · Lens"><dt>Vignette<small>初期値: 0.25<br>範囲: 0 – 1</small></dt><dd>画面の四隅を暗くする量です。</dd></div>
+<div id="camera-lens-chromatic-aberration" data-group="Camera · Lens"><dt>Chromatic Aberration<small>初期値: 0<br>範囲: 0 – 1</small></dt><dd>画面の端で色をずらす量です。レンズのにじみのような質感が出ます。</dd></div>
+<div id="camera-lens-near-fade-start-near-fade-end" data-group="Camera · Lens"><dt>Near Fade Start / Near Fade End<small>初期値: 0<br>範囲: 0 – 5</small></dt><dd>カメラに近い点や線を消します。<code>Near Fade Start</code> より近いと透明で、<code>Near Fade End</code> より遠いと通常どおりです。両方0で無効です。</dd></div>
+<div id="camera-lens-far-fade-start-far-fade-end" data-group="Camera · Lens"><dt>Far Fade Start / Far Fade End<small>初期値: 0<br>範囲: 0 – 12</small></dt><dd>カメラから遠い点や線を消します。<code>Far Fade Start</code> より近いと通常どおりで、<code>Far Fade End</code> より遠いと透明です。両方0で無効です。</dd></div>
+</dl></section></details></details><h2 id="specs">仕様と制限</h2>
+<ul>
+  <li>対応OS: Windows</li>
+  <li>動作確認環境: Windows 11、DaVinci Resolve 21.0.2（無料版）、NVIDIA GeForce RTX 4060</li>
+  <li>エディットページのジェネレーターと Fusion に対応します。</li>
+  <li>点の数の上限は30,000です。</li>
+  <li><code>Image / Logo</code> は画像を長辺640程度の細かさで読み取ります。極端に細い文字は、元の画像で大きくしてください。</li>
+  <li>OBJファイルは頂点と面のみを読み込みます。</li>
+  <li>通常はGPUで描画します。GPUでの描画に失敗すると、CPU描画に切り替わり大幅に遅くなります。</li>
+  <li>ボケは点と線ごとの近似で、物理的に厳密なレンズ計算ではありません。</li>
+</ul>
+<h2 id="related">関連ページ</h2>
+<ul>
+  <li><a href="reticulum-install.html">Reticulum のインストール</a></li>
+  <li><a href="reticulum-faq.html">Reticulum のFAQ</a></li>
+  <li><a href="terms.html">利用にあたって</a></li>
+</ul>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
+</html>

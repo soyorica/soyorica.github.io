@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum のインストール | Soyorica</title>
+  <meta name="description" content="Windows 向けのインストール手順です。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="reticulum-install.html" lang="ja" aria-current="true">日本語</a><a href="en/reticulum-install.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>のインストール</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="reticulum-usage.html">使い方</a><a href="reticulum-install.html" aria-current="page">インストール</a><a href="reticulum-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#installation">install.bat でインストール</a><a href="#find-plugin">プラグインを確認する</a><a href="#manual-installation">手動インストール</a><a href="#help">うまくいかない場合</a></nav></details></aside>
+    <article>
+      <p>Windows 向けのインストール手順です。</p>
+<h2 id="installation">install.bat でインストール</h2>
+<ol>
+  <li>DaVinci Resolve を終了します。</li>
+  <li>ダウンロードした <code>Reticulum.zip</code> を右クリックし、「すべて展開」を選びます。</li>
+  <li>展開したフォルダ内の <code>install.bat</code> をダブルクリックします。</li>
+  <li><code>Installation completed successfully.</code> と表示されたら、キーを押して画面を閉じます。</li>
+  <li>DaVinci Resolve を起動します。</li>
+</ol>
+<h2 id="find-plugin">プラグインを確認する</h2>
+<ul>
+  <li>エディットページの「エフェクト」→「ジェネレーター」に Reticulum があるか確認します。</li><li>Fusion で <code>Shift + Space</code> を押し、<code>Reticulum</code> と検索します。Reticulum ノードが追加されたら、正しくインストールされています。</li>
+  <li>使い方については <a href="reticulum-usage.html">Reticulum の使い方</a> を参照してください。</li>
+</ul>
+<h2 id="manual-installation">手動インストール</h2>
+<p><code>install.bat</code> で追加できない場合は、DaVinci Resolve を終了して以下のファイルをコピーします。パスをエクスプローラーのアドレスバーに貼り付けると、フォルダを開けます。</p>
+<h3 id="manual-fuses">Fuse</h3>
+<p>展開した <code>Reticulum</code> フォルダ内の <code>Fuses</code> フォルダにある <code>reticulum.fuse</code> を以下へコピーします。</p>
+<div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>コピー</button>
+  <span class="copy-status" role="status" aria-live="polite"></span>
+</div>
+<h3 id="manual-templates">エディットページ用ジェネレーター</h3><p>同じ配布フォルダの Edit にある Reticulum.setting と Reticulum.png を以下へコピーします。</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>コピー</button>
+  <span class="copy-status" role="status" aria-live="polite"></span>
+</div><p>コピー後、DaVinci Resolve を再起動し、<a href="#find-plugin">プラグインを確認</a>してください。</p>
+<h2 id="help">うまくいかない場合</h2>
+<p>解決しない場合は、<a href="mailto:soyorica.tools@gmail.com?subject=Reticulum">soyorica.tools@gmail.com</a> までお問い合わせください。製品名、Windows と DaVinci Resolve のバージョン、どの手順で何が起きたかをお知らせください。</p>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
+</html>

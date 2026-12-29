@@ -1,100 +1,52 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Soyorica Product Guides</title>
-    <meta name="description" content="Installation instructions, usage guides, and FAQs for Soyorica plugins for DaVinci Resolve / Fusion.">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../assets/style.css">
-    <script src="../assets/site.js" defer></script>
-  </head>
-  <body class="home">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <nav aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">Using Our Products</a>
-        </nav>
-        <div class="languages" aria-label="Language">
-          <a href="../index.html" lang="ja" data-language-switch>日本語</a>
-          <span aria-hidden="true">/</span>
-          <a href="index.html" lang="en" aria-current="true">EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <main id="main" tabindex="-1">
-        <section class="home-intro">
-          <h1>Soyorica Product Guides</h1>
-          <p>Installation instructions, usage guides, and FAQs for Soyorica plugins for DaVinci Resolve / Fusion.</p>
-        </section>
-        <h2 class="products-title" id="plugins">Products</h2>
-        <!-- ADD PRODUCT START: copy one product section below -->
-        <div class="products">
-          <section class="product">
-            <span class="number">01</span>
-            <div class="product-body">
-              <h3>HairSway</h3>
-              <p>A Fusion effect for adding pin-controlled sway to hair, fabric, and cords.</p>
-            </div>
-            <div class="product-links">
-              <a href="hairsway-install.html">Installation</a>
-              <a href="hairsway-usage.html">Usage</a>
-              <a href="hairsway-faq.html">FAQ</a>
-            </div>
-          </section>
-          <section class="product">
-            <span class="number">02</span>
-            <div class="product-body">
-              <h3>MathMotionGraph</h3>
-              <p>A generator for Cartesian, parametric, and polar graphs and inequality regions.</p>
-            </div>
-            <div class="product-links">
-              <a href="mathmotiongraph-install.html">Installation</a>
-              <a href="mathmotiongraph-usage.html">Usage</a>
-              <a href="mathmotiongraph-faq.html">FAQ</a>
-            </div>
-          </section>
-          <section class="product">
-            <span class="number">03</span>
-            <div class="product-body">
-              <h3>MathMotionGraph Lite</h3>
-              <p>The Lite edition for Cartesian graphs and single inequality regions.</p>
-            </div>
-            <div class="product-links">
-              <a href="mathmotiongraph-lite-install.html">Installation</a>
-              <a href="mathmotiongraph-lite-usage.html">Usage</a>
-              <a href="mathmotiongraph-lite-faq.html">FAQ</a>
-            </div>
-          </section>
-          <section class="product">
-            <span class="number">04</span>
-            <div class="product-body">
-              <h3>MathText</h3>
-              <p>A generator for displaying equations using LaTeX-style notation.</p>
-            </div>
-            <div class="product-links">
-              <a href="mathtext-install.html">Installation</a>
-              <a href="mathtext-usage.html">Usage</a>
-              <a href="mathtext-faq.html">FAQ</a>
-            </div>
-          </section>
-        </div>
-        <!-- ADD PRODUCT END -->
-      </main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soyorica Product Guides</title>
+  <meta name="description" content="Installation, usage, parameters and FAQs for Soyorica plugins for DaVinci Resolve and Fusion.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/search-en.js" defer></script><script src="../assets/site.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html" aria-current="page">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../index.html" lang="ja" data-language-switch>日本語</a><a href="index.html" lang="en" aria-current="true">EN</a></nav>
     </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH shop</a>
-          <a href="faq.html#support">Contact</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero">
+      <div><h1>Product guides</h1>
+      <p>Plugins for DaVinci Resolve / Fusion</p></div>
+      <label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" autocomplete="off" aria-label="Search products and parameters" placeholder="Search products and parameters"></label>
+    </section>
+    <h2 id="plugins">Products</h2>
+    <div class="products">
+      <article class="product" id="reticulum"><div class="product-title"><h3><a href="reticulum-usage.html">Reticulum</a></h3></div>
+<div class="edition" data-name="Reticulum"><p>Build animated networks of points, lines and surfaces in 3D space.</p><div class="product-links"><a href="reticulum-usage.html" aria-label="Reticulum Usage">Usage</a><a href="reticulum-install.html" aria-label="Reticulum Install">Install</a><a href="reticulum-faq.html" aria-label="Reticulum FAQ">FAQ</a></div></div>
+</article>
+<article class="product" id="hairsway"><div class="product-title"><h3><a href="hairsway-usage.html">HairSway</a></h3></div>
+<div class="edition" data-name="HairSway"><p>Pin strands of hair or pieces of clothing to add a natural swaying motion to illustrations.</p><div class="product-links"><a href="hairsway-usage.html" aria-label="HairSway Usage">Usage</a><a href="hairsway-install.html" aria-label="HairSway Install">Install</a><a href="hairsway-faq.html" aria-label="HairSway FAQ">FAQ</a></div></div>
+</article>
+<article class="product" id="mathmotiongraph"><div class="product-title"><h3><a href="mathmotiongraph-usage.html">MathMotionGraph</a></h3><div class="editions" role="group" aria-label="Edition" hidden><button aria-pressed="true">Full</button><button aria-pressed="false">Lite</button></div></div>
+<div class="edition" data-name="MathMotionGraph"><strong class="edition-label">Full</strong><p>Plot Cartesian, parametric and polar curves, and shade regions defined by inequalities.</p><div class="product-links"><a href="mathmotiongraph-usage.html" aria-label="MathMotionGraph Usage">Usage</a><a href="mathmotiongraph-install.html" aria-label="MathMotionGraph Install">Install</a><a href="mathmotiongraph-faq.html" aria-label="MathMotionGraph FAQ">FAQ</a></div></div>
+<div class="edition" data-name="MathMotionGraph Lite"><strong class="edition-label">Lite</strong><p>Plot Cartesian functions and shade a single inequality with the Lite edition.</p><div class="product-links"><a href="mathmotiongraph-lite-usage.html" aria-label="MathMotionGraph Lite Usage">Usage</a><a href="mathmotiongraph-lite-install.html" aria-label="MathMotionGraph Lite Install">Install</a><a href="mathmotiongraph-lite-faq.html" aria-label="MathMotionGraph Lite FAQ">FAQ</a></div></div>
+</article>
+<article class="product" id="mathtext"><div class="product-title"><h3><a href="mathtext-usage.html">MathText</a></h3></div>
+<div class="edition" data-name="MathText"><p>Typeset equations with LaTeX notation and animate them character by character.</p><div class="product-links"><a href="mathtext-usage.html" aria-label="MathText Usage">Usage</a><a href="mathtext-install.html" aria-label="MathText Install">Install</a><a href="mathtext-faq.html" aria-label="MathText FAQ">FAQ</a></div></div>
+</article>
+
+    </div>
+    <section id="results" hidden><h2 role="status"></h2><div></div></section>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
 </html>

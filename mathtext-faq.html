@@ -1,61 +1,30 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MathText FAQ | Soyorica</title>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script src="assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="メインメニュー">
-          <a href="index.html">トップ</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">利用にあたって</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="mathtext-faq.html" lang="ja" aria-current="true">日本語</a>
-          <span>/</span>
-          <a href="en/mathtext-faq.html" lang="en" data-language-switch>EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="このページの内容">
-          <p>このページの内容</p>
-          <ul>
-            <li>
-              <a href="#installation">インストールについて</a>
-            </li>
-            <li>
-              <a href="#product">製品について</a>
-            </li>
-            <li>
-              <a href="#support">お問い合わせ</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="この製品のページ">
-          <a href="mathtext-install.html">インストール</a>
-          <a href="mathtext-usage.html">使い方</a>
-          <a href="mathtext-faq.html" aria-current="page">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="section-1">MathText FAQ</h1>
-        <h2 id="installation">インストールについて</h2>
-        <h3 id="bat-error">install.batを実行できません。</h3>
-        <ul>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MathText FAQ | Soyorica</title>
+  <meta name="description" content="解決しない場合は soyorica.tools@gmail.com までご連絡ください。次の情報があると状況を確認しやすくなります。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="mathtext-faq.html" lang="ja" aria-current="true">日本語</a><a href="en/mathtext-faq.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="section-1"><span>MathText</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="mathtext-usage.html">使い方</a><a href="mathtext-install.html">インストール</a><a href="mathtext-faq.html" aria-current="page">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#installation">インストールについて</a><a href="#product">製品について</a><a href="#support">お問い合わせ</a></nav></details></aside>
+    <article>
+      <h2 id="installation">インストールについて</h2>
+        <details class="question"><summary><h3 id="bat-error">install.batを実行できません。</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             様々な原因が考えられるため、確実な解決策を提示することができません。
           </li>
@@ -63,48 +32,17 @@
             そのような場合には、<a href="mathtext-install.html#manual-installation">手動インストール</a> の手順に従ってください。
           </li>
         </ul>
-        <h3 id="missing-plugin">インストールしてもプラグインが表示されません。</h3>
-        <ul>
-          <li>
-            ZIP をすべて展開し、展開先の <code>install.bat</code> を実行したか確認してください。
-          </li>
-          <li>
-            DaVinci Resolve を再起動してください。
-          </li>
-          <li>
-            Fusion のノード検索で確認してください。Fusion では <code>Shift + Space</code> で <code>MathText</code> を検索します。
-          </li>
-          <li>
-            見つからない場合は <a href="mathtext-install.html#manual-installation">手動インストール</a> のコピー先に、対象ファイルがあるか確認してください。
-          </li>
-        </ul>
-        <ul>
-          <li>
-            エディットページの「タイトル」に <code>MathText</code> があるか確認してください。
-          </li>
-        </ul>
-        <h3 id="installer-message">Installation complete. と表示されたのに使えません。</h3>
-        <ul>
-          <li>
-            <code>install.bat</code>
-            だけを別のフォルダに移動せず、同梱ファイルと一緒に実行してください。
-          </li>
-          <li>
-            以下のフォルダに<code>MathText.fuse</code>があるかを確認し、なければ <a href="mathtext-install.html#manual-installation">手動インストール</a> の手順に従ってコピーしてください。
-          </li>
-        </ul>
-        <div class="path-copy">
-          <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
-          <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>コピー</button>
-          <span class="copy-status" role="status" aria-live="polite"></span>
-        </div>
-        <ul>
-          <li>
-            Fusion のノードがあるのにエディットページに表示されない場合は、<a href="mathtext-install.html#manual-templates">Edit のコピー先</a> に <code>MathText.setting</code> と <code>MathText.png</code> があるかも確認してください。
-          </li>
-        </ul>
-        <h3 id="platforms">Mac / Linux でも install.bat を使えますか？</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="missing-plugin">インストールしてもプラグインが表示されません。</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>ZIP をすべて展開し、展開したフォルダの <code>install.bat</code> を実行してから、DaVinci Resolve を再起動してください。</p><ol><li>エディットページで <code>Shift + Space</code> を押し、<code>MathText</code> を検索します。</li><li>見つからない場合は、Fusion ページでも <code>Shift + Space</code> を押し、<code>MathText</code> を検索します。</li></ol><p><strong>Fusion で見つかった場合</strong><br><code>MathText.setting</code> と <code>MathText.png</code> が、次の「タイトル」用フォルダにあるか確認してください。</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Titles</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Titles" hidden>コピー</button>
+  <span class="copy-status" role="status"></span>
+</div><p><strong>Fusion でも見つからない場合</strong><br>次のフォルダに <code>MathText.fuse</code> があるか確認してください。</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>コピー</button>
+  <span class="copy-status" role="status"></span>
+</div><p>ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。</p></div></details><details class="question"><summary><h3 id="installer-message"><code>Installation complete.</code> と表示されたのに使えません。</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p><code>install.bat</code> だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに <code>install.bat</code> を実行してください。</p></div></details><details class="question"><summary><h3 id="platforms">Mac / Linux でも install.bat を使えますか？</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>install.bat</code>
             は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。
@@ -114,8 +52,8 @@
             を参考に、類似するフォルダに各ファイルをコピーしてください。ただし、Windows以外での正常な動作は保証できません。
           </li>
         </ul>
-        <h3 id="updates">更新・アンインストールはどうしますか？</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="updates">更新・アンインストールはどうしますか？</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。
           </li>
@@ -136,15 +74,15 @@
             プラグインを使用中のプロジェクトは、削除後に同じように表示できなくなる場合があります。
           </li>
         </ul>
-        <h2 id="product">製品について</h2>
-        <h3 id="mathtext-fonts">フォントは何をインストールすればいいですか？</h3>
-        <ul>
+        </div></details><h2 id="product">製品について</h2>
+        <details class="question"><summary><h3 id="mathtext-fonts">フォントは何をインストールすればいいですか？</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             MathText は数式用のフォントデータを内蔵しているため、フォントの追加インストールは不要です。
           </li>
         </ul>
-        <h3 id="mathtext-formula">数式が表示されません。</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="mathtext-formula">数式が表示されません。</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>Formula</code>
             に <code>x^2</code> を入力して確認してください。
@@ -164,8 +102,8 @@
             サイズ、配置、色の透明度も確認してください。
           </li>
         </ul>
-        <h3 id="mathtext-location">ジェネレーターに MathText がありません。</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="mathtext-location">ジェネレーターに MathText がありません。</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             MathText はエディットページの「タイトル」に表示されます。
           </li>
@@ -173,7 +111,7 @@
             見つからない場合には、<code>Shift + Space</code>で<code>MathText</code>と検索して、<code>Enter</code>を押してください。
           </li>
         </ul>
-        <h2 id="support">お問い合わせ</h2>
+        </div></details><h2 id="support">お問い合わせ</h2>
         <p>解決しない場合は <a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a> までご連絡ください。次の情報があると状況を確認しやすくなります。</p>
         <ul>
           <li>
@@ -189,17 +127,12 @@
             エラー文や、個人情報を含まない画面のスクリーンショット
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">お問い合わせ</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
 </html>

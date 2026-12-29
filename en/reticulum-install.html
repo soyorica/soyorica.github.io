@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum — Installation | Soyorica</title>
+  <meta name="description" content="Windows installation instructions.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../reticulum-install.html" lang="ja" data-language-switch>日本語</a><a href="reticulum-install.html" lang="en" aria-current="true">EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>— Installation</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="reticulum-usage.html">Usage</a><a href="reticulum-install.html" aria-current="page">Install</a><a href="reticulum-faq.html">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Install with install.bat</a><a href="#find-plugin">Find the plugin</a><a href="#manual-installation">Manual installation</a><a href="#help">If something goes wrong</a></nav></details></aside>
+    <article>
+      <p>Windows installation instructions.</p>
+<h2 id="installation">Install with install.bat</h2>
+<ol>
+  <li>Close DaVinci Resolve.</li>
+  <li>Right-click the downloaded <code>Reticulum.zip</code> and select “Extract All”.</li>
+  <li>Double-click <code>install.bat</code> in the extracted folder.</li>
+  <li>When <code>Installation completed successfully.</code> appears, press a key to close the window.</li>
+  <li>Start DaVinci Resolve.</li>
+</ol>
+<h2 id="find-plugin">Find the plugin</h2>
+<ul>
+  <li>Look for Reticulum under Effects → Generators on the Edit page.</li><li>In Fusion, press <code>Shift + Space</code> and search for <code>Reticulum</code>. If you can add the <code>Reticulum</code> node, it is installed correctly.</li>
+  <li>For usage instructions, see <a href="reticulum-usage.html">Reticulum usage</a>.</li>
+</ul>
+<h2 id="manual-installation">Manual installation</h2>
+<p>If the plugin does not appear after running <code>install.bat</code>, close DaVinci Resolve and copy the file below. Paste the destination into the File Explorer address bar to open the folder.</p>
+<h3 id="manual-fuses">Fuse</h3>
+<p>Copy <code>reticulum.fuse</code> from the extracted <code>Reticulum</code> folder’s <code>Fuses</code> folder to the destination below.</p>
+<div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
+  <span class="copy-status" role="status" aria-live="polite"></span>
+</div>
+<h3 id="manual-templates">Edit page generator</h3><p>Copy Reticulum.setting and Reticulum.png from the package’s Edit folder to this location.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>Copy</button>
+  <span class="copy-status" role="status" aria-live="polite"></span>
+</div><p>After copying, restart DaVinci Resolve and <a href="#find-plugin">find the plugin</a>.</p>
+<h2 id="help">If something goes wrong</h2>
+<p>If you still need help, contact <a href="mailto:soyorica.tools@gmail.com?subject=Reticulum">soyorica.tools@gmail.com</a>. Include the product name, your Windows and DaVinci Resolve versions, the step you reached and what happened.</p>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
+</html>

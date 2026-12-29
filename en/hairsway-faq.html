@@ -1,61 +1,30 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>HairSway FAQ | Soyorica</title>
-    <link rel="stylesheet" href="../assets/style.css">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <script src="../assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">Using Our Products</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="../hairsway-faq.html" lang="ja" data-language-switch>日本語</a>
-          <span>/</span>
-          <a href="hairsway-faq.html" lang="en" aria-current="true">EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="On this page">
-          <p>On this page</p>
-          <ul>
-            <li>
-              <a href="#installation">Installation questions</a>
-            </li>
-            <li>
-              <a href="#product">Product questions</a>
-            </li>
-            <li>
-              <a href="#support">Contact</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="Product pages">
-          <a href="hairsway-install.html">Installation</a>
-          <a href="hairsway-usage.html">Usage</a>
-          <a href="hairsway-faq.html" aria-current="page">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="section-1">HairSway FAQ</h1>
-        <h2 id="installation">Installation questions</h2>
-        <h3 id="bat-error">I cannot run install.bat.</h3>
-        <ul>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HairSway FAQ | Soyorica</title>
+  <meta name="description" content="If you still need help, email soyorica.tools@gmail.com. Include the following to help us investigate:">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../hairsway-faq.html" lang="ja" data-language-switch>日本語</a><a href="hairsway-faq.html" lang="en" aria-current="true">EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="section-1"><span>HairSway</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="hairsway-usage.html">Usage</a><a href="hairsway-install.html">Install</a><a href="hairsway-faq.html" aria-current="page">FAQ</a></nav></div></div>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Installation questions</a><a href="#product">Product questions</a><a href="#support">Contact</a></nav></details></aside>
+    <article>
+      <h2 id="installation">Installation questions</h2>
+        <details class="question"><summary><h3 id="bat-error">I cannot run install.bat.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             There are several possible causes, so we cannot provide one guaranteed solution.
           </li>
@@ -63,37 +32,13 @@
             In this case, follow the <a href="hairsway-install.html#manual-installation">manual installation</a> steps.
           </li>
         </ul>
-        <h3 id="missing-plugin">The plugin does not appear after installation.</h3>
-        <ul>
-          <li>
-            Extract the entire ZIP and run <code>install.bat</code> from the extracted folder.
-          </li>
-          <li>
-            Restart DaVinci Resolve.
-          </li>
-          <li>
-            In Fusion, press <code>Shift + Space</code> and search for <code>HairSway</code>.
-          </li>
-          <li>
-            If it is still missing, check that the files are in the folders listed in <a href="hairsway-install.html#manual-installation">manual installation</a>.
-          </li>
-        </ul>
-        <h3 id="installer-message">It says Installation complete., but the plugin does not work.</h3>
-        <ul>
-          <li>
-            Keep <code>install.bat</code> with the supplied files; do not move it to another folder on its own.
-          </li>
-          <li>
-            Check for <code>HairSway.fuse</code> in the folder below. If it is missing, copy it using <a href="hairsway-install.html#manual-installation">manual installation</a>.
-          </li>
-        </ul>
-        <div class="path-copy">
-          <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
-          <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
-          <span class="copy-status" role="status" aria-live="polite"></span>
-        </div>
-        <h3 id="platforms">Can I run install.bat on Mac / Linux?</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="missing-plugin">The plugin does not appear after installation.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>Extract the entire ZIP, run <code>install.bat</code> from the extracted folder, then restart DaVinci Resolve.</p><p>Use HairSway on the Fusion page. Press <code>Shift + Space</code> and search for <code>HairSway</code>.</p><p><strong>If it is missing in Fusion</strong><br>Check that <code>HairSway.fuse</code> is in this folder.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
+  <span class="copy-status" role="status"></span>
+</div><p>If a file is missing, close DaVinci Resolve, copy the missing file from the extracted package, then restart DaVinci Resolve.</p></div></details><details class="question"><summary><h3 id="installer-message">The installer says <code>Installation complete.</code>, but the plugin is unavailable.</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>Moving <code>install.bat</code> on its own prevents the installer from copying the other files. Extract the entire ZIP again and run <code>install.bat</code> without changing the folder structure.</p></div></details><details class="question"><summary><h3 id="platforms">Can I run install.bat on Mac / Linux?</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>install.bat</code>
             is for Windows. These paths and installation steps are also for Windows.
@@ -102,8 +47,8 @@
             Use <a href="hairsway-install.html#manual-installation">manual installation</a> as a reference to copy files to the corresponding folders. Correct operation outside Windows is not guaranteed.
           </li>
         </ul>
-        <h3 id="updates">How do I update or uninstall the plugin?</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="updates">How do I update or uninstall the plugin?</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Before updating, back up projects in use and the previous version’s files.
           </li>
@@ -123,14 +68,14 @@
             Projects using the removed plugin may no longer render as before.
           </li>
         </ul>
-        <h2 id="product">Product questions</h2>
-        <h3 id="hairsway-motion">Nothing moves after I add the effect.</h3>
-        <ul>
+        </div></details><h2 id="product">Product questions</h2>
+        <details class="question"><summary><h3 id="hairsway-motion">Nothing moves after I add the effect.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Check the node connections: the node for the image you want to animate → <code>HairSway</code> → <code>MediaOut</code>.
           </li>
           <li>
-            Check the overall <code>Enable</code> control and the group&#x27;s <code>Enable Sway</code> control. Only Sway 1 is enabled by default.
+            Check the overall <code>Enable</code> control and the group's <code>Enable Sway</code> control. Only Sway 1 is enabled by default.
           </li>
           <li>
             Place the pins on the area you want to move, and check that the sway amount and <code>Mix</code> are not zero.
@@ -139,25 +84,25 @@
             Play the timeline to see the motion.
           </li>
         </ul>
-        <h3 id="hairsway-anchors">The face or background moves too.</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="hairsway-anchors">The face or background moves too.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Reduce <code>Influence Radius</code> to cover only the required area.
           </li>
           <li>
-            Place <code>Anchor</code> pins in the <code>Protection</code> tab on areas that should remain still.
+            Place <code>Protection Pin</code> handles in the <code>Protection</code> tab on areas that should remain still.
           </li>
           <li>
             Use <code>Root Lock</code> / <code>Root Protection</code> to protect the root area.
           </li>
         </ul>
-        <h3 id="hairsway-performance">Performance is slow.</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="hairsway-performance">Performance is slow.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Disable <code>Enable Sway</code> for unused groups.
           </li>
           <li>
-            Limit each group&#x27;s <code>Influence Radius</code> to the required area.
+            Limit each group's <code>Influence Radius</code> to the required area.
           </li>
         </ul>
         <ul>
@@ -165,7 +110,7 @@
             Try lowering the playback resolution or using caching.
           </li>
         </ul>
-        <h2 id="support">Contact</h2>
+        </div></details><h2 id="support">Contact</h2>
         <p>If you still need help, email <a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a>. Include the following to help us investigate:</p>
         <ul>
           <li>
@@ -181,17 +126,12 @@
             Error messages or screenshots without personal information
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">Contact</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
 </html>

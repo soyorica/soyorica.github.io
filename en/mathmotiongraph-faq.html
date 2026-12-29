@@ -1,61 +1,30 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MathMotionGraph FAQ | Soyorica</title>
-    <link rel="stylesheet" href="../assets/style.css">
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-    <script src="../assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">Using Our Products</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="../mathmotiongraph-faq.html" lang="ja" data-language-switch>日本語</a>
-          <span>/</span>
-          <a href="mathmotiongraph-faq.html" lang="en" aria-current="true">EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="On this page">
-          <p>On this page</p>
-          <ul>
-            <li>
-              <a href="#installation">Installation questions</a>
-            </li>
-            <li>
-              <a href="#product">Product questions</a>
-            </li>
-            <li>
-              <a href="#support">Contact</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="Product pages">
-          <a href="mathmotiongraph-install.html">Installation</a>
-          <a href="mathmotiongraph-usage.html">Usage</a>
-          <a href="mathmotiongraph-faq.html" aria-current="page">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="section-1">MathMotionGraph FAQ</h1>
-        <h2 id="installation">Installation questions</h2>
-        <h3 id="bat-error">I cannot run install.bat.</h3>
-        <ul>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MathMotionGraph FAQ | Soyorica</title>
+  <meta name="description" content="If you still need help, email soyorica.tools@gmail.com. Include the following to help us investigate:">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="Main menu"><a href="index.html">Products</a><a href="faq.html">FAQ</a><a href="terms.html">Terms of use</a></nav>
+      <nav class="languages" aria-label="Language"><a href="../mathmotiongraph-faq.html" lang="ja" data-language-switch>日本語</a><a href="mathmotiongraph-faq.html" lang="en" aria-current="true">EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="section-1"><span>MathMotionGraph</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="mathmotiongraph-usage.html">Usage</a><a href="mathmotiongraph-install.html">Install</a><a href="mathmotiongraph-faq.html" aria-current="page">FAQ</a></nav><a class="other-version" href="mathmotiongraph-lite-faq.html">Lite edition</a></div></div>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Installation questions</a><a href="#product">Product questions</a><a href="#support">Contact</a></nav></details></aside>
+    <article>
+      <h2 id="installation">Installation questions</h2>
+        <details class="question"><summary><h3 id="bat-error">I cannot run install.bat.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             There are several possible causes, so we cannot provide one guaranteed solution.
           </li>
@@ -63,47 +32,17 @@
             In this case, follow the <a href="mathmotiongraph-install.html#manual-installation">manual installation</a> steps.
           </li>
         </ul>
-        <h3 id="missing-plugin">The plugin does not appear after installation.</h3>
-        <ul>
-          <li>
-            Extract the entire ZIP and run <code>install.bat</code> from the extracted folder.
-          </li>
-          <li>
-            Restart DaVinci Resolve.
-          </li>
-          <li>
-            In Fusion, press <code>Shift + Space</code> and search for <code>MathMotionGraph</code>.
-          </li>
-          <li>
-            If it is still missing, check that the files are in the folders listed in <a href="mathmotiongraph-install.html#manual-installation">manual installation</a>.
-          </li>
-        </ul>
-        <ul>
-          <li>
-            On the Edit page, check Generators for <code>MathMotionGraph</code>.
-          </li>
-        </ul>
-        <h3 id="installer-message">It says Installation complete., but the plugin does not work.</h3>
-        <ul>
-          <li>
-            Keep <code>install.bat</code> with the supplied files; do not move it to another folder on its own.
-          </li>
-          <li>
-            Check for <code>MathMotionGraph.fuse</code> in the folder below. If it is missing, copy it using <a href="mathmotiongraph-install.html#manual-installation">manual installation</a>.
-          </li>
-        </ul>
-        <div class="path-copy">
-          <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
-          <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
-          <span class="copy-status" role="status" aria-live="polite"></span>
-        </div>
-        <ul>
-          <li>
-            If the Fusion node is available but the Edit template is missing, check <code>MathMotionGraph.setting</code> and <code>MathMotionGraph.png</code> in the <a href="mathmotiongraph-install.html#manual-templates">Edit destination</a>.
-          </li>
-        </ul>
-        <h3 id="platforms">Can I run install.bat on Mac / Linux?</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="missing-plugin">The plugin does not appear after installation.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>Extract the entire ZIP, run <code>install.bat</code> from the extracted folder, then restart DaVinci Resolve.</p><ol><li>On the Edit page, press <code>Shift + Space</code> and search for <code>MathMotionGraph</code>.</li><li>If you cannot find it, switch to the Fusion page, press <code>Shift + Space</code> and search for <code>MathMotionGraph</code> again.</li></ol><p><strong>If it appears in Fusion</strong><br>Check that both <code>MathMotionGraph.setting</code> and <code>MathMotionGraph.png</code> are in this Generators folder.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>Copy</button>
+  <span class="copy-status" role="status"></span>
+</div><p><strong>If it is missing in Fusion too</strong><br>Check that <code>MathMotionGraph.fuse</code> is in this folder.</p><div class="path-copy">
+  <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
+  <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
+  <span class="copy-status" role="status"></span>
+</div><p>If a file is missing, close DaVinci Resolve, copy the missing file from the extracted package, then restart DaVinci Resolve.</p></div></details><details class="question"><summary><h3 id="installer-message">The installer says <code>Installation complete.</code>, but the plugin is unavailable.</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>Moving <code>install.bat</code> on its own prevents the installer from copying the other files. Extract the entire ZIP again and run <code>install.bat</code> without changing the folder structure.</p></div></details><details class="question"><summary><h3 id="platforms">Can I run install.bat on Mac / Linux?</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>install.bat</code>
             is for Windows. These paths and installation steps are also for Windows.
@@ -112,8 +51,8 @@
             Use <a href="mathmotiongraph-install.html#manual-installation">manual installation</a> as a reference to copy files to the corresponding folders. Correct operation outside Windows is not guaranteed.
           </li>
         </ul>
-        <h3 id="updates">How do I update or uninstall the plugin?</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="updates">How do I update or uninstall the plugin?</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Before updating, back up projects in use and the previous version’s files.
           </li>
@@ -133,9 +72,9 @@
             Projects using the removed plugin may no longer render as before.
           </li>
         </ul>
-        <h2 id="product">Product questions</h2>
-        <h3 id="graph-fonts">Numbers or tick labels are missing.</h3>
-        <ul>
+        </div></details><h2 id="product">Product questions</h2>
+        <details class="question"><summary><h3 id="graph-fonts">Numbers or tick labels are missing.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Install the <code>.otf</code> files in the supplied <code>Fonts</code> folder and restart DaVinci Resolve. <code>install.bat</code> does not install fonts automatically.
           </li>
@@ -146,8 +85,8 @@
             Check that axis labels or <code>Guide Values</code> are enabled.
           </li>
         </ul>
-        <h3 id="graph-formula">My graph is not visible.</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="graph-formula">My graph is not visible.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Start with a simple expression such as <code>y = sin(x)</code>.
           </li>
@@ -164,8 +103,8 @@
             Lite does not support parametric or polar modes, or combined <code>AND</code> / <code>OR</code> conditions.
           </li>
         </ul>
-        <h3 id="lite-difference">How does Lite differ from the full version?</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="lite-difference">How does Lite differ from the full version?</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Lite includes Cartesian graphs, single inequalities, moving points, axes, and grids.
           </li>
@@ -176,8 +115,8 @@
             See the <a href="mathmotiongraph-lite-usage.html#lite-comparison">comparison with the full version</a>.
           </li>
         </ul>
-        <h3 id="graph-performance">Graph rendering is slow.</h3>
-        <ul>
+        </div></details><details class="question"><summary><h3 id="graph-performance">Graph rendering is slow.</h3>
+        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             Try lowering <code>Region Resolution</code> under <code>advanced</code>.
           </li>
@@ -188,7 +127,7 @@
             Try lowering the playback resolution or using caching.
           </li>
         </ul>
-        <h2 id="support">Contact</h2>
+        </div></details><h2 id="support">Contact</h2>
         <p>If you still need help, email <a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a>. Include the following to help us investigate:</p>
         <ul>
           <li>
@@ -204,17 +143,12 @@
             Error messages or screenshots without personal information
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">Contact</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">Contact</a>
+    <a href="https://soyorica.booth.pm/">BOOTH shop</a>
+  </footer>
+</body>
 </html>

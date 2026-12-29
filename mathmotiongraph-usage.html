@@ -1,68 +1,28 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MathMotionGraph の使い方 | Soyorica</title>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script src="assets/site.js" defer></script>
-  </head>
-  <body class="document">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="36" height="36"><span>Soyorica</span></a>
-        <!-- COMMON LINKS: same-language home, FAQ and terms -->
-        <nav aria-label="メインメニュー">
-          <a href="index.html">トップ</a>
-          <a href="faq.html">FAQ</a>
-          <a href="terms.html">利用にあたって</a>
-        </nav>
-        <!-- LANGUAGE LINKS: the same filename in the other language folder -->
-        <div class="languages">
-          <a href="mathmotiongraph-usage.html" lang="ja" aria-current="true">日本語</a>
-          <span>/</span>
-          <a href="en/mathmotiongraph-usage.html" lang="en" data-language-switch>EN</a>
-        </div>
-      </div>
-    </header>
-    <div class="page-layout">
-      <aside class="toc">
-        <nav aria-label="このページの内容">
-          <p>このページの内容</p>
-          <ul>
-            <li>
-              <a href="#graph-first">基本的な使い方</a>
-            </li>
-            <li>
-              <a href="#graph-modes">描画モードと入力例</a>
-            </li>
-            <li>
-              <a href="#graph-animation">アニメーションを作る</a>
-            </li>
-            <li>
-              <a href="#graph-settings">主な設定</a>
-            </li>
-            <li>
-              <a href="#graph-formulas">利用できる数式</a>
-            </li>
-            <li>
-              <a href="#related">関連ページ</a>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <main id="main" tabindex="-1">
-        <!-- PRODUCT LINKS: installation, usage and FAQ for this product -->
-        <nav class="product-nav" aria-label="この製品のページ">
-          <a href="mathmotiongraph-install.html">インストール</a>
-          <a href="mathmotiongraph-usage.html" aria-current="page">使い方</a>
-          <a href="mathmotiongraph-faq.html">FAQ</a>
-        </nav>
-        <!-- CONTENT START: edit this area if editing HTML directly -->
-        <h1 id="mathmotiongraph">MathMotionGraph の使い方</h1>
-        <p>直交座標・媒介変数・極座標のグラフと、不等式の領域を描画するジェネレーターです。</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MathMotionGraph の使い方 | Soyorica</title>
+  <meta name="description" content="直交座標・媒介変数・極座標のグラフと、不等式の領域を描画するジェネレーターです。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="document">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Soyorica</a>
+      <nav class="menu" aria-label="メインメニュー"><a href="index.html">製品一覧</a><a href="faq.html">FAQ</a><a href="terms.html">利用にあたって</a></nav>
+      <nav class="languages" aria-label="言語"><a href="mathmotiongraph-usage.html" lang="ja" aria-current="true">日本語</a><a href="en/mathmotiongraph-usage.html" lang="en" data-language-switch>EN</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap layout" tabindex="-1">
+    <div class="guide-head"><h1 id="mathmotiongraph"><span>MathMotionGraph</span> <span>の使い方</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="mathmotiongraph-usage.html" aria-current="page">使い方</a><a href="mathmotiongraph-install.html">インストール</a><a href="mathmotiongraph-faq.html">FAQ</a></nav><a class="other-version" href="mathmotiongraph-lite-usage.html">Lite 版を見る</a></div></div>
+    <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#graph-first">基本的な使い方</a><a href="#graph-modes">描画モードと入力例</a><a href="#graph-animation">アニメーションを作る</a><a href="#graph-formulas">利用できる数式</a><a href="#parameters">パラメータ一覧</a><a href="#tab-graph">Graph</a><a href="#tab-animation">Animation</a><a href="#tab-style">Style</a><a href="#tab-canvas">Canvas</a><a href="#tab-advanced">Advanced</a><a href="#related">関連ページ</a></nav></details></aside>
+    <article>
+      <p>直交座標・媒介変数・極座標のグラフと、不等式の領域を描画するジェネレーターです。</p>
         <h2 id="graph-first">基本的な使い方</h2>
         <ol>
           <li>
@@ -146,51 +106,6 @@
             領域を出現させる：<code>Region Animation</code> から <code>Wipe</code> / <code>Trace then Fill</code> / <code>Trace and Fill</code> を選びます。
           </li>
         </ul>
-        <h2 id="graph-settings">主な設定</h2>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">設定</th>
-                <th scope="col">内容</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Graph Type / Formula</td>
-                <td>描画モードと数式</td>
-              </tr>
-              <tr>
-                <td>Add Second Curve / Fill Between</td>
-                <td>2本目の曲線と、曲線間の塗りつぶし</td>
-              </tr>
-              <tr>
-                <td>Constants a, b, c, d</td>
-                <td>数式で使用する調整可能な定数</td>
-              </tr>
-              <tr>
-                <td>Moving Point / Guide Values</td>
-                <td>移動点・補助線・座標値の表示</td>
-              </tr>
-              <tr>
-                <td>Boundary / Region</td>
-                <td>線と塗りつぶしの色・透明度</td>
-              </tr>
-              <tr>
-                <td>View / Keep Equal Scale</td>
-                <td>表示範囲と縦横の単位の比率</td>
-              </tr>
-              <tr>
-                <td>Axes / Grid / Background</td>
-                <td>軸・目盛り・グリッド・背景</td>
-              </tr>
-              <tr>
-                <td>Curve Samples / Region Resolution</td>
-                <td>曲線の滑らかさと領域の描画解像度</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
         <h2 id="graph-formulas">利用できる数式</h2>
         <ul>
           <li>
@@ -209,7 +124,83 @@
             標準の数値フォントは New Computer Modern Math です。別のインストール済みフォントに変更することもできます。
           </li>
         </ul>
-        <h2 id="related">関連ページ</h2>
+        <details class="reference"><summary><h2 id="parameters">パラメータ一覧</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="パラメータ名や説明で絞り込む" placeholder="パラメータ名や説明で絞り込む"></label><span role="status"></span></div><p>インスペクタの表示名で探せます。選んだモードやオンにした機能によって、表示される項目が変わります。</p><details class="param-section"><summary><h2 id="tab-graph">Graph</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="graph-settings"><dl>
+<div id="graph-settings-graph-type" data-group="Graph"><dt>Graph Type</dt><dd>Cartesian（直交座標）、Parametric（媒介変数）、Polar（極座標）から描き方を選びます。</dd></div>
+<div id="graph-settings-formula" data-group="Graph"><dt>Formula</dt><dd>直交座標の式を入力します。例として y = x^2 は放物線、y &lt; x^2 はその下側の領域を描きます。</dd></div>
+<div id="graph-settings-parametric-shape" data-group="Graph"><dt>Parametric Shape</dt><dd>Curve (t) は 1 変数で曲線を、Region (t, s) は 2 変数で領域を描きます。</dd></div>
+<div id="graph-settings-x-t-x-t-s" data-group="Graph"><dt>x(t) / x(t, s)</dt><dd>媒介変数から横座標を求める式です。単位円なら cos(t) を入力します。</dd></div>
+<div id="graph-settings-y-t-y-t-s" data-group="Graph"><dt>y(t) / y(t, s)</dt><dd>媒介変数から縦座標を求める式です。単位円なら sin(t) を入力します。</dd></div>
+<div id="graph-settings-r" data-group="Graph"><dt>r(θ)</dt><dd>原点からの距離を角度 theta の式で入力します。</dd></div>
+<div id="graph-settings-add-second-curve" data-group="Graph"><dt>Add Second Curve</dt><dd>直交座標の関数にもう 1 本の曲線を追加します。</dd></div>
+<div id="graph-settings-second-y" data-group="Graph"><dt>Second y</dt><dd>2 本目の曲線の右辺を入力します。例として -sin(x) を試せます。</dd></div>
+<div id="graph-settings-t-min-t-max" data-group="Graph"><dt>t Min / t Max</dt><dd>媒介変数 t の開始値と終了値です。円を一周描くには 0 から約 6.283 にします。</dd></div>
+<div id="graph-settings-s-min-s-max" data-group="Graph"><dt>s Min / s Max</dt><dd>Region (t, s) で 2 つ目の変数 s が動く範囲です。</dd></div>
+<div id="graph-settings-theta-min-theta-max" data-group="Graph"><dt>Theta Min / Theta Max</dt><dd>極座標で描く角度の始点と終点をラジアンで指定します。</dd></div>
+<div id="graph-settings-constants-a-b-c-d" data-group="Graph"><dt>Constants (a, b, c, d)</dt><dd>式中の a、b、c、d にそれぞれ数値を割り当てます。y = a*sin(b*x) では a が振幅、b が波の細かさを変えます。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-animation">Animation</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-animation"><dl>
+<div id="param-animation-region-animation" data-group="Animation"><dt>Region Animation</dt><dd>Wipe は領域を順に表示し、Trace then Fill は輪郭を描いてから、Trace and Fill は輪郭と同時に塗ります。</dd></div>
+<div id="param-animation-fill-starts-at" data-group="Animation"><dt>Fill Starts At</dt><dd>Trace then Fill で塗り始める進行度です。0.8 なら最後の 20% で塗ります。</dd></div>
+<div id="param-animation-draw-start" data-group="Animation"><dt>Draw Start</dt><dd>描画区間の始点です。0 から増やすと線の先頭側が消えていきます。</dd></div>
+<div id="param-animation-draw-end" data-group="Animation"><dt>Draw End</dt><dd>描画区間の終点です。0 から 1 に動かすと最後まで描きます。</dd></div>
+<div id="param-animation-moving-point" data-group="Animation"><dt>Moving Point</dt><dd>グラフ上に位置を動かせる点を表示します。</dd></div>
+<div id="param-animation-boundary-path" data-group="Animation"><dt>Boundary Path</dt><dd>境界線が複数に分かれているとき、点がたどる経路を番号で選びます。</dd></div>
+<div id="param-animation-closed-path-offset" data-group="Animation"><dt>Closed Path Offset</dt><dd>閉じた経路で点の出発位置をずらします。0.5 で半周ずれます。</dd></div>
+<div id="param-animation-reverse-direction" data-group="Animation"><dt>Reverse Direction</dt><dd>境界線上を点が進む向きを反転します。</dd></div>
+<div id="param-animation-point-position" data-group="Animation"><dt>Point Position</dt><dd>点の位置です。0 が経路の始点、1 が終点です。</dd></div>
+<div id="param-animation-point-size" data-group="Animation"><dt>Point Size</dt><dd>点の大きさを変えます。</dd></div>
+<div id="param-animation-point-color" data-group="Animation"><dt>Point Color</dt><dd>点の色を設定します。</dd></div>
+<div id="param-animation-vertical-guide" data-group="Animation"><dt>Vertical Guide</dt><dd>点から x 軸へ垂直に補助線を引きます。</dd></div>
+<div id="param-animation-horizontal-guide" data-group="Animation"><dt>Horizontal Guide</dt><dd>点から y 軸へ水平に補助線を引きます。</dd></div>
+<div id="param-animation-radial-guide" data-group="Animation"><dt>Radial Guide</dt><dd>原点と点を直線で結びます。</dd></div>
+<div id="param-animation-guide-values" data-group="Animation"><dt>Guide Values</dt><dd>縦・横の補助線に対応する座標値を表示します。</dd></div>
+<div id="param-animation-guide-value-color" data-group="Animation"><dt>Guide Value Color</dt><dd>補助線に添える数値の色です。</dd></div>
+<div id="param-animation-guide-value-size" data-group="Animation"><dt>Guide Value Size</dt><dd>補助線の数値の文字サイズです。</dd></div>
+<div id="param-animation-guide-value-font" data-group="Animation"><dt>Guide Value Font</dt><dd>補助線の数値に使うフォントを選びます。</dd></div>
+<div id="param-animation-guide-font-style" data-group="Animation"><dt>Guide Font Style</dt><dd>選んだフォントの太さや書体を指定します。</dd></div>
+<div id="param-animation-guide-decimals" data-group="Animation"><dt>Guide Decimals</dt><dd>座標値を小数点以下何桁まで表示するかを決めます。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-style-boundary">Boundary</h3><dl>
+<div id="param-style-boundary-show-boundary" data-group="Style · Boundary"><dt>Show Boundary</dt><dd>不等式などの境界線を表示します。塗りだけを残すにはオフにします。</dd></div>
+<div id="param-style-boundary-width" data-group="Style · Boundary"><dt>Width</dt><dd>曲線や境界線の太さです。</dd></div>
+<div id="param-style-boundary-boundary-color" data-group="Style · Boundary"><dt>Boundary Color</dt><dd>曲線や境界線の色と不透明度です。</dd></div>
+<div id="param-style-boundary-strict-boundary-dashes" data-group="Style · Boundary"><dt>Strict Boundary Dashes</dt><dd>不等号 &lt; や &gt; の境界に使う破線を自動で整えるか、長さと間隔を手動で決めます。</dd></div>
+<div id="param-style-boundary-dash-length-px" data-group="Style · Boundary"><dt>Dash Length (px)</dt><dd>Custom のときの破線 1 本分の長さです。</dd></div>
+<div id="param-style-boundary-gap-px" data-group="Style · Boundary"><dt>Gap (px)</dt><dd>Custom のときの破線と破線の間隔です。</dd></div>
+<div id="param-style-boundary-second-width" data-group="Style · Boundary"><dt>Second Width</dt><dd>2 本目の曲線の太さです。</dd></div>
+<div id="param-style-boundary-second-boundary-color" data-group="Style · Boundary"><dt>Second Boundary Color</dt><dd>2 本目の曲線の色と不透明度です。</dd></div>
+</dl></section><section class="param-group"><h3 id="param-style-region">Region</h3><dl>
+<div id="param-style-region-fill-region" data-group="Style · Region"><dt>Fill Region</dt><dd>条件を満たす領域を塗りつぶします。</dd></div>
+<div id="param-style-region-fill-between-curves" data-group="Style · Region"><dt>Fill Between Curves</dt><dd>直交座標の 2 本の曲線の間を塗ります。</dd></div>
+<div id="param-style-region-fill-closed-curve" data-group="Style · Region"><dt>Fill Closed Curve</dt><dd>媒介変数や極座標で描いた閉曲線の内側を塗ります。</dd></div>
+<div id="param-style-region-region-color" data-group="Style · Region"><dt>Region Color</dt><dd>塗りつぶしの色と不透明度です。背後の映像を見せるには Alpha を下げます。</dd></div>
+</dl></section><section class="param-group"><h3 id="param-channels">色の調整</h3><dl>
+<div id="param-channels-red-green-blue-alpha" data-group="Style · 色の調整"><dt>Red / Green / Blue / Alpha</dt><dd>各色の赤・緑・青の成分を調整します。Alpha がある色は 0 で透明、1 で不透明です。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-canvas">Canvas</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-canvas-view">View</h3><dl>
+<div id="param-canvas-view-x-min-x-max" data-group="Canvas · View"><dt>X Min / X Max</dt><dd>表示したい x 座標の最小値と最大値です。</dd></div>
+<div id="param-canvas-view-y-min-y-max" data-group="Canvas · View"><dt>Y Min / Y Max</dt><dd>表示したい y 座標の最小値と最大値です。</dd></div>
+<div id="param-canvas-view-keep-equal-scale" data-group="Canvas · View"><dt>Keep Equal Scale</dt><dd>縦横の 1 目盛りを同じ長さに保ちます。円を正円で見せたいときに有効です。</dd></div>
+</dl></section><section class="param-group"><h3 id="param-canvas-axes">Axes</h3><dl>
+<div id="param-canvas-axes-axes" data-group="Canvas · Axes"><dt>Axes</dt><dd>x 軸と y 軸を表示します。</dd></div>
+<div id="param-canvas-axes-arrowheads" data-group="Canvas · Axes"><dt>Arrowheads</dt><dd>軸の先端に矢印を付けます。</dd></div>
+<div id="param-canvas-axes-axis-color" data-group="Canvas · Axes"><dt>Axis Color</dt><dd>座標軸の色と不透明度です。</dd></div>
+<div id="param-canvas-axes-axis-width" data-group="Canvas · Axes"><dt>Axis Width</dt><dd>座標軸の線の太さです。</dd></div>
+<div id="param-canvas-axes-arrowhead-size" data-group="Canvas · Axes"><dt>Arrowhead Size</dt><dd>軸の矢印の大きさです。</dd></div>
+<div id="param-canvas-axes-axis-number" data-group="Canvas · Axes"><dt>Axis Number</dt><dd>軸に目盛りの数値を表示します。</dd></div>
+<div id="param-canvas-axes-x-number-step-y-number-step" data-group="Canvas · Axes"><dt>X Number Step / Y Number Step</dt><dd>x 軸・y 軸で数値を表示する間隔です。文字が重なる場合は値を上げます。</dd></div>
+<div id="param-canvas-axes-number-size" data-group="Canvas · Axes"><dt>Number Size</dt><dd>目盛りの文字サイズです。</dd></div>
+<div id="param-canvas-axes-number-font" data-group="Canvas · Axes"><dt>Number Font</dt><dd>目盛りの数値に使うフォントです。</dd></div>
+<div id="param-canvas-axes-font-style" data-group="Canvas · Axes"><dt>Font Style</dt><dd>目盛りのフォントで使える太さや書体を選びます。</dd></div>
+</dl></section><section class="param-group"><h3 id="param-canvas-grid">Grid</h3><dl>
+<div id="param-canvas-grid-grid" data-group="Canvas · Grid"><dt>Grid</dt><dd>背景に格子線を表示します。</dd></div>
+<div id="param-canvas-grid-grid-step-x-grid-step-y" data-group="Canvas · Grid"><dt>Grid Step X / Grid Step Y</dt><dd>X は縦線の横間隔、Y は横線の縦間隔です。</dd></div>
+<div id="param-canvas-grid-grid-color" data-group="Canvas · Grid"><dt>Grid Color</dt><dd>格子線の色と不透明度です。</dd></div>
+</dl></section><section class="param-group"><h3 id="param-canvas-background">Background</h3><dl>
+<div id="param-canvas-background-transparent" data-group="Canvas · Background"><dt>Transparent</dt><dd>背景を透明にして、下のトラックの映像を見せます。</dd></div>
+<div id="param-canvas-background-background-color" data-group="Canvas · Background"><dt>Background Color</dt><dd>Transparent をオフにしたときの背景色と不透明度です。</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-advanced">Advanced</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-advanced"><dl>
+<div id="param-advanced-region-resolution-long-edge" data-group="Advanced"><dt>Region Resolution (long edge)</dt><dd>不等式などを計算する格子の長辺の解像度です。上げると境界が細かくなり、処理が重くなります。</dd></div>
+<div id="param-advanced-curve-samples" data-group="Advanced"><dt>Curve Samples</dt><dd>曲線を描くために計算する点の数です。線が角張るときは増やします。</dd></div>
+<div id="param-advanced-region-t-samples-region-s-samples" data-group="Advanced"><dt>Region t Samples / Region s Samples</dt><dd>媒介変数で領域を描く際の t 方向と s 方向の分割の細かさです。</dd></div>
+</dl></section></details></details><h2 id="related">関連ページ</h2>
         <ul>
           <li>
             <a href="mathmotiongraph-install.html">MathMotionGraph のインストール</a>
@@ -218,20 +209,15 @@
             <a href="mathmotiongraph-faq.html">MathMotionGraph のFAQ</a>
           </li>
           <li>
-            <a href="https://youtu.be/MvySkQBW2us">Editページだけで数式のグラフを描く方法｜Davinci resolve</a>（Youtubeへ遷移します）
+            <a href="https://youtu.be/MvySkQBW2us">エディットページだけで数式のグラフを描く方法｜DaVinci Resolve</a>
           </li>
         </ul>
-        <!-- CONTENT END -->
-      </main>
-    </div>
-    <footer>
-      <div class="footer-inner">
-        <span>© Soyorica</span>
-        <div>
-          <a href="https://soyorica.booth.pm/">BOOTH</a>
-          <a href="faq.html#support">お問い合わせ</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Soyorica</span>
+    <a href="faq.html#support">お問い合わせ</a>
+    <a href="https://soyorica.booth.pm/">BOOTH ショップ</a>
+  </footer>
+</body>
 </html>
