@@ -123,10 +123,15 @@ dd code { font-weight:600 }
 .path-copy code { font: .94rem/1.65 Consolas,monospace; flex:1 1 250px }
 .copy-status:empty { display:none }
 .copy-status { width:100%; font-size:.9rem }
+/* Hero shop link */
+.hero p a { font-weight:600; text-decoration:underline }
+.hero p a:hover { text-decoration-thickness:2px }
+
 .table-scroll { overflow:auto; border-radius:4px }
-table { border-spacing:0; width:100%; text-align:left; font-size:.94rem }
+table { border-spacing:0; width:100%; text-align:left; font-size:.94rem; overflow-wrap:break-word }
 td,th { padding:14px 16px; vertical-align:top }
-th { background:var(--blue) }
+th { background:var(--blue); white-space:nowrap }
+td:first-child { overflow-wrap:normal; word-break:normal }
 tr:nth-child(even) td { background:var(--page) }
 .reticulum-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(216px,100%),1fr)); gap:24px 16px; margin-top:24px }
 figure img { display:block; width:100%; height:auto; border-radius:4px }
@@ -140,7 +145,7 @@ dl > div { display:grid; grid-template-columns:30% minmax(0,1fr); gap:24px; padd
 dl > div:nth-child(odd) { background:var(--page) }
 dt { font-weight:700; color:var(--accent) }
 dt small { display:block; font-size:.875rem; margin-top:4px; line-height:1.65; font-weight:400; color:var(--muted) }
-dl > div:target dt::before { content:attr(data-group); display:block; font-size:.875rem; font-weight:500; margin-bottom:6px }
+dl > div:target dt::before { content:attr(data-group); display:block; font-size:.875rem; font-weight:500; margin-bottom:6px; color:var(--muted) }
 dl > div:target,figure:target { background:var(--blue); border-radius:4px }
 .reference > summary { background:var(--soft); border-radius:4px; padding:14px 16px }
 .reference > summary:hover { background:var(--blue) }
@@ -245,8 +250,7 @@ body:has(.reference:not([open])) .toc a[href^="#tab-"] { display:none }
 .product h3 a { text-decoration:none }
 .product h3 a:hover { text-decoration:underline }
 .guide-head h1 span { display:inline-block; max-width:100%; word-break:keep-all }
-a[href^="https://soyorica.booth.pm/"]::after,
-a[href^="https://youtu.be/"]::after { content:"↗"; font-size:.88em; margin-left:.25em }
+a[href^="https://"]:not([href^="https://soyorica.github.io/"])::after { content:"↗"; content:"↗" / ""; font-size:.88em; margin-left:.25em }
 #results h3 { margin:16px 0 4px }
 .faq-links { display:flex; flex-wrap:wrap; gap:4px 20px; margin:16px 0 }
 .faq-links a { display:inline-flex; align-items:center; min-height:44px; font-weight:600; text-decoration:underline }

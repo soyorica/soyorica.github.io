@@ -4,10 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reticulum Usage | Soyorica</title>
-  <meta name="description" content="Connect points in 3D space with lines and facets. Choose one of 12 looks to preview motion without keyframes.">
+  <meta name="description" content="Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.">
+  <meta name="theme-color" content="#11364f">
+  <link rel="canonical" href="https://soyorica.github.io/en/reticulum-usage.html">
+  <link rel="alternate" hreflang="ja" href="https://soyorica.github.io/reticulum-usage.html">
+  <link rel="alternate" hreflang="en" href="https://soyorica.github.io/en/reticulum-usage.html">
+  <link rel="alternate" hreflang="x-default" href="https://soyorica.github.io/reticulum-usage.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Soyorica">
+  <meta property="og:title" content="Reticulum Usage | Soyorica">
+  <meta property="og:description" content="Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.">
+  <meta property="og:url" content="https://soyorica.github.io/en/reticulum-usage.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:image" content="https://soyorica.github.io/assets/reticulum/neural-cloud.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="360">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reticulum Usage | Soyorica">
+  <meta name="twitter:description" content="Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.">
+  <meta name="twitter:image" content="https://soyorica.github.io/assets/reticulum/neural-cloud.jpg">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Reticulum","description":"Reticulum usage guide for DaVinci Resolve and Fusion. Learn the 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.","url":"https://soyorica.github.io/en/reticulum-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"},"sameAs":"https://soyorica.booth.pm/items/9548647"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum Usage","item":"https://soyorica.github.io/en/reticulum-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Reticulum","description":"Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.","url":"https://soyorica.github.io/en/reticulum-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum Usage","item":"https://soyorica.github.io/en/reticulum-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Reticulum","description":"Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.","url":"https://soyorica.github.io/en/reticulum-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum Usage","item":"https://soyorica.github.io/en/reticulum-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Reticulum","description":"Reticulum usage guide for DaVinci Resolve and Fusion: 12 looks, step-by-step workflows, Camera3D linking, depth compositing, and all parameters.","url":"https://soyorica.github.io/en/reticulum-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum Usage","item":"https://soyorica.github.io/en/reticulum-usage.html"}]}]}</script>
 </head>
 <body class="document">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,51 +60,51 @@
 <p>Each button sets everything up in one click. You can change any setting from there.</p>
 <div class="reticulum-gallery">
   <figure id="look-neural-cloud">
-    <img src="../assets/reticulum/neural-cloud.jpg" alt="Neural Cloud" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/neural-cloud.jpg" alt="Preview of the Neural Cloud look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Neural Cloud</strong><br>The classic network filling the frame, with soft focus front and back. A good starting point for background footage.</figcaption>
   </figure>
   <figure id="look-data-sphere">
-    <img src="../assets/reticulum/data-sphere.jpg" alt="Data Sphere" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/data-sphere.jpg" alt="Preview of the Data Sphere look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Data Sphere</strong><br>A slowly turning wireframe globe with faint facets.</figcaption>
   </figure>
   <figure id="look-low-poly-terrain">
-    <img src="../assets/reticulum/low-poly-terrain.jpg" alt="Low Poly Terrain" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/low-poly-terrain.jpg" alt="Preview of the Low Poly Terrain look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Low Poly Terrain</strong><br>Shaded low-poly terrain with a slow camera orbit.</figcaption>
   </figure>
   <figure id="look-tunnel-flight">
-    <img src="../assets/reticulum/tunnel-flight.jpg" alt="Tunnel Flight" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/tunnel-flight.jpg" alt="Preview of the Tunnel Flight look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Tunnel Flight</strong><br>Flying through a tunnel of lines. Uses motion blur, so it renders a little slower.</figcaption>
   </figure>
   <figure id="look-galaxy-web">
-    <img src="../assets/reticulum/galaxy-web.jpg" alt="Galaxy Web" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/galaxy-web.jpg" alt="Preview of the Galaxy Web look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Galaxy Web</strong><br>A network in the shape of a spiral galaxy, with twinkling points.</figcaption>
   </figure>
   <figure id="look-double-helix">
-    <img src="../assets/reticulum/double-helix.jpg" alt="Double Helix" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/double-helix.jpg" alt="Preview of the Double Helix look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Double Helix</strong><br>A DNA-like double helix.</figcaption>
   </figure>
   <figure id="look-crystal-facets">
-    <img src="../assets/reticulum/crystal-facets.jpg" alt="Crystal Facets" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/crystal-facets.jpg" alt="Preview of the Crystal Facets look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Crystal Facets</strong><br>A low-poly crystal of solid facets with strong shading.</figcaption>
   </figure>
   <figure id="look-golden-bokeh">
-    <img src="../assets/reticulum/golden-bokeh.jpg" alt="Golden Bokeh" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/golden-bokeh.jpg" alt="Preview of the Golden Bokeh look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Golden Bokeh</strong><br>Golden bokeh is the star here, with only a few faint lines.</figcaption>
   </figure>
   <figure id="look-network-pulse">
-    <img src="../assets/reticulum/network-pulse.jpg" alt="Network Pulse" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/network-pulse.jpg" alt="Preview of the Network Pulse look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Network Pulse</strong><br>Pulses of light travel through a spherical network.</figcaption>
   </figure>
   <figure id="look-logo-assemble">
-    <img src="../assets/reticulum/logo-assemble.jpg" alt="Logo Assemble" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/logo-assemble.jpg" alt="Preview of the Logo Assemble look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Logo Assemble</strong><br>Particles assemble into a connected image or text, taking 48 frames from frame 0.</figcaption>
   </figure>
   <figure id="look-ocean-grid">
-    <img src="../assets/reticulum/ocean-grid.jpg" alt="Ocean Grid" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/ocean-grid.jpg" alt="Preview of the Ocean Grid look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Ocean Grid</strong><br>A rolling grid of waves.</figcaption>
   </figure>
   <figure id="look-ember-torus">
-    <img src="../assets/reticulum/ember-torus.jpg" alt="Ember Torus" width="640" height="360" loading="lazy">
+    <img src="../assets/reticulum/ember-torus.jpg" alt="Preview of the Ember Torus look" width="640" height="360" loading="lazy" decoding="async">
     <figcaption><strong>Ember Torus</strong><br>A torus in ember colors, wobbling with noise.</figcaption>
   </figure>
 </div>
@@ -109,7 +133,7 @@
   <li>Click <code>Reseed</code> for a different arrangement.</li>
 </ol>
 <h3 id="logo-text">Turn a logo or text into particles</h3>
-<p>On the Edit page, select Logo Assemble and choose a PNG under Image File (PNG). In Fusion, follow these steps to connect text or an image.</p><ol>
+<p>On the Edit page, select <code>Logo Assemble</code> and choose a PNG under <code>Image File (PNG)</code>. In Fusion, follow these steps to connect text or an image.</p><ol>
   <li>Connect <code>Text+</code> or <code>MediaIn</code> to Reticulum's input. <code>Shape</code> switches to <code>Image / Logo</code> automatically.</li>
   <li>Click <code>Logo Assemble</code>.</li>
   <li>For fine text, raise <code>Point Count</code>. If the shape is unclear, raise <code>Edge Emphasis</code>.</li>
@@ -173,220 +197,220 @@
   <li>Lower <code>Samples</code>, or set <code>Shutter Angle</code> to 0</li>
 </ol>
 <details class="reference"><summary><h2 id="parameters">Parameters</h2>
-<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="Filter by name or description" placeholder="Filter by name or description"></label><span role="status"></span></div><p>The list covers Fusion controls. The Edit generator exposes a subset. Distances use Fusion 3D units and pixel values refer to 1080p.</p>
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="Filter by name or description" placeholder="Filter by name or description"></label><span role="status" aria-live="polite"></span></div><p>The list covers Fusion controls. The Edit generator exposes a subset. Distances use Fusion 3D units and pixel values refer to 1080p.</p>
 <p>Sliders also accept keyframes and expressions.</p>
-<details class="param-section"><summary><h2 id="tab-controls">Controls</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="controls-looks"><code>Looks</code></h3>
+<details class="param-section"><summary><h2 id="tab-controls">Controls</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="controls-looks"><code>Looks</code></h3>
 <p>Clicking a button replaces almost every setting, including shape, motion, color and camera position, with that look's values. See <a href="#looks">the list of looks</a>. A connected image and the OBJ file path are kept, and so is the camera type (<code>Built-in</code> or <code>Camera3D Node</code>).</p>
 </section><section class="param-group"><h3 id="controls-source"><code>Source</code></h3>
 <p>Chooses what to draw. The controls shown depend on <code>Shape</code>.</p>
 <dl>
-<div id="controls-source-shape" data-group="Controls · Source"><dt>Shape<small>Default: <code>Cloud</code></small></dt><dd>Chooses how points are arranged.<br><code>Cloud</code>: random inside a box.<br><code>Sphere Surface</code>: evenly over a sphere.<br><code>Sphere Volume</code>: random inside a sphere.<br><code>Cube Lattice</code>: a cubic lattice.<br><code>Grid Plane</code>: a flat horizontal grid.<br><code>Tunnel</code>: the surface of a tube.<br><code>Torus</code>: the surface of a donut.<br><code>Double Helix</code>: two entwined spirals.<br><code>Galaxy</code>: a spiral.<br><code>Image / Logo</code>: the shape of a connected image.<br><code>OBJ File</code>: a 3D model.</dd></div>
-<div id="controls-source-source-image" data-group="Controls · Source"><dt>Source Image</dt><dd>The node's input. Connecting <code>Text+</code> or <code>MediaIn</code> switches <code>Shape</code> to <code>Image / Logo</code> automatically. While another shape is selected, the connected image is ignored.</dd></div>
-<div id="controls-source-image-file-png" data-group="Controls · Source"><dt>Image File (PNG)</dt><dd>On the Edit page, choose the PNG to sample when Shape is Image / Logo.</dd></div>
-<div id="controls-source-obj-file" data-group="Controls · Source"><dt>OBJ File</dt><dd>Selects an <code>.obj</code> file. The model is centered and fitted so that its longest side is 2 units wide at <code>Size</code> 1. Materials and textures are not loaded.</dd></div>
-<div id="controls-source-points-from" data-group="Controls · Source"><dt>Points From<small>Default: <code>Model Vertices</code></small></dt><dd><code>Model Vertices</code>: uses the model's vertices as points, so the model sets the point count.<br><code>Surface Samples</code>: scatters points over the surface, and <code>Point Count</code> sets how many.</dd></div>
-<div id="controls-source-use-model-edges-and-faces" data-group="Controls · Source"><dt>Use Model Edges and Faces<small>Default: On</small></dt><dd>When on, the model's edges become lines and its faces become facets. When off, lines connect by distance. Only available with <code>Model Vertices</code>.</dd></div>
-<div id="controls-source-even-brightness" data-group="Controls · Source"><dt>Even Brightness<small>Default: 1</small></dt><dd>In Model Vertices mode, dim points and lines in dense areas to even out brightness.</dd></div>
-<div id="controls-source-point-count" data-group="Controls · Source"><dt>Point Count<small>Default: 700<br>Range: 10 – 5000</small></dt><dd>The number of points, up to 30,000. <code>Cube Lattice</code>, <code>Grid Plane</code>, <code>Tunnel</code> and <code>Torus</code> round it to fit their lattice. More points render more slowly.</dd></div>
-<div id="controls-source-size" data-group="Controls · Source"><dt>Size<small>Default: 1<br>Range: 0.1 – 3</small></dt><dd>The overall size. With the built-in camera's defaults, an <code>Image / Logo</code> at <code>Size</code> 1 appears exactly where it sits in its source frame.</dd></div>
-<div id="controls-source-use-channel" data-group="Controls · Source"><dt>Use Channel<small>Default: <code>Alpha</code></small></dt><dd>The channel that defines the shape. Use <code>Alpha</code> for transparent images and <code>Text+</code>, and <code>Luminance</code> for images without transparency.</dd></div>
-<div id="controls-source-threshold" data-group="Controls · Source"><dt>Threshold<small>Default: 0.4<br>Range: 0 – 1</small></dt><dd>Points are placed where the channel is above this value.</dd></div>
-<div id="controls-source-invert" data-group="Controls · Source"><dt>Invert<small>Default: Off</small></dt><dd>Invert the sampled channel. Pair with Luminance for a dark logo on white.</dd></div>
-<div id="controls-source-edge-emphasis" data-group="Controls · Source"><dt>Edge Emphasis<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How strongly points gather along outlines. Raise it to make text and logos more legible.</dd></div>
-<div id="controls-source-thickness" data-group="Controls · Source"><dt>Thickness<small>Default: 0.03<br>Range: 0 – 0.5</small></dt><dd>How much depth the image's shape has. 0 makes it flat.</dd></div>
-<div id="controls-source-jitter" data-group="Controls · Source"><dt>Jitter<small>Default: 0<br>Range: 0 – 0.5</small></dt><dd>Moves each point by a random amount. A little on a <code>Grid Plane</code> gives a natural low-poly look. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
-<div id="controls-source-lines-follow" data-group="Controls · Source"><dt>Lines Follow<small>Default: <code>Shape</code></small></dt><dd>How lines connect. Shown for shapes with a surface: <code>Sphere Surface</code>, <code>Cube Lattice</code>, <code>Grid Plane</code>, <code>Tunnel</code> and <code>Torus</code>.<br><code>Point Distance</code>: by distance, for a network look.<br><code>Shape</code>: along the shape.<br><code>Triangle Edges</code>: along every edge of the facets' triangles.<br>In every case, <code>Facets</code> uses the shape's own surface.</dd></div>
-<div id="controls-source-turns" data-group="Controls · Source"><dt>Turns<small>Default: 1.35<br>Range: 0.1 – 5</small></dt><dd>How many times each <code>Galaxy</code> arm winds around the center.</dd></div>
-<div id="controls-source-arms" data-group="Controls · Source"><dt>Arms<small>Default: 3<br>Range: 1 – 8</small></dt><dd>The number of <code>Galaxy</code> arms.</dd></div>
-<div id="controls-source-turns-2" data-group="Controls · Source"><dt>Turns<small>Default: 3<br>Range: 0.25 – 12</small></dt><dd>How many times the <code>Double Helix</code> turns.</dd></div>
-<div id="controls-source-random-seed" data-group="Controls · Source"><dt>Random Seed<small>Default: 1<br>Range: 0 – 32767</small></dt><dd>The number behind everything random. The same number always gives the same result. It changes point placement, noise and wave patterns, point size variation, accent color assignment, beam paths and reveal order. <code>Grid Plane</code> and <code>Cube Lattice</code> keep their layout unless <code>Jitter</code>, noise or waves are in use.</dd></div>
-<div id="controls-source-reseed" data-group="Controls · Source"><dt>Reseed</dt><dd>Sets <code>Random Seed</code> to a new number.</dd></div>
+<div id="controls-source-shape" data-group="Controls · Source"><dt data-group="Controls · Source">Shape<small>Default: <code>Cloud</code></small></dt><dd>Chooses how points are arranged.<br><code>Cloud</code>: random inside a box.<br><code>Sphere Surface</code>: evenly over a sphere.<br><code>Sphere Volume</code>: random inside a sphere.<br><code>Cube Lattice</code>: a cubic lattice.<br><code>Grid Plane</code>: a flat horizontal grid.<br><code>Tunnel</code>: the surface of a tube.<br><code>Torus</code>: the surface of a donut.<br><code>Double Helix</code>: two entwined spirals.<br><code>Galaxy</code>: a spiral.<br><code>Image / Logo</code>: the shape of a connected image.<br><code>OBJ File</code>: a 3D model.</dd></div>
+<div id="controls-source-source-image" data-group="Controls · Source"><dt data-group="Controls · Source">Source Image</dt><dd>The node's input. Connecting <code>Text+</code> or <code>MediaIn</code> switches <code>Shape</code> to <code>Image / Logo</code> automatically. While another shape is selected, the connected image is ignored.</dd></div>
+<div id="controls-source-image-file-png" data-group="Controls · Source"><dt data-group="Controls · Source">Image File (PNG)</dt><dd>On the Edit page, choose the PNG to sample when Shape is Image / Logo.</dd></div>
+<div id="controls-source-obj-file" data-group="Controls · Source"><dt data-group="Controls · Source">OBJ File</dt><dd>Selects an <code>.obj</code> file. The model is centered and fitted so that its longest side is 2 units wide at <code>Size</code> 1. Materials and textures are not loaded.</dd></div>
+<div id="controls-source-points-from" data-group="Controls · Source"><dt data-group="Controls · Source">Points From<small>Default: <code>Model Vertices</code></small></dt><dd><code>Model Vertices</code>: uses the model's vertices as points, so the model sets the point count.<br><code>Surface Samples</code>: scatters points over the surface, and <code>Point Count</code> sets how many.</dd></div>
+<div id="controls-source-use-model-edges-and-faces" data-group="Controls · Source"><dt data-group="Controls · Source">Use Model Edges and Faces<small>Default: On</small></dt><dd>When on, the model's edges become lines and its faces become facets. When off, lines connect by distance. Only available with <code>Model Vertices</code>.</dd></div>
+<div id="controls-source-even-brightness" data-group="Controls · Source"><dt data-group="Controls · Source">Even Brightness<small>Default: 1</small></dt><dd>In Model Vertices mode, dim points and lines in dense areas to even out brightness.</dd></div>
+<div id="controls-source-point-count" data-group="Controls · Source"><dt data-group="Controls · Source">Point Count<small>Default: 700<br>Range: 10 – 5000</small></dt><dd>The number of points, up to 30,000. <code>Cube Lattice</code>, <code>Grid Plane</code>, <code>Tunnel</code> and <code>Torus</code> round it to fit their lattice. More points render more slowly.</dd></div>
+<div id="controls-source-size" data-group="Controls · Source"><dt data-group="Controls · Source">Size<small>Default: 1<br>Range: 0.1 – 3</small></dt><dd>The overall size. With the built-in camera's defaults, an <code>Image / Logo</code> at <code>Size</code> 1 appears exactly where it sits in its source frame.</dd></div>
+<div id="controls-source-use-channel" data-group="Controls · Source"><dt data-group="Controls · Source">Use Channel<small>Default: <code>Alpha</code></small></dt><dd>The channel that defines the shape. Use <code>Alpha</code> for transparent images and <code>Text+</code>, and <code>Luminance</code> for images without transparency.</dd></div>
+<div id="controls-source-threshold" data-group="Controls · Source"><dt data-group="Controls · Source">Threshold<small>Default: 0.4<br>Range: 0 – 1</small></dt><dd>Points are placed where the channel is above this value.</dd></div>
+<div id="controls-source-invert" data-group="Controls · Source"><dt data-group="Controls · Source">Invert<small>Default: Off</small></dt><dd>Invert the sampled channel. Pair with Luminance for a dark logo on white.</dd></div>
+<div id="controls-source-edge-emphasis" data-group="Controls · Source"><dt data-group="Controls · Source">Edge Emphasis<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How strongly points gather along outlines. Raise it to make text and logos more legible.</dd></div>
+<div id="controls-source-thickness" data-group="Controls · Source"><dt data-group="Controls · Source">Thickness<small>Default: 0.03<br>Range: 0 – 0.5</small></dt><dd>How much depth the image's shape has. 0 makes it flat.</dd></div>
+<div id="controls-source-jitter" data-group="Controls · Source"><dt data-group="Controls · Source">Jitter<small>Default: 0<br>Range: 0 – 0.5</small></dt><dd>Moves each point by a random amount. A little on a <code>Grid Plane</code> gives a natural low-poly look. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
+<div id="controls-source-lines-follow" data-group="Controls · Source"><dt data-group="Controls · Source">Lines Follow<small>Default: <code>Shape</code></small></dt><dd>How lines connect. Shown for shapes with a surface: <code>Sphere Surface</code>, <code>Cube Lattice</code>, <code>Grid Plane</code>, <code>Tunnel</code> and <code>Torus</code>.<br><code>Point Distance</code>: by distance, for a network look.<br><code>Shape</code>: along the shape.<br><code>Triangle Edges</code>: along every edge of the facets' triangles.<br>In every case, <code>Facets</code> uses the shape's own surface.</dd></div>
+<div id="controls-source-turns" data-group="Controls · Source"><dt data-group="Controls · Source">Turns<small>Default: 1.35<br>Range: 0.1 – 5</small></dt><dd>How many times each <code>Galaxy</code> arm winds around the center.</dd></div>
+<div id="controls-source-arms" data-group="Controls · Source"><dt data-group="Controls · Source">Arms<small>Default: 3<br>Range: 1 – 8</small></dt><dd>The number of <code>Galaxy</code> arms.</dd></div>
+<div id="controls-source-turns-2" data-group="Controls · Source"><dt data-group="Controls · Source">Turns<small>Default: 3<br>Range: 0.25 – 12</small></dt><dd>How many times the <code>Double Helix</code> turns.</dd></div>
+<div id="controls-source-random-seed" data-group="Controls · Source"><dt data-group="Controls · Source">Random Seed<small>Default: 1<br>Range: 0 – 32767</small></dt><dd>The number behind everything random. The same number always gives the same result. It changes point placement, noise and wave patterns, point size variation, accent color assignment, beam paths and reveal order. <code>Grid Plane</code> and <code>Cube Lattice</code> keep their layout unless <code>Jitter</code>, noise or waves are in use.</dd></div>
+<div id="controls-source-reseed" data-group="Controls · Source"><dt data-group="Controls · Source">Reseed</dt><dd>Sets <code>Random Seed</code> to a new number.</dd></div>
 </dl></section><section class="param-group"><h3 id="controls-connections"><code>Connections</code></h3>
 <p>Sets how far apart points can be and still connect. These controls are hidden while lines follow the shape.</p>
 <dl>
-<div id="controls-connections-distance" data-group="Controls · Connections"><dt>Distance<small>Default: <code>Auto (follows point spacing)</code></small></dt><dd><code>Auto (follows point spacing)</code>: line length follows the spacing between points, so line density stays about the same when <code>Point Count</code> or <code>Size</code> changes.<br><code>Fixed</code>: sets the longest line in scene units.</dd></div>
-<div id="controls-connections-reach" data-group="Controls · Connections"><dt>Reach<small>Default: 2.2<br>Range: 1 – 6</small></dt><dd>The longest line in <code>Auto</code> mode, as a multiple of the average point spacing. Higher values give more lines.</dd></div>
-<div id="controls-connections-max-distance" data-group="Controls · Connections"><dt>Max Distance<small>Default: 0.32<br>Range: 0 – 1.5</small></dt><dd>The longest line in <code>Fixed</code> mode.</dd></div>
-<div id="controls-connections-min-distance" data-group="Controls · Connections"><dt>Min Distance<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Points closer than this are not connected. Helps stop dense areas from turning white.</dd></div>
-<div id="controls-connections-max-per-point" data-group="Controls · Connections"><dt>Max per Point<small>Default: 6<br>Range: 1 – 24</small></dt><dd>How many nearest neighbors each point looks for. Lower values look cleaner. A point can have more lines than this, because its neighbors may also choose it.</dd></div>
+<div id="controls-connections-distance" data-group="Controls · Connections"><dt data-group="Controls · Connections">Distance<small>Default: <code>Auto (follows point spacing)</code></small></dt><dd><code>Auto (follows point spacing)</code>: line length follows the spacing between points, so line density stays about the same when <code>Point Count</code> or <code>Size</code> changes.<br><code>Fixed</code>: sets the longest line in scene units.</dd></div>
+<div id="controls-connections-reach" data-group="Controls · Connections"><dt data-group="Controls · Connections">Reach<small>Default: 2.2<br>Range: 1 – 6</small></dt><dd>The longest line in <code>Auto</code> mode, as a multiple of the average point spacing. Higher values give more lines.</dd></div>
+<div id="controls-connections-max-distance" data-group="Controls · Connections"><dt data-group="Controls · Connections">Max Distance<small>Default: 0.32<br>Range: 0 – 1.5</small></dt><dd>The longest line in <code>Fixed</code> mode.</dd></div>
+<div id="controls-connections-min-distance" data-group="Controls · Connections"><dt data-group="Controls · Connections">Min Distance<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Points closer than this are not connected. Helps stop dense areas from turning white.</dd></div>
+<div id="controls-connections-max-per-point" data-group="Controls · Connections"><dt data-group="Controls · Connections">Max per Point<small>Default: 6<br>Range: 1 – 24</small></dt><dd>How many nearest neighbors each point looks for. Lower values look cleaner. A point can have more lines than this, because its neighbors may also choose it.</dd></div>
 </dl></section><section class="param-group"><h3 id="controls-transform"><code>Transform</code></h3>
 <p>Places the whole shape in 3D space. When linked to a Camera3D, these are coordinates in Fusion's 3D space.</p>
 <dl>
-<div id="controls-transform-scale-x-y-z" data-group="Controls · Transform"><dt>Scale X / Y / Z<small>Default: 1<br>Range: 0 – 4</small></dt><dd>Stretches each axis. Not used by <code>Image / Logo</code> and <code>OBJ File</code>, which keep their proportions.</dd></div>
-<div id="controls-transform-position-x-y-z" data-group="Controls · Transform"><dt>Position X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd>Position.</dd></div>
-<div id="controls-transform-rotation-x-y-z" data-group="Controls · Transform"><dt>Rotation X / Y / Z<small>Default: 0<br>Range: -180 – 180</small></dt><dd>Orientation in degrees. <code>Spin</code> on the <code>Motion</code> tab adds to it.</dd></div>
+<div id="controls-transform-scale-x-y-z" data-group="Controls · Transform"><dt data-group="Controls · Transform">Scale X / Y / Z<small>Default: 1<br>Range: 0 – 4</small></dt><dd>Stretches each axis. Not used by <code>Image / Logo</code> and <code>OBJ File</code>, which keep their proportions.</dd></div>
+<div id="controls-transform-position-x-y-z" data-group="Controls · Transform"><dt data-group="Controls · Transform">Position X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd>Position.</dd></div>
+<div id="controls-transform-rotation-x-y-z" data-group="Controls · Transform"><dt data-group="Controls · Transform">Rotation X / Y / Z<small>Default: 0<br>Range: -180 – 180</small></dt><dd>Orientation in degrees. <code>Spin</code> on the <code>Motion</code> tab adds to it.</dd></div>
 </dl></section><section class="param-group"><h3 id="controls-advanced"><code>Advanced</code></h3>
 <dl>
-<div id="controls-advanced-line-limit" data-group="Controls · Advanced"><dt>Line Limit<small>Default: 100000<br>Range: 1000 – 100000</small></dt><dd>The most lines drawn. Lines over the limit are left out, so lower it only to speed up rendering.</dd></div>
-<div id="controls-advanced-facet-limit" data-group="Controls · Advanced"><dt>Facet Limit<small>Default: 60000<br>Range: 500 – 60000</small></dt><dd>The most facets drawn. Facets over the limit are left out and leave holes, so lower it only to speed up rendering.</dd></div>
-<div id="controls-advanced-renderer" data-group="Controls · Advanced"><dt>Renderer<small>Default: <code>GPU</code></small></dt><dd><code>GPU</code>: use this normally.<br><code>CPU (slow)</code>: draws without the GPU and is much slower. If GPU rendering fails, Reticulum falls back to the CPU regardless of this setting and notes it in the Console.</dd></div>
-<div id="controls-advanced-print-stats-to-console" data-group="Controls · Advanced"><dt>Print Stats to Console<small>Default: Off</small></dt><dd>Prints the number of points and lines and the processing time for each frame to the Console. Useful for finding out why rendering is slow.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="style-color"><code>Color</code></h3>
+<div id="controls-advanced-line-limit" data-group="Controls · Advanced"><dt data-group="Controls · Advanced">Line Limit<small>Default: 100000<br>Range: 1000 – 100000</small></dt><dd>The most lines drawn. Lines over the limit are left out, so lower it only to speed up rendering.</dd></div>
+<div id="controls-advanced-facet-limit" data-group="Controls · Advanced"><dt data-group="Controls · Advanced">Facet Limit<small>Default: 60000<br>Range: 500 – 60000</small></dt><dd>The most facets drawn. Facets over the limit are left out and leave holes, so lower it only to speed up rendering.</dd></div>
+<div id="controls-advanced-renderer" data-group="Controls · Advanced"><dt data-group="Controls · Advanced">Renderer<small>Default: <code>GPU</code></small></dt><dd><code>GPU</code>: use this normally.<br><code>CPU (slow)</code>: draws without the GPU and is much slower. If GPU rendering fails, Reticulum falls back to the CPU regardless of this setting and notes it in the Console.</dd></div>
+<div id="controls-advanced-print-stats-to-console" data-group="Controls · Advanced"><dt data-group="Controls · Advanced">Print Stats to Console<small>Default: Off</small></dt><dd>Prints the number of points and lines and the processing time for each frame to the Console. Useful for finding out why rendering is slow.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="style-color"><code>Color</code></h3>
 <dl>
-<div id="style-color-color-by" data-group="Style · Color"><dt>Color By<small>Default: <code>Solid</code></small></dt><dd>How color is decided. Lines and facets inherit their points' colors.<br><code>Solid</code>: <code>Color A</code> only.<br><code>Depth</code>: <code>Color A</code> near the camera, <code>Color B</code> far from it.<br><code>Height</code>: <code>Color A</code> at the bottom, <code>Color B</code> at the top.<br><code>Radius</code>: <code>Color A</code> at the center, <code>Color B</code> outside.<br><code>Random</code>: random between the two.<br><code>Source Image</code>: the connected image's colors, for use with <code>Image / Logo</code>.</dd></div>
-<div id="style-color-color-a" data-group="Style · Color"><dt>Color A<small>Default: 0.45, 0.85, 1</small></dt><dd>The main color.</dd></div>
-<div id="style-color-color-b" data-group="Style · Color"><dt>Color B<small>Default: 0.3, 0.3, 1</small></dt><dd>The other end of the gradient.</dd></div>
-<div id="style-color-accent-amount" data-group="Style · Color"><dt>Accent Amount<small>Default: 0<br>Range: 0 – 0.5</small></dt><dd>The share of points that use the accent color. 0.05 means 5%.</dd></div>
-<div id="style-color-accent-color" data-group="Style · Color"><dt>Accent Color<small>Default: 1, 0.5, 0.7</small></dt><dd>The accent color. <code>Random Seed</code> changes which points get it.</dd></div>
-<div id="style-color-red-green-blue" data-group="Style · Color"><dt>Red / Green / Blue</dt><dd>Set the red, green and blue channels of each swatch. Default colors are listed in this order.</dd></div>
+<div id="style-color-color-by" data-group="Style · Color"><dt data-group="Style · Color">Color By<small>Default: <code>Solid</code></small></dt><dd>How color is decided. Lines and facets inherit their points' colors.<br><code>Solid</code>: <code>Color A</code> only.<br><code>Depth</code>: <code>Color A</code> near the camera, <code>Color B</code> far from it.<br><code>Height</code>: <code>Color A</code> at the bottom, <code>Color B</code> at the top.<br><code>Radius</code>: <code>Color A</code> at the center, <code>Color B</code> outside.<br><code>Random</code>: random between the two.<br><code>Source Image</code>: the connected image's colors, for use with <code>Image / Logo</code>.</dd></div>
+<div id="style-color-color-a" data-group="Style · Color"><dt data-group="Style · Color">Color A<small>Default: 0.45, 0.85, 1</small></dt><dd>The main color.</dd></div>
+<div id="style-color-color-b" data-group="Style · Color"><dt data-group="Style · Color">Color B<small>Default: 0.3, 0.3, 1</small></dt><dd>The other end of the gradient.</dd></div>
+<div id="style-color-accent-amount" data-group="Style · Color"><dt data-group="Style · Color">Accent Amount<small>Default: 0<br>Range: 0 – 0.5</small></dt><dd>The share of points that use the accent color. 0.05 means 5%.</dd></div>
+<div id="style-color-accent-color" data-group="Style · Color"><dt data-group="Style · Color">Accent Color<small>Default: 1, 0.5, 0.7</small></dt><dd>The accent color. <code>Random Seed</code> changes which points get it.</dd></div>
+<div id="style-color-red-green-blue" data-group="Style · Color"><dt data-group="Style · Color">Red / Green / Blue</dt><dd>Set the red, green and blue channels of each swatch. Default colors are listed in this order.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-points"><code>Points</code></h3>
 <dl>
-<div id="style-points-enable-points" data-group="Style · Points"><dt>Enable Points<small>Default: On</small></dt><dd>Whether points are drawn.</dd></div>
-<div id="style-points-size" data-group="Style · Points"><dt>Size<small>Default: 4<br>Range: 0.2 – 24</small></dt><dd>Point diameter, in pixels at 1080p. It scales with resolution, so 4K looks the same.</dd></div>
-<div id="style-points-size-variation" data-group="Style · Points"><dt>Size Variation<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How much point size varies. Higher values make a few large points stand out.</dd></div>
-<div id="style-points-opacity" data-group="Style · Points"><dt>Opacity<small>Default: 1<br>Range: 0 – 1</small></dt><dd>Point opacity.</dd></div>
-<div id="style-points-shape" data-group="Style · Points"><dt>Shape<small>Default: <code>Disc</code></small></dt><dd><code>Disc</code>: a crisp circle that becomes bokeh when out of focus.<br><code>Soft Glow</code>: light fading out from the center.<br><code>Ring</code>: a ring.<br><code>Sparkle</code>: a cross-shaped sparkle.</dd></div>
-<div id="style-points-smaller-when-far" data-group="Style · Points"><dt>Smaller When Far<small>Default: On</small></dt><dd>When on, points and lines get smaller with distance from the camera. When off, they keep the same size.</dd></div>
-<div id="style-points-twinkle" data-group="Style · Points"><dt>Twinkle<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How strongly points flicker. Also affects their lines and facets.</dd></div>
-<div id="style-points-twinkle-speed" data-group="Style · Points"><dt>Twinkle Speed<small>Default: 2.5<br>Range: 0 – 10</small></dt><dd>How fast points flicker.</dd></div>
-<div id="style-points-tint" data-group="Style · Points"><dt>Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves point color toward <code>Tint Color</code>. 1 replaces it completely.</dd></div>
-<div id="style-points-tint-color" data-group="Style · Points"><dt>Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for points only. Lines and facets are unaffected.</dd></div>
+<div id="style-points-enable-points" data-group="Style · Points"><dt data-group="Style · Points">Enable Points<small>Default: On</small></dt><dd>Whether points are drawn.</dd></div>
+<div id="style-points-size" data-group="Style · Points"><dt data-group="Style · Points">Size<small>Default: 4<br>Range: 0.2 – 24</small></dt><dd>Point diameter, in pixels at 1080p. It scales with resolution, so 4K looks the same.</dd></div>
+<div id="style-points-size-variation" data-group="Style · Points"><dt data-group="Style · Points">Size Variation<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How much point size varies. Higher values make a few large points stand out.</dd></div>
+<div id="style-points-opacity" data-group="Style · Points"><dt data-group="Style · Points">Opacity<small>Default: 1<br>Range: 0 – 1</small></dt><dd>Point opacity.</dd></div>
+<div id="style-points-shape" data-group="Style · Points"><dt data-group="Style · Points">Shape<small>Default: <code>Disc</code></small></dt><dd><code>Disc</code>: a crisp circle that becomes bokeh when out of focus.<br><code>Soft Glow</code>: light fading out from the center.<br><code>Ring</code>: a ring.<br><code>Sparkle</code>: a cross-shaped sparkle.</dd></div>
+<div id="style-points-smaller-when-far" data-group="Style · Points"><dt data-group="Style · Points">Smaller When Far<small>Default: On</small></dt><dd>When on, points and lines get smaller with distance from the camera. When off, they keep the same size.</dd></div>
+<div id="style-points-twinkle" data-group="Style · Points"><dt data-group="Style · Points">Twinkle<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How strongly points flicker. Also affects their lines and facets.</dd></div>
+<div id="style-points-twinkle-speed" data-group="Style · Points"><dt data-group="Style · Points">Twinkle Speed<small>Default: 2.5<br>Range: 0 – 10</small></dt><dd>How fast points flicker.</dd></div>
+<div id="style-points-tint" data-group="Style · Points"><dt data-group="Style · Points">Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves point color toward <code>Tint Color</code>. 1 replaces it completely.</dd></div>
+<div id="style-points-tint-color" data-group="Style · Points"><dt data-group="Style · Points">Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for points only. Lines and facets are unaffected.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-lines"><code>Lines</code></h3>
 <dl>
-<div id="style-lines-enable-lines" data-group="Style · Lines"><dt>Enable Lines<small>Default: On</small></dt><dd>Whether lines are drawn.</dd></div>
-<div id="style-lines-width" data-group="Style · Lines"><dt>Width<small>Default: 1.2<br>Range: 0.1 – 8</small></dt><dd>Line width, in pixels at 1080p.</dd></div>
-<div id="style-lines-opacity" data-group="Style · Lines"><dt>Opacity<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>Line opacity.</dd></div>
-<div id="style-lines-fade-by-length" data-group="Style · Lines"><dt>Fade by Length<small>Default: 0.75<br>Range: 0 – 1</small></dt><dd>How much longer lines fade out. Lines then appear and vanish smoothly instead of popping. Used when lines connect by distance.</dd></div>
-<div id="style-lines-thin-by-length" data-group="Style · Lines"><dt>Thin by Length<small>Default: 0.4<br>Range: 0 – 1</small></dt><dd>How much longer lines thin out. Used when lines connect by distance.</dd></div>
-<div id="style-lines-tint" data-group="Style · Lines"><dt>Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves line color toward <code>Tint Color</code>.</dd></div>
-<div id="style-lines-tint-color" data-group="Style · Lines"><dt>Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for lines only.</dd></div>
+<div id="style-lines-enable-lines" data-group="Style · Lines"><dt data-group="Style · Lines">Enable Lines<small>Default: On</small></dt><dd>Whether lines are drawn.</dd></div>
+<div id="style-lines-width" data-group="Style · Lines"><dt data-group="Style · Lines">Width<small>Default: 1.2<br>Range: 0.1 – 8</small></dt><dd>Line width, in pixels at 1080p.</dd></div>
+<div id="style-lines-opacity" data-group="Style · Lines"><dt data-group="Style · Lines">Opacity<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>Line opacity.</dd></div>
+<div id="style-lines-fade-by-length" data-group="Style · Lines"><dt data-group="Style · Lines">Fade by Length<small>Default: 0.75<br>Range: 0 – 1</small></dt><dd>How much longer lines fade out. Lines then appear and vanish smoothly instead of popping. Used when lines connect by distance.</dd></div>
+<div id="style-lines-thin-by-length" data-group="Style · Lines"><dt data-group="Style · Lines">Thin by Length<small>Default: 0.4<br>Range: 0 – 1</small></dt><dd>How much longer lines thin out. Used when lines connect by distance.</dd></div>
+<div id="style-lines-tint" data-group="Style · Lines"><dt data-group="Style · Lines">Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves line color toward <code>Tint Color</code>.</dd></div>
+<div id="style-lines-tint-color" data-group="Style · Lines"><dt data-group="Style · Lines">Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for lines only.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-facets"><code>Facets</code></h3>
 <p>Triangles between points. <code>Sphere Surface</code>, <code>Cube Lattice</code> (outside only), <code>Grid Plane</code>, <code>Tunnel</code>, <code>Torus</code>, <code>Double Helix</code> and OBJ models with faces get a surface with no holes. <code>Cloud</code>, <code>Sphere Volume</code>, <code>Galaxy</code>, images and <code>Surface Samples</code> fill triangles of points connected by distance, so their facets are sparse.</p>
 <dl>
-<div id="style-facets-enable-facets" data-group="Style · Facets"><dt>Enable Facets<small>Default: Off</small></dt><dd>Whether facets are drawn.</dd></div>
-<div id="style-facets-opacity" data-group="Style · Facets"><dt>Opacity<small>Default: 0.15<br>Range: 0 – 1</small></dt><dd>Facet opacity.</dd></div>
-<div id="style-facets-solid" data-group="Style · Facets"><dt>Solid<small>Default: 0<br>Range: 0 – 1</small></dt><dd>At 0, facets add together like light and show what is behind them. At 1, only the nearest facet shows, hiding the facets, lines and points behind it. Use 1 for solid objects such as crystals and terrain.</dd></div>
-<div id="style-facets-shading" data-group="Style · Facets"><dt>Shading<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How much light shades the facets.</dd></div>
-<div id="style-facets-light-tilt" data-group="Style · Facets"><dt>Light Tilt<small>Default: 50<br>Range: -90 – 90</small></dt><dd>The light's height, in degrees.</dd></div>
-<div id="style-facets-light-pan" data-group="Style · Facets"><dt>Light Pan<small>Default: 30<br>Range: -180 – 180</small></dt><dd>The light's horizontal direction, in degrees.</dd></div>
-<div id="style-facets-tint" data-group="Style · Facets"><dt>Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves facet color toward <code>Tint Color</code>.</dd></div>
-<div id="style-facets-tint-color" data-group="Style · Facets"><dt>Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for facets only.</dd></div>
+<div id="style-facets-enable-facets" data-group="Style · Facets"><dt data-group="Style · Facets">Enable Facets<small>Default: Off</small></dt><dd>Whether facets are drawn.</dd></div>
+<div id="style-facets-opacity" data-group="Style · Facets"><dt data-group="Style · Facets">Opacity<small>Default: 0.15<br>Range: 0 – 1</small></dt><dd>Facet opacity.</dd></div>
+<div id="style-facets-solid" data-group="Style · Facets"><dt data-group="Style · Facets">Solid<small>Default: 0<br>Range: 0 – 1</small></dt><dd>At 0, facets add together like light and show what is behind them. At 1, only the nearest facet shows, hiding the facets, lines and points behind it. Use 1 for solid objects such as crystals and terrain.</dd></div>
+<div id="style-facets-shading" data-group="Style · Facets"><dt data-group="Style · Facets">Shading<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How much light shades the facets.</dd></div>
+<div id="style-facets-light-tilt" data-group="Style · Facets"><dt data-group="Style · Facets">Light Tilt<small>Default: 50<br>Range: -90 – 90</small></dt><dd>The light's height, in degrees.</dd></div>
+<div id="style-facets-light-pan" data-group="Style · Facets"><dt data-group="Style · Facets">Light Pan<small>Default: 30<br>Range: -180 – 180</small></dt><dd>The light's horizontal direction, in degrees.</dd></div>
+<div id="style-facets-tint" data-group="Style · Facets"><dt data-group="Style · Facets">Tint<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Moves facet color toward <code>Tint Color</code>.</dd></div>
+<div id="style-facets-tint-color" data-group="Style · Facets"><dt data-group="Style · Facets">Tint Color<small>Default: 1, 1, 1</small></dt><dd>A color for facets only.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-beams"><code>Beams</code></h3>
 <p>Pulses of light traveling between points.</p>
 <dl>
-<div id="style-beams-enable-beams" data-group="Style · Beams"><dt>Enable Beams<small>Default: Off</small></dt><dd>Whether beams are drawn.</dd></div>
-<div id="style-beams-direction" data-group="Style · Beams"><dt>Direction<small>Default: <code>Between Points</code></small></dt><dd><code>To Center</code>: from points to the shape's center.<br><code>Between Points</code>: from one point to another.</dd></div>
-<div id="style-beams-count" data-group="Style · Beams"><dt>Count<small>Default: 24<br>Range: 1 – 200</small></dt><dd>The number of beams.</dd></div>
-<div id="style-beams-width" data-group="Style · Beams"><dt>Width<small>Default: 1.6<br>Range: 0.1 – 8</small></dt><dd>Beam width, in pixels at 1080p.</dd></div>
-<div id="style-beams-opacity" data-group="Style · Beams"><dt>Opacity<small>Default: 0.9<br>Range: 0 – 1</small></dt><dd>Beam opacity.</dd></div>
-<div id="style-beams-speed" data-group="Style · Beams"><dt>Speed<small>Default: 0.6<br>Range: 0 – 4</small></dt><dd>How fast the pulses travel.</dd></div>
-<div id="style-beams-pulse-length" data-group="Style · Beams"><dt>Pulse Length<small>Default: 0.25<br>Range: 0.01 – 1</small></dt><dd>The length of a pulse's tail, as a fraction of its path.</dd></div>
-<div id="style-beams-color" data-group="Style · Beams"><dt>Color<small>Default: 0.4, 0.95, 1</small></dt><dd>Beam color.</dd></div>
+<div id="style-beams-enable-beams" data-group="Style · Beams"><dt data-group="Style · Beams">Enable Beams<small>Default: Off</small></dt><dd>Whether beams are drawn.</dd></div>
+<div id="style-beams-direction" data-group="Style · Beams"><dt data-group="Style · Beams">Direction<small>Default: <code>Between Points</code></small></dt><dd><code>To Center</code>: from points to the shape's center.<br><code>Between Points</code>: from one point to another.</dd></div>
+<div id="style-beams-count" data-group="Style · Beams"><dt data-group="Style · Beams">Count<small>Default: 24<br>Range: 1 – 200</small></dt><dd>The number of beams.</dd></div>
+<div id="style-beams-width" data-group="Style · Beams"><dt data-group="Style · Beams">Width<small>Default: 1.6<br>Range: 0.1 – 8</small></dt><dd>Beam width, in pixels at 1080p.</dd></div>
+<div id="style-beams-opacity" data-group="Style · Beams"><dt data-group="Style · Beams">Opacity<small>Default: 0.9<br>Range: 0 – 1</small></dt><dd>Beam opacity.</dd></div>
+<div id="style-beams-speed" data-group="Style · Beams"><dt data-group="Style · Beams">Speed<small>Default: 0.6<br>Range: 0 – 4</small></dt><dd>How fast the pulses travel.</dd></div>
+<div id="style-beams-pulse-length" data-group="Style · Beams"><dt data-group="Style · Beams">Pulse Length<small>Default: 0.25<br>Range: 0.01 – 1</small></dt><dd>The length of a pulse's tail, as a fraction of its path.</dd></div>
+<div id="style-beams-color" data-group="Style · Beams"><dt data-group="Style · Beams">Color<small>Default: 0.4, 0.95, 1</small></dt><dd>Beam color.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-glow"><code>Glow</code></h3>
 <dl>
-<div id="style-glow-amount" data-group="Style · Glow"><dt>Amount<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>How strongly light blooms.</dd></div>
-<div id="style-glow-radius" data-group="Style · Glow"><dt>Radius<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How far the bloom spreads.</dd></div>
-<div id="style-glow-threshold" data-group="Style · Glow"><dt>Threshold<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Parts darker than this do not bloom. At 0, every point and line blooms.</dd></div>
-<div id="style-glow-saturation" data-group="Style · Glow"><dt>Saturation<small>Default: 1<br>Range: 0 – 2</small></dt><dd>How saturated the bloom is.</dd></div>
+<div id="style-glow-amount" data-group="Style · Glow"><dt data-group="Style · Glow">Amount<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>How strongly light blooms.</dd></div>
+<div id="style-glow-radius" data-group="Style · Glow"><dt data-group="Style · Glow">Radius<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How far the bloom spreads.</dd></div>
+<div id="style-glow-threshold" data-group="Style · Glow"><dt data-group="Style · Glow">Threshold<small>Default: 0<br>Range: 0 – 1</small></dt><dd>Parts darker than this do not bloom. At 0, every point and line blooms.</dd></div>
+<div id="style-glow-saturation" data-group="Style · Glow"><dt data-group="Style · Glow">Saturation<small>Default: 1<br>Range: 0 – 2</small></dt><dd>How saturated the bloom is.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-background"><code>Background</code></h3>
 <dl>
-<div id="style-background-type" data-group="Style · Background"><dt>Type<small>Default: <code>Transparent</code></small></dt><dd><code>Transparent</code>: no background, for layering over other footage.<br><code>Solid</code>: <code>Color 1</code>.<br><code>Radial Gradient</code>: <code>Color 1</code> at the center, <code>Color 2</code> outside.<br><code>Vertical Gradient</code>: <code>Color 1</code> at the bottom, <code>Color 2</code> at the top.</dd></div>
-<div id="style-background-color-1" data-group="Style · Background"><dt>Color 1<small>Default: 0.02, 0.03, 0.06</small></dt><dd>The first background color.</dd></div>
-<div id="style-background-color-2" data-group="Style · Background"><dt>Color 2<small>Default: 0, 0, 0.01</small></dt><dd>The second background color.</dd></div>
+<div id="style-background-type" data-group="Style · Background"><dt data-group="Style · Background">Type<small>Default: <code>Transparent</code></small></dt><dd><code>Transparent</code>: no background, for layering over other footage.<br><code>Solid</code>: <code>Color 1</code>.<br><code>Radial Gradient</code>: <code>Color 1</code> at the center, <code>Color 2</code> outside.<br><code>Vertical Gradient</code>: <code>Color 1</code> at the bottom, <code>Color 2</code> at the top.</dd></div>
+<div id="style-background-color-1" data-group="Style · Background"><dt data-group="Style · Background">Color 1<small>Default: 0.02, 0.03, 0.06</small></dt><dd>The first background color.</dd></div>
+<div id="style-background-color-2" data-group="Style · Background"><dt data-group="Style · Background">Color 2<small>Default: 0, 0, 0.01</small></dt><dd>The second background color.</dd></div>
 </dl></section><section class="param-group"><h3 id="style-exposure"><code>Exposure</code></h3>
 <dl>
-<div id="style-exposure-exposure" data-group="Style · Exposure"><dt>Exposure<small>Default: 1<br>Range: 0 – 4</small></dt><dd>The brightness of points, lines, facets and glow. The background is unaffected.</dd></div>
-<div id="style-exposure-highlight-rolloff" data-group="Style · Exposure"><dt>Highlight Rolloff<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How smoothly bright areas are held back, which stops overlapping lines from clipping to white. 0 turns it off.</dd></div>
-<div id="style-exposure-dither" data-group="Style · Exposure"><dt>Dither<small>Default: 1<br>Range: 0 – 2</small></dt><dd>Very faint noise that prevents banding in dark gradients. Leave it at 1 in most cases.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-motion">Motion</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="motion-timing"><code>Timing</code></h3>
+<div id="style-exposure-exposure" data-group="Style · Exposure"><dt data-group="Style · Exposure">Exposure<small>Default: 1<br>Range: 0 – 4</small></dt><dd>The brightness of points, lines, facets and glow. The background is unaffected.</dd></div>
+<div id="style-exposure-highlight-rolloff" data-group="Style · Exposure"><dt data-group="Style · Exposure">Highlight Rolloff<small>Default: 0.6<br>Range: 0 – 1</small></dt><dd>How smoothly bright areas are held back, which stops overlapping lines from clipping to white. 0 turns it off.</dd></div>
+<div id="style-exposure-dither" data-group="Style · Exposure"><dt data-group="Style · Exposure">Dither<small>Default: 1<br>Range: 0 – 2</small></dt><dd>Very faint noise that prevents banding in dark gradients. Leave it at 1 in most cases.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-motion">Motion</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="motion-timing"><code>Timing</code></h3>
 <p>Everything moves without keyframes. Motion is calculated from the frame number, so any frame always looks the same however you reach it.</p>
 <dl>
-<div id="motion-timing-speed" data-group="Motion · Timing"><dt>Speed<small>Default: 1<br>Range: 0 – 3</small></dt><dd>The speed of all motion. 0 stops it. The camera's motion and <code>Reveal</code> are unaffected.</dd></div>
-<div id="motion-timing-time-offset" data-group="Motion · Timing"><dt>Time Offset<small>Default: 0<br>Range: 0 – 10</small></dt><dd>Shifts motion in time, in seconds. Useful for offsetting several nodes with the same settings.</dd></div>
+<div id="motion-timing-speed" data-group="Motion · Timing"><dt data-group="Motion · Timing">Speed<small>Default: 1<br>Range: 0 – 3</small></dt><dd>The speed of all motion. 0 stops it. The camera's motion and <code>Reveal</code> are unaffected.</dd></div>
+<div id="motion-timing-time-offset" data-group="Motion · Timing"><dt data-group="Motion · Timing">Time Offset<small>Default: 0<br>Range: 0 – 10</small></dt><dd>Shifts motion in time, in seconds. Useful for offsetting several nodes with the same settings.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-movement"><code>Movement</code></h3>
 <dl>
-<div id="motion-movement-wander" data-group="Motion · Movement"><dt>Wander<small>Default: 0<br>Range: 0 – 0.3</small></dt><dd>How far each point sways around its place, which barely disturbs the shape. <code>Image / Logo</code> and <code>OBJ File</code> limit it automatically, based on point spacing, to keep their form.</dd></div>
-<div id="motion-movement-wander-speed" data-group="Motion · Movement"><dt>Wander Speed<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>How fast points sway.</dd></div>
-<div id="motion-movement-drift" data-group="Motion · Movement"><dt>Drift<small>Default: 0<br>Range: 0 – 0.3</small></dt><dd>How fast each point moves in a random direction, bouncing at the edges of the shape's area. Mainly for <code>Cloud</code>. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
-<div id="motion-movement-flow-x-y-z" data-group="Motion · Movement"><dt>Flow X / Y / Z<small>Default: 0<br>Range: -2 – 2</small></dt><dd>Moves everything along an axis, in units per second. Points reaching the edge come back from the other side, fading out around the jump. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
+<div id="motion-movement-wander" data-group="Motion · Movement"><dt data-group="Motion · Movement">Wander<small>Default: 0<br>Range: 0 – 0.3</small></dt><dd>How far each point sways around its place, which barely disturbs the shape. <code>Image / Logo</code> and <code>OBJ File</code> limit it automatically, based on point spacing, to keep their form.</dd></div>
+<div id="motion-movement-wander-speed" data-group="Motion · Movement"><dt data-group="Motion · Movement">Wander Speed<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>How fast points sway.</dd></div>
+<div id="motion-movement-drift" data-group="Motion · Movement"><dt data-group="Motion · Movement">Drift<small>Default: 0<br>Range: 0 – 0.3</small></dt><dd>How fast each point moves in a random direction, bouncing at the edges of the shape's area. Mainly for <code>Cloud</code>. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
+<div id="motion-movement-flow-x-y-z" data-group="Motion · Movement"><dt data-group="Motion · Movement">Flow X / Y / Z<small>Default: 0<br>Range: -2 – 2</small></dt><dd>Moves everything along an axis, in units per second. Points reaching the edge come back from the other side, fading out around the jump. Not used by <code>Image / Logo</code> or <code>OBJ File</code>.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-spin"><code>Spin</code></h3>
 <dl>
-<div id="motion-spin-spin-x-y-z" data-group="Motion · Spin"><dt>Spin X / Y / Z<small>Default: 0<br>Range: -90 – 90</small></dt><dd>How fast the whole shape rotates, in degrees per second.</dd></div>
+<div id="motion-spin-spin-x-y-z" data-group="Motion · Spin"><dt data-group="Motion · Spin">Spin X / Y / Z<small>Default: 0<br>Range: -90 – 90</small></dt><dd>How fast the whole shape rotates, in degrees per second.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-reveal"><code>Reveal</code></h3>
 <p>An animation of points appearing.</p>
 <dl>
-<div id="motion-reveal-mode" data-group="Motion · Reveal"><dt>Mode<small>Default: <code>Off</code></small></dt><dd><code>Off</code>: not used.<br><code>By Frame Range</code>: plays over a frame range.<br><code>By Progress Slider</code>: follows keyframes on <code>Progress</code>.</dd></div>
-<div id="motion-reveal-style" data-group="Motion · Reveal"><dt>Style<small>Default: <code>Assemble</code></small></dt><dd><code>Assemble</code>: scattered points gather together.<br><code>Grow From Center</code>: grows out from the center.<br><code>Sweep Left to Right</code>: appears from left to right.<br><code>Fade</code>: appears in place.</dd></div>
-<div id="motion-reveal-start-frame" data-group="Motion · Reveal"><dt>Start Frame<small>Default: 0<br>Range: 0 – 300</small></dt><dd>The frame it starts on.</dd></div>
-<div id="motion-reveal-duration" data-group="Motion · Reveal"><dt>Duration<small>Default: 60<br>Range: 1 – 300</small></dt><dd>How many frames it takes.</dd></div>
-<div id="motion-reveal-progress" data-group="Motion · Reveal"><dt>Progress<small>Default: 1<br>Range: 0 – 1</small></dt><dd>How far along it is. 0 shows nothing and 1 is complete.</dd></div>
-<div id="motion-reveal-scatter-distance" data-group="Motion · Reveal"><dt>Scatter Distance<small>Default: 1<br>Range: 0 – 4</small></dt><dd>How far points scatter in <code>Assemble</code>.</dd></div>
-<div id="motion-reveal-stagger" data-group="Motion · Reveal"><dt>Stagger<small>Default: 0.5<br>Range: 0 – 2</small></dt><dd>How much point start times differ. 0 starts them all together.</dd></div>
+<div id="motion-reveal-mode" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Mode<small>Default: <code>Off</code></small></dt><dd><code>Off</code>: not used.<br><code>By Frame Range</code>: plays over a frame range.<br><code>By Progress Slider</code>: follows keyframes on <code>Progress</code>.</dd></div>
+<div id="motion-reveal-style" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Style<small>Default: <code>Assemble</code></small></dt><dd><code>Assemble</code>: scattered points gather together.<br><code>Grow From Center</code>: grows out from the center.<br><code>Sweep Left to Right</code>: appears from left to right.<br><code>Fade</code>: appears in place.</dd></div>
+<div id="motion-reveal-start-frame" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Start Frame<small>Default: 0<br>Range: 0 – 300</small></dt><dd>The frame it starts on.</dd></div>
+<div id="motion-reveal-duration" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Duration<small>Default: 60<br>Range: 1 – 300</small></dt><dd>How many frames it takes.</dd></div>
+<div id="motion-reveal-progress" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Progress<small>Default: 1<br>Range: 0 – 1</small></dt><dd>How far along it is. 0 shows nothing and 1 is complete.</dd></div>
+<div id="motion-reveal-scatter-distance" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Scatter Distance<small>Default: 1<br>Range: 0 – 4</small></dt><dd>How far points scatter in <code>Assemble</code>.</dd></div>
+<div id="motion-reveal-stagger" data-group="Motion · Reveal"><dt data-group="Motion · Reveal">Stagger<small>Default: 0.5<br>Range: 0 – 2</small></dt><dd>How much point start times differ. 0 starts them all together.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-noise"><code>Noise</code></h3>
 <p>Deforms the shape with smooth noise.</p>
 <dl>
-<div id="motion-noise-amount-x-y-z" data-group="Motion · Noise"><dt>Amount X / Y / Z<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How much each axis deforms. To make terrain, raise only <code>Amount Y</code>.</dd></div>
-<div id="motion-noise-scale" data-group="Motion · Noise"><dt>Scale<small>Default: 1.5<br>Range: 0.1 – 6</small></dt><dd>How fine the pattern is. Higher is finer.</dd></div>
-<div id="motion-noise-speed" data-group="Motion · Noise"><dt>Speed<small>Default: 0.2<br>Range: 0 – 2</small></dt><dd>How fast the pattern changes. 0 stops it.</dd></div>
-<div id="motion-noise-detail" data-group="Motion · Noise"><dt>Detail<small>Default: 2<br>Range: 1 – 4</small></dt><dd>How many layers of detail are added. Higher values are more intricate and slightly slower.</dd></div>
-</dl></section><section class="param-group"><h3 id="motion-displace">Displace</h3><p>Move points using image brightness. Try Grid Plane with One Map, supply a grayscale image and vary Amount Y to see the effect.</p><dl>
-<div id="motion-displace-mode" data-group="Motion · Displace"><dt>Mode<small>Default: Off</small></dt><dd>One Map uses one image for all axes. Map and Direction uses a direction and strength. X, Y, Z Maps takes separate images for each axis.</dd></div>
-<div id="motion-displace-displace-map-x" data-group="Motion · Displace"><dt>Displace Map / X</dt><dd>Connect a grayscale source in Fusion. This is the X input in three-map mode. Brighter areas move points farther.</dd></div>
-<div id="motion-displace-displace-map-y-displace-map-z" data-group="Motion · Displace"><dt>Displace Map Y / Displace Map Z</dt><dd>Connect the Y and Z sources in Fusion for three-map displacement.</dd></div>
-<div id="motion-displace-map-map-x-png" data-group="Motion · Displace"><dt>Map / Map X (PNG)</dt><dd>On the Edit page, select a PNG for all axes or just X.</dd></div>
-<div id="motion-displace-map-y-png-map-z-png" data-group="Motion · Displace"><dt>Map Y (PNG) / Map Z (PNG)</dt><dd>Choose separate Y and Z maps on the Edit page.</dd></div>
-<div id="motion-displace-map-follows" data-group="Motion · Displace"><dt>Map Follows<small>Default: Shape</small></dt><dd>Shape attaches the map to the object. Screen samples it at the projected screen position.</dd></div>
-<div id="motion-displace-invert-map" data-group="Motion · Displace"><dt>Invert Map<small>Default: Off</small></dt><dd>Reverse the brightness mapping so darker areas move farther.</dd></div>
-<div id="motion-displace-amount-x-y-z" data-group="Motion · Displace"><dt>Amount X / Y / Z<small>Default: 0 / 0.3 / 0</small></dt><dd>Set how far white moves points on each axis. Negative values reverse the displacement.</dd></div>
-<div id="motion-displace-strength" data-group="Motion · Displace"><dt>Strength<small>Default: 0.3</small></dt><dd>Set the distance along the chosen direction in Map and Direction mode.</dd></div>
-<div id="motion-displace-angle" data-group="Motion · Displace"><dt>Angle<small>Default: 90°</small></dt><dd>Set the direction in the plane. 0° points right and 90° points up.</dd></div>
-<div id="motion-displace-tilt" data-group="Motion · Displace"><dt>Tilt<small>Default: 0°</small></dt><dd>Tilt the displacement direction toward or away from the viewer.</dd></div>
+<div id="motion-noise-amount-x-y-z" data-group="Motion · Noise"><dt data-group="Motion · Noise">Amount X / Y / Z<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How much each axis deforms. To make terrain, raise only <code>Amount Y</code>.</dd></div>
+<div id="motion-noise-scale" data-group="Motion · Noise"><dt data-group="Motion · Noise">Scale<small>Default: 1.5<br>Range: 0.1 – 6</small></dt><dd>How fine the pattern is. Higher is finer.</dd></div>
+<div id="motion-noise-speed" data-group="Motion · Noise"><dt data-group="Motion · Noise">Speed<small>Default: 0.2<br>Range: 0 – 2</small></dt><dd>How fast the pattern changes. 0 stops it.</dd></div>
+<div id="motion-noise-detail" data-group="Motion · Noise"><dt data-group="Motion · Noise">Detail<small>Default: 2<br>Range: 1 – 4</small></dt><dd>How many layers of detail are added. Higher values are more intricate and slightly slower.</dd></div>
+</dl></section><section class="param-group"><h3 id="motion-displace"><code>Displace</code></h3><p>Move points using image brightness. Try <code>Grid Plane</code> with <code>One Map</code>, supply a grayscale image and vary <code>Amount Y</code> to see the effect.</p><dl>
+<div id="motion-displace-mode" data-group="Motion · Displace"><dt data-group="Motion · Displace">Mode<small>Default: Off</small></dt><dd>One Map uses one image for all axes. Map and Direction uses a direction and strength. X, Y, Z Maps takes separate images for each axis.</dd></div>
+<div id="motion-displace-displace-map-x" data-group="Motion · Displace"><dt data-group="Motion · Displace">Displace Map / X</dt><dd>Connect a grayscale source in Fusion. This is the X input in three-map mode. Brighter areas move points farther.</dd></div>
+<div id="motion-displace-displace-map-y-displace-map-z" data-group="Motion · Displace"><dt data-group="Motion · Displace">Displace Map Y / Displace Map Z</dt><dd>Connect the Y and Z sources in Fusion for three-map displacement.</dd></div>
+<div id="motion-displace-map-map-x-png" data-group="Motion · Displace"><dt data-group="Motion · Displace">Map / Map X (PNG)</dt><dd>On the Edit page, select a PNG for all axes or just X.</dd></div>
+<div id="motion-displace-map-y-png-map-z-png" data-group="Motion · Displace"><dt data-group="Motion · Displace">Map Y (PNG) / Map Z (PNG)</dt><dd>Choose separate Y and Z maps on the Edit page.</dd></div>
+<div id="motion-displace-map-follows" data-group="Motion · Displace"><dt data-group="Motion · Displace">Map Follows<small>Default: Shape</small></dt><dd>Shape attaches the map to the object. Screen samples it at the projected screen position.</dd></div>
+<div id="motion-displace-invert-map" data-group="Motion · Displace"><dt data-group="Motion · Displace">Invert Map<small>Default: Off</small></dt><dd>Reverse the brightness mapping so darker areas move farther.</dd></div>
+<div id="motion-displace-amount-x-y-z" data-group="Motion · Displace"><dt data-group="Motion · Displace">Amount X / Y / Z<small>Default: 0 / 0.3 / 0</small></dt><dd>Set how far white moves points on each axis. Negative values reverse the displacement.</dd></div>
+<div id="motion-displace-strength" data-group="Motion · Displace"><dt data-group="Motion · Displace">Strength<small>Default: 0.3</small></dt><dd>Set the distance along the chosen direction in Map and Direction mode.</dd></div>
+<div id="motion-displace-angle" data-group="Motion · Displace"><dt data-group="Motion · Displace">Angle<small>Default: 90°</small></dt><dd>Set the direction in the plane. 0° points right and 90° points up.</dd></div>
+<div id="motion-displace-tilt" data-group="Motion · Displace"><dt data-group="Motion · Displace">Tilt<small>Default: 0°</small></dt><dd>Tilt the displacement direction toward or away from the viewer.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-wave"><code>Wave</code></h3>
 <p>Moves the shape in a wave along Y.</p>
 <dl>
-<div id="motion-wave-amount" data-group="Motion · Wave"><dt>Amount<small>Default: 0<br>Range: 0 – 0.6</small></dt><dd>Wave height.</dd></div>
-<div id="motion-wave-frequency" data-group="Motion · Wave"><dt>Frequency<small>Default: 3<br>Range: 0.1 – 12</small></dt><dd>How close together the waves are.</dd></div>
-<div id="motion-wave-speed" data-group="Motion · Wave"><dt>Speed<small>Default: 1<br>Range: -5 – 5</small></dt><dd>Wave speed. Negative values reverse the direction.</dd></div>
+<div id="motion-wave-amount" data-group="Motion · Wave"><dt data-group="Motion · Wave">Amount<small>Default: 0<br>Range: 0 – 0.6</small></dt><dd>Wave height.</dd></div>
+<div id="motion-wave-frequency" data-group="Motion · Wave"><dt data-group="Motion · Wave">Frequency<small>Default: 3<br>Range: 0.1 – 12</small></dt><dd>How close together the waves are.</dd></div>
+<div id="motion-wave-speed" data-group="Motion · Wave"><dt data-group="Motion · Wave">Speed<small>Default: 1<br>Range: -5 – 5</small></dt><dd>Wave speed. Negative values reverse the direction.</dd></div>
 </dl></section><section class="param-group"><h3 id="motion-attractor"><code>Attractor</code></h3>
 <p>Pulls points toward a spot or pushes them away.</p>
 <dl>
-<div id="motion-attractor-strength" data-group="Motion · Attractor"><dt>Strength<small>Default: 0<br>Range: -1 – 1</small></dt><dd>How strongly points are pulled. Negative values push them away.</dd></div>
-<div id="motion-attractor-radius" data-group="Motion · Attractor"><dt>Radius<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>The radius of the effect.</dd></div>
-<div id="motion-attractor-center-x-y-z" data-group="Motion · Attractor"><dt>Center X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd>The center, in coordinates before rotation and position apply.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-camera">Camera</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="camera-camera"><code>Camera</code></h3>
+<div id="motion-attractor-strength" data-group="Motion · Attractor"><dt data-group="Motion · Attractor">Strength<small>Default: 0<br>Range: -1 – 1</small></dt><dd>How strongly points are pulled. Negative values push them away.</dd></div>
+<div id="motion-attractor-radius" data-group="Motion · Attractor"><dt data-group="Motion · Attractor">Radius<small>Default: 0.6<br>Range: 0 – 3</small></dt><dd>The radius of the effect.</dd></div>
+<div id="motion-attractor-center-x-y-z" data-group="Motion · Attractor"><dt data-group="Motion · Attractor">Center X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd>The center, in coordinates before rotation and position apply.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-camera">Camera</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="camera-camera"><code>Camera</code></h3>
 <dl>
-<div id="camera-camera-camera" data-group="Camera · Camera"><dt>Camera<small>Default: <code>Built-in</code></small></dt><dd><code>Built-in</code>: uses Reticulum's own camera.<br><code>Camera3D Node</code>: follows a Fusion <code>Camera3D</code>.</dd></div>
-<div id="camera-camera-distance" data-group="Camera · Camera"><dt>Distance<small>Default: 3.2<br>Range: 0.2 – 12</small></dt><dd><code>Built-in</code>: distance from the target. Focus is set to this distance too.</dd></div>
-<div id="camera-camera-tilt" data-group="Camera · Camera"><dt>Tilt<small>Default: 0<br>Range: -89 – 89</small></dt><dd><code>Built-in</code>: vertical angle. Positive values look down from above.</dd></div>
-<div id="camera-camera-pan" data-group="Camera · Camera"><dt>Pan<small>Default: 0<br>Range: -180 – 180</small></dt><dd><code>Built-in</code>: horizontal angle around the target.</dd></div>
-<div id="camera-camera-roll" data-group="Camera · Camera"><dt>Roll<small>Default: 0<br>Range: -180 – 180</small></dt><dd><code>Built-in</code>: camera roll.</dd></div>
-<div id="camera-camera-angle-of-view" data-group="Camera · Camera"><dt>Angle of View<small>Default: 40<br>Range: 5 – 120</small></dt><dd><code>Built-in</code>: vertical angle of view, in degrees. Small values are telephoto and large values are wide.</dd></div>
-<div id="camera-camera-auto-orbit" data-group="Camera · Camera"><dt>Auto Orbit<small>Default: 0<br>Range: -45 – 45</small></dt><dd><code>Built-in</code>: how fast the camera orbits on its own, in degrees per second.</dd></div>
-<div id="camera-camera-dolly" data-group="Camera · Camera"><dt>Dolly<small>Default: 0<br>Range: -1 – 1</small></dt><dd><code>Built-in</code>: how fast the distance changes, in units per second. Negative values move closer.</dd></div>
-<div id="camera-camera-handheld" data-group="Camera · Camera"><dt>Handheld<small>Default: 0<br>Range: 0 – 1</small></dt><dd><code>Built-in</code>: a gentle sway like a handheld camera.</dd></div>
-<div id="camera-camera-target-x-y-z" data-group="Camera · Camera"><dt>Target X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd><code>Built-in</code>: the point the camera looks at.</dd></div>
-<div id="camera-camera-camera3d-name" data-group="Camera · Camera"><dt>Camera3D Name<small>Default: <code>Camera3D1</code></small></dt><dd>The node name of the <code>Camera3D</code> to follow.</dd></div>
-<div id="camera-camera-link" data-group="Camera · Camera"><dt>Link</dt><dd>Links to the <code>Camera3D</code>. Click it again after renaming the node or changing its <code>Resolution Gate Fit</code> or rotation order.</dd></div>
-<div id="camera-camera-unlink" data-group="Camera · Camera"><dt>Unlink</dt><dd>Removes the link and returns to <code>Built-in</code>.</dd></div>
-<div id="camera-camera-gate-fit" data-group="Camera · Camera"><dt>Gate Fit<small>Default: <code>Height</code></small></dt><dd>Choose how to fit the camera frame to the image when their aspect ratios differ. Link reads this setting from Camera3D.</dd></div>
-<div id="camera-camera-rotation-order" data-group="Camera · Camera"><dt>Rotation Order<small>Default: <code>XYZ</code></small></dt><dd>Set the order of rotations around X, Y and Z. Use the same order as Camera3D.</dd></div>
-<div id="camera-camera-translation-x-y-z" data-group="Camera · Camera"><dt>Translation X / Y / Z<small>Default: 0 / 0 / 5</small></dt><dd>Position along each axis. Adjust these linked values on the Camera3D node.</dd></div>
-<div id="camera-camera-pivot-x-y-z" data-group="Camera · Camera"><dt>Pivot X / Y / Z<small>Default: 0</small></dt><dd>Set the pivot around which the linked camera rotates.</dd></div>
-<div id="camera-camera-rotation-x-y-z" data-group="Camera · Camera"><dt>Rotation X / Y / Z<small>Default: 0°</small></dt><dd>Rotation around each axis of the linked camera.</dd></div>
-<div id="camera-camera-angle-of-view-2" data-group="Camera · Camera"><dt>Angle of View<small>Default: 19.264°</small></dt><dd>The field of view of the linked Camera3D.</dd></div>
-<div id="camera-camera-aov-type" data-group="Camera · Camera"><dt>AoV Type<small>Default: 0</small></dt><dd>Match the direction used to measure the field of view on Camera3D.</dd></div>
-<div id="camera-camera-aperture-width-aperture-height" data-group="Camera · Camera"><dt>Aperture Width / Aperture Height<small>Default: 0.831 / 0.468</small></dt><dd>Width and height of the film gate. These affect framing together with the angle of view.</dd></div>
-<div id="camera-camera-use-target" data-group="Camera · Camera"><dt>Use Target<small>Default: 0</small></dt><dd>Follow the camera’s setting for aiming at a target.</dd></div>
-<div id="camera-camera-target-x-y-z-2" data-group="Camera · Camera"><dt>Target X / Y / Z<small>Default: 0</small></dt><dd>Location to aim at when Use Target is enabled.</dd></div>
+<div id="camera-camera-camera" data-group="Camera · Camera"><dt data-group="Camera · Camera">Camera<small>Default: <code>Built-in</code></small></dt><dd><code>Built-in</code>: uses Reticulum's own camera.<br><code>Camera3D Node</code>: follows a Fusion <code>Camera3D</code>.</dd></div>
+<div id="camera-camera-distance" data-group="Camera · Camera"><dt data-group="Camera · Camera">Distance<small>Default: 3.2<br>Range: 0.2 – 12</small></dt><dd><code>Built-in</code>: distance from the target. Focus is set to this distance too.</dd></div>
+<div id="camera-camera-tilt" data-group="Camera · Camera"><dt data-group="Camera · Camera">Tilt<small>Default: 0<br>Range: -89 – 89</small></dt><dd><code>Built-in</code>: vertical angle. Positive values look down from above.</dd></div>
+<div id="camera-camera-pan" data-group="Camera · Camera"><dt data-group="Camera · Camera">Pan<small>Default: 0<br>Range: -180 – 180</small></dt><dd><code>Built-in</code>: horizontal angle around the target.</dd></div>
+<div id="camera-camera-roll" data-group="Camera · Camera"><dt data-group="Camera · Camera">Roll<small>Default: 0<br>Range: -180 – 180</small></dt><dd><code>Built-in</code>: camera roll.</dd></div>
+<div id="camera-camera-angle-of-view" data-group="Camera · Camera"><dt data-group="Camera · Camera">Angle of View<small>Default: 40<br>Range: 5 – 120</small></dt><dd><code>Built-in</code>: vertical angle of view, in degrees. Small values are telephoto and large values are wide.</dd></div>
+<div id="camera-camera-auto-orbit" data-group="Camera · Camera"><dt data-group="Camera · Camera">Auto Orbit<small>Default: 0<br>Range: -45 – 45</small></dt><dd><code>Built-in</code>: how fast the camera orbits on its own, in degrees per second.</dd></div>
+<div id="camera-camera-dolly" data-group="Camera · Camera"><dt data-group="Camera · Camera">Dolly<small>Default: 0<br>Range: -1 – 1</small></dt><dd><code>Built-in</code>: how fast the distance changes, in units per second. Negative values move closer.</dd></div>
+<div id="camera-camera-handheld" data-group="Camera · Camera"><dt data-group="Camera · Camera">Handheld<small>Default: 0<br>Range: 0 – 1</small></dt><dd><code>Built-in</code>: a gentle sway like a handheld camera.</dd></div>
+<div id="camera-camera-target-x-y-z" data-group="Camera · Camera"><dt data-group="Camera · Camera">Target X / Y / Z<small>Default: 0<br>Range: -3 – 3</small></dt><dd><code>Built-in</code>: the point the camera looks at.</dd></div>
+<div id="camera-camera-camera3d-name" data-group="Camera · Camera"><dt data-group="Camera · Camera">Camera3D Name<small>Default: <code>Camera3D1</code></small></dt><dd>The node name of the <code>Camera3D</code> to follow.</dd></div>
+<div id="camera-camera-link" data-group="Camera · Camera"><dt data-group="Camera · Camera">Link</dt><dd>Links to the <code>Camera3D</code>. Click it again after renaming the node or changing its <code>Resolution Gate Fit</code> or rotation order.</dd></div>
+<div id="camera-camera-unlink" data-group="Camera · Camera"><dt data-group="Camera · Camera">Unlink</dt><dd>Removes the link and returns to <code>Built-in</code>.</dd></div>
+<div id="camera-camera-gate-fit" data-group="Camera · Camera"><dt data-group="Camera · Camera">Gate Fit<small>Default: <code>Height</code></small></dt><dd>Choose how to fit the camera frame to the image when their aspect ratios differ. Link reads this setting from Camera3D.</dd></div>
+<div id="camera-camera-rotation-order" data-group="Camera · Camera"><dt data-group="Camera · Camera">Rotation Order<small>Default: <code>XYZ</code></small></dt><dd>Set the order of rotations around X, Y and Z. Use the same order as Camera3D.</dd></div>
+<div id="camera-camera-translation-x-y-z" data-group="Camera · Camera"><dt data-group="Camera · Camera">Translation X / Y / Z<small>Default: 0 / 0 / 5</small></dt><dd>Position along each axis. Adjust these linked values on the Camera3D node.</dd></div>
+<div id="camera-camera-pivot-x-y-z" data-group="Camera · Camera"><dt data-group="Camera · Camera">Pivot X / Y / Z<small>Default: 0</small></dt><dd>Set the pivot around which the linked camera rotates.</dd></div>
+<div id="camera-camera-rotation-x-y-z" data-group="Camera · Camera"><dt data-group="Camera · Camera">Rotation X / Y / Z<small>Default: 0°</small></dt><dd>Rotation around each axis of the linked camera.</dd></div>
+<div id="camera-camera-angle-of-view-2" data-group="Camera · Camera"><dt data-group="Camera · Camera">Angle of View<small>Default: 19.264°</small></dt><dd>The field of view of the linked Camera3D.</dd></div>
+<div id="camera-camera-aov-type" data-group="Camera · Camera"><dt data-group="Camera · Camera">AoV Type<small>Default: 0</small></dt><dd>Match the direction used to measure the field of view on Camera3D.</dd></div>
+<div id="camera-camera-aperture-width-aperture-height" data-group="Camera · Camera"><dt data-group="Camera · Camera">Aperture Width / Aperture Height<small>Default: 0.831 / 0.468</small></dt><dd>Width and height of the film gate. These affect framing together with the angle of view.</dd></div>
+<div id="camera-camera-use-target" data-group="Camera · Camera"><dt data-group="Camera · Camera">Use Target<small>Default: 0</small></dt><dd>Follow the camera’s setting for aiming at a target.</dd></div>
+<div id="camera-camera-target-x-y-z-2" data-group="Camera · Camera"><dt data-group="Camera · Camera">Target X / Y / Z<small>Default: 0</small></dt><dd>Location to aim at when Use Target is enabled.</dd></div>
 </dl></section><section class="param-group"><h3 id="camera-3d-compositing"><code>3D Compositing</code></h3>
 <dl>
-<div id="camera-3d-compositing-output-depth-z" data-group="Camera · 3D Compositing"><dt>Output Depth (Z)<small>Default: Off</small></dt><dd>Outputs depth (a Z channel) so that <code>Merge</code> can sort it against 3D objects. It adds roughly a second per frame at 1080p, so turn it on only when needed. See <a href="#composite-3d">Composite with a 3D scene</a>.</dd></div>
+<div id="camera-3d-compositing-output-depth-z" data-group="Camera · 3D Compositing"><dt data-group="Camera · 3D Compositing">Output Depth (Z)<small>Default: Off</small></dt><dd>Outputs depth (a Z channel) so that <code>Merge</code> can sort it against 3D objects. It adds roughly a second per frame at 1080p, so turn it on only when needed. See <a href="#composite-3d">Composite with a 3D scene</a>.</dd></div>
 </dl></section><section class="param-group"><h3 id="camera-depth-of-field"><code>Depth of Field</code></h3>
 <dl>
-<div id="camera-depth-of-field-blur-amount" data-group="Camera · Depth of Field"><dt>Blur Amount<small>Default: 20<br>Range: 0 – 120</small></dt><dd>How strong the blur is, in pixels at 1080p. Things blur more with distance from the focus. 0 turns blur off.</dd></div>
-<div id="camera-depth-of-field-focus-offset" data-group="Camera · Depth of Field"><dt>Focus Offset<small>Default: 0<br>Range: -3 – 3</small></dt><dd>Moves the focus. Positive values focus farther away and negative values nearer. It is measured from the target with <code>Built-in</code> and from the shape's center with <code>Camera3D Node</code>.</dd></div>
-<div id="camera-depth-of-field-max-blur" data-group="Camera · Depth of Field"><dt>Max Blur<small>Default: 40<br>Range: 1 – 120</small></dt><dd>The largest blur radius, in pixels at 1080p. Prevents extreme blur and the slowdown it causes.</dd></div>
-<div id="camera-depth-of-field-bokeh-brightness" data-group="Camera · Depth of Field"><dt>Bokeh Brightness<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How bright blurred points and lines are. Low values are dimmer and closer to physical behavior, and high values give bright bokeh. Lower it if the foreground blur stands out too much.</dd></div>
+<div id="camera-depth-of-field-blur-amount" data-group="Camera · Depth of Field"><dt data-group="Camera · Depth of Field">Blur Amount<small>Default: 20<br>Range: 0 – 120</small></dt><dd>How strong the blur is, in pixels at 1080p. Things blur more with distance from the focus. 0 turns blur off.</dd></div>
+<div id="camera-depth-of-field-focus-offset" data-group="Camera · Depth of Field"><dt data-group="Camera · Depth of Field">Focus Offset<small>Default: 0<br>Range: -3 – 3</small></dt><dd>Moves the focus. Positive values focus farther away and negative values nearer. It is measured from the target with <code>Built-in</code> and from the shape's center with <code>Camera3D Node</code>.</dd></div>
+<div id="camera-depth-of-field-max-blur" data-group="Camera · Depth of Field"><dt data-group="Camera · Depth of Field">Max Blur<small>Default: 40<br>Range: 1 – 120</small></dt><dd>The largest blur radius, in pixels at 1080p. Prevents extreme blur and the slowdown it causes.</dd></div>
+<div id="camera-depth-of-field-bokeh-brightness" data-group="Camera · Depth of Field"><dt data-group="Camera · Depth of Field">Bokeh Brightness<small>Default: 0.5<br>Range: 0 – 1</small></dt><dd>How bright blurred points and lines are. Low values are dimmer and closer to physical behavior, and high values give bright bokeh. Lower it if the foreground blur stands out too much.</dd></div>
 </dl></section><section class="param-group"><h3 id="camera-motion-blur"><code>Motion Blur</code></h3>
 <dl>
-<div id="camera-motion-blur-shutter-angle" data-group="Camera · Motion Blur"><dt>Shutter Angle<small>Default: 0<br>Range: 0 – 360</small></dt><dd>How strong motion blur is. 0 turns it off, and 180 is the common film value.</dd></div>
-<div id="camera-motion-blur-samples" data-group="Camera · Motion Blur"><dt>Samples<small>Default: 3<br>Range: 1 – 16</small></dt><dd>How many steps make up the blur. More steps are smoother, and render time grows almost in proportion. It is skipped while Fusion's <code>HiQ</code> is off.</dd></div>
+<div id="camera-motion-blur-shutter-angle" data-group="Camera · Motion Blur"><dt data-group="Camera · Motion Blur">Shutter Angle<small>Default: 0<br>Range: 0 – 360</small></dt><dd>How strong motion blur is. 0 turns it off, and 180 is the common film value.</dd></div>
+<div id="camera-motion-blur-samples" data-group="Camera · Motion Blur"><dt data-group="Camera · Motion Blur">Samples<small>Default: 3<br>Range: 1 – 16</small></dt><dd>How many steps make up the blur. More steps are smoother, and render time grows almost in proportion. It is skipped while Fusion's <code>HiQ</code> is off.</dd></div>
 </dl></section><section class="param-group"><h3 id="camera-lens"><code>Lens</code></h3>
 <dl>
-<div id="camera-lens-vignette" data-group="Camera · Lens"><dt>Vignette<small>Default: 0.25<br>Range: 0 – 1</small></dt><dd>How much the corners of the frame darken.</dd></div>
-<div id="camera-lens-chromatic-aberration" data-group="Camera · Lens"><dt>Chromatic Aberration<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How much colors split toward the edges of the frame, for a lens-like character.</dd></div>
-<div id="camera-lens-near-fade-start-near-fade-end" data-group="Camera · Lens"><dt>Near Fade Start / Near Fade End<small>Default: 0<br>Range: 0 – 5</small></dt><dd>Fades out points and lines near the camera. They are transparent closer than <code>Near Fade Start</code> and normal beyond <code>Near Fade End</code>. Both at 0 turns it off.</dd></div>
-<div id="camera-lens-far-fade-start-far-fade-end" data-group="Camera · Lens"><dt>Far Fade Start / Far Fade End<small>Default: 0<br>Range: 0 – 12</small></dt><dd>Fades out points and lines far from the camera. They are normal closer than <code>Far Fade Start</code> and transparent beyond <code>Far Fade End</code>. Both at 0 turns it off.</dd></div>
+<div id="camera-lens-vignette" data-group="Camera · Lens"><dt data-group="Camera · Lens">Vignette<small>Default: 0.25<br>Range: 0 – 1</small></dt><dd>How much the corners of the frame darken.</dd></div>
+<div id="camera-lens-chromatic-aberration" data-group="Camera · Lens"><dt data-group="Camera · Lens">Chromatic Aberration<small>Default: 0<br>Range: 0 – 1</small></dt><dd>How much colors split toward the edges of the frame, for a lens-like character.</dd></div>
+<div id="camera-lens-near-fade-start-near-fade-end" data-group="Camera · Lens"><dt data-group="Camera · Lens">Near Fade Start / Near Fade End<small>Default: 0<br>Range: 0 – 5</small></dt><dd>Fades out points and lines near the camera. They are transparent closer than <code>Near Fade Start</code> and normal beyond <code>Near Fade End</code>. Both at 0 turns it off.</dd></div>
+<div id="camera-lens-far-fade-start-far-fade-end" data-group="Camera · Lens"><dt data-group="Camera · Lens">Far Fade Start / Far Fade End<small>Default: 0<br>Range: 0 – 12</small></dt><dd>Fades out points and lines far from the camera. They are normal closer than <code>Far Fade Start</code> and transparent beyond <code>Far Fade End</code>. Both at 0 turns it off.</dd></div>
 </dl></section></details></details><h2 id="specs">Specifications and limits</h2>
 <ul>
   <li>Supported OS: Windows</li>
@@ -402,7 +426,8 @@
 <ul>
   <li><a href="reticulum-install.html">Reticulum installation</a></li>
   <li><a href="reticulum-faq.html">Reticulum FAQ</a></li>
-  <li><a href="terms.html">Using Our Products</a></li>
+  <li><a href="terms.html">Terms of use</a></li>
+  <li><a href="https://soyorica.booth.pm/items/9548647">BOOTH product page</a></li>
 </ul>
     </article>
   </main>

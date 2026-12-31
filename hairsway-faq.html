@@ -4,10 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HairSway FAQ | Soyorica</title>
-  <meta name="description" content="解決しない場合は soyorica.tools@gmail.com までご連絡ください。次の情報があると状況を確認しやすくなります。">
+  <meta name="description" content="HairSway のよくある質問（FAQ）。インストールや表示のトラブル、追加しても揺れない・顔や背景が動く・動作が重いときの対処法をまとめています。">
+  <meta name="theme-color" content="#11364f">
+  <link rel="canonical" href="https://soyorica.github.io/hairsway-faq.html">
+  <link rel="alternate" hreflang="ja" href="https://soyorica.github.io/hairsway-faq.html">
+  <link rel="alternate" hreflang="en" href="https://soyorica.github.io/en/hairsway-faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://soyorica.github.io/hairsway-faq.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Soyorica">
+  <meta property="og:title" content="HairSway FAQ | Soyorica">
+  <meta property="og:description" content="HairSway のよくある質問（FAQ）。インストールや表示のトラブル、追加しても揺れない・顔や背景が動く・動作が重いときの対処法をまとめています。">
+  <meta property="og:url" content="https://soyorica.github.io/hairsway-faq.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://soyorica.github.io/assets/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HairSway FAQ | Soyorica">
+  <meta name="twitter:description" content="HairSway のよくある質問（FAQ）。インストールや表示のトラブル、追加しても揺れない・顔や背景が動く・動作が重いときの対処法をまとめています。">
+  <meta name="twitter:image" content="https://soyorica.github.io/assets/ogp.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","name":"HairSway FAQ | Soyorica","url":"https://soyorica.github.io/hairsway-faq.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"install.bat を実行できません。","acceptedAnswer":{"@type":"Answer","text":"様々な原因が考えられるため、確実な解決策を提示することができません。 そのような場合には、手動インストール の手順に従ってください。"}},{"@type":"Question","name":"インストールしてもプラグインが表示されません。","acceptedAnswer":{"@type":"Answer","text":"ZIP をすべて展開し、展開したフォルダの install.bat を実行してから、DaVinci Resolve を再起動してください。HairSway は Fusion ページで使います。Shift + Space を押し、HairSway を検索します。Fusion で見つからない場合 次のフォルダに HairSway.fuse があるか確認してください。 %APPDATA%\\Blackmagic Design\\DaVinci Resolve\\Support\\Fusion\\Fuses コピー ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。"}},{"@type":"Question","name":"Installation complete. と表示されたのに使えません。","acceptedAnswer":{"@type":"Answer","text":"install.bat だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに install.bat を実行してください。"}},{"@type":"Question","name":"Mac / Linux でも install.bat を使えますか？","acceptedAnswer":{"@type":"Answer","text":"install.bat は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。 手動インストール を参考に、類似するフォルダに各ファイルをコピーしてください。ただし、Windows以外での正常な動作は保証できません。"}},{"@type":"Question","name":"更新・アンインストールはどうしますか？","acceptedAnswer":{"@type":"Answer","text":"更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。 更新は DaVinci Resolve を終了し、新しい配布 ZIP を展開して install.bat を実行します。同名のファイルは上書きされます。 アンインストールする際には DaVinci Resolve を終了し、同梱の uninstall.bat を実行してください。 uninstall.bat が正常に動作しない場合には、手動インストールに記載されたフォルダから HairSway.fuse のみを削除します。 ほかのプラグインのファイルや、Fusion フォルダ全体は削除しないでください。 プラグインを使用中のプロジェクトは、削除後に同じように表示できなくなる場合があります。"}},{"@type":"Question","name":"追加しても揺れません。","acceptedAnswer":{"@type":"Answer","text":"ノードが 揺らしたい画像のノード → HairSway → MediaOut の順に接続されているか確認してください。 全体の Enable と、対象グループの Enable Sway が有効か確認します。初期状態では Sway 1 のみが有効です。 ピンを揺らしたい部分に配置し、揺れ幅や Mix が 0 になっていないか確認してください。 タイムラインを再生して変化を確認してください。"}},{"@type":"Question","name":"顔や背景まで動いてしまいます。","acceptedAnswer":{"@type":"Answer","text":"Influence Radius を必要な範囲に絞ってください。 Protection タブの Protection Pin を動かしたくない場所に配置してください。 根元については Root Lock / Root Protection も調整できます。"}},{"@type":"Question","name":"動作が重くなります。","acceptedAnswer":{"@type":"Answer","text":"使っていないグループの Enable Sway を無効にします。 各グループの Influence Radius を必要な範囲に絞ってください。 再生解像度を下げたり、キャッシュを使用してみてください。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica 製品ガイド","item":"https://soyorica.github.io/"},{"@type":"ListItem","position":2,"name":"HairSway","item":"https://soyorica.github.io/hairsway-usage.html"},{"@type":"ListItem","position":3,"name":"HairSway FAQ","item":"https://soyorica.github.io/hairsway-faq.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","name":"HairSway FAQ | Soyorica","url":"https://soyorica.github.io/hairsway-faq.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"install.bat を実行できません。","acceptedAnswer":{"@type":"Answer","text":"様々な原因が考えられるため、確実な解決策を提示することができません。 そのような場合には、手動インストール の手順に従ってください。"}},{"@type":"Question","name":"インストールしてもプラグインが表示されません。","acceptedAnswer":{"@type":"Answer","text":"ZIP をすべて展開し、展開したフォルダの install.bat を実行してから、DaVinci Resolve を再起動してください。HairSway は Fusion ページで使います。Shift + Space を押し、HairSway を検索します。Fusion で見つからない場合 次のフォルダに HairSway.fuse があるか確認してください。 %APPDATA%\\Blackmagic Design\\DaVinci Resolve\\Support\\Fusion\\Fuses コピー ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。"}},{"@type":"Question","name":"Installation complete. と表示されたのに使えません。","acceptedAnswer":{"@type":"Answer","text":"install.bat だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに install.bat を実行してください。"}},{"@type":"Question","name":"Mac / Linux でも install.bat を使えますか？","acceptedAnswer":{"@type":"Answer","text":"install.bat は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。 手動インストール を参考に、類似するフォルダに各ファイルをコピーしてください。ただし、Windows以外での正常な動作は保証できません。"}},{"@type":"Question","name":"更新・アンインストールはどうしますか？","acceptedAnswer":{"@type":"Answer","text":"更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。 更新は DaVinci Resolve を終了し、新しい配布 ZIP を展開して install.bat を実行します。同名のファイルは上書きされます。 アンインストールする際には DaVinci Resolve を終了し、同梱の uninstall.bat を実行してください。 uninstall.bat が正常に動作しない場合には、手動インストールに記載されたフォルダから HairSway.fuse のみを削除します。 ほかのプラグインのファイルや、Fusion フォルダ全体は削除しないでください。 プラグインを使用中のプロジェクトは、削除後に同じように表示できなくなる場合があります。"}},{"@type":"Question","name":"追加しても揺れません。","acceptedAnswer":{"@type":"Answer","text":"ノードが 揺らしたい画像のノード → HairSway → MediaOut の順に接続されているか確認してください。 全体の Enable と、対象グループの Enable Sway が有効か確認します。初期状態では Sway 1 のみが有効です。 ピンを揺らしたい部分に配置し、揺れ幅や Mix が 0 になっていないか確認してください。 タイムラインを再生して変化を確認してください。"}},{"@type":"Question","name":"顔や背景まで動いてしまいます。","acceptedAnswer":{"@type":"Answer","text":"Influence Radius を必要な範囲に絞ってください。 Protection タブの Protection Pin を動かしたくない場所に配置してください。 根元については Root Lock / Root Protection も調整できます。"}},{"@type":"Question","name":"動作が重くなります。","acceptedAnswer":{"@type":"Answer","text":"使っていないグループの Enable Sway を無効にします。 各グループの Influence Radius を必要な範囲に絞ってください。 再生解像度を下げたり、キャッシュを使用してみてください。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica 製品ガイド","item":"https://soyorica.github.io/"},{"@type":"ListItem","position":2,"name":"HairSway","item":"https://soyorica.github.io/hairsway-usage.html"},{"@type":"ListItem","position":3,"name":"HairSway FAQ","item":"https://soyorica.github.io/hairsway-faq.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","name":"HairSway FAQ | Soyorica","url":"https://soyorica.github.io/hairsway-faq.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"install.bat を実行できません。","acceptedAnswer":{"@type":"Answer","text":"様々な原因が考えられるため、確実な解決策を提示することができません。 そのような場合には、手動インストール の手順に従ってください。"}},{"@type":"Question","name":"インストールしてもプラグインが表示されません。","acceptedAnswer":{"@type":"Answer","text":"ZIP をすべて展開し、展開したフォルダの install.bat を実行してから、DaVinci Resolve を再起動してください。HairSway は Fusion ページで使います。Shift + Space を押し、HairSway を検索します。Fusion で見つからない場合 次のフォルダに HairSway.fuse があるか確認してください。 %APPDATA%\\Blackmagic Design\\DaVinci Resolve\\Support\\Fusion\\Fuses コピー ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。"}},{"@type":"Question","name":"Installation complete. と表示されたのに使えません。","acceptedAnswer":{"@type":"Answer","text":"install.bat だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに install.bat を実行してください。"}},{"@type":"Question","name":"Mac / Linux でも install.bat を使えますか？","acceptedAnswer":{"@type":"Answer","text":"install.bat は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。 手動インストール を参考に、類似するフォルダに各ファイルをコピーしてください。ただし、Windows以外での正常な動作は保証できません。"}},{"@type":"Question","name":"更新・アンインストールはどうしますか？","acceptedAnswer":{"@type":"Answer","text":"更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。 更新は DaVinci Resolve を終了し、新しい配布 ZIP を展開して install.bat を実行します。同名のファイルは上書きされます。 アンインストールする際には DaVinci Resolve を終了し、同梱の uninstall.bat を実行してください。 uninstall.bat が正常に動作しない場合には、手動インストールに記載されたフォルダから HairSway.fuse のみを削除します。 ほかのプラグインのファイルや、Fusion フォルダ全体は削除しないでください。 プラグインを使用中のプロジェクトは、削除後に同じように表示できなくなる場合があります。"}},{"@type":"Question","name":"追加しても揺れません。","acceptedAnswer":{"@type":"Answer","text":"ノードが 揺らしたい画像のノード → HairSway → MediaOut の順に接続されているか確認してください。 全体の Enable と、対象グループの Enable Sway が有効か確認します。初期状態では Sway 1 のみが有効です。 ピンを揺らしたい部分に配置し、揺れ幅や Mix が 0 になっていないか確認してください。 タイムラインを再生して変化を確認してください。"}},{"@type":"Question","name":"顔や背景まで動いてしまいます。","acceptedAnswer":{"@type":"Answer","text":"Influence Radius を必要な範囲に絞ってください。 Protection タブの Protection Pin を動かしたくない場所に配置してください。 根元については Root Lock / Root Protection も調整できます。"}},{"@type":"Question","name":"動作が重くなります。","acceptedAnswer":{"@type":"Answer","text":"使っていないグループの Enable Sway を無効にします。 各グループの Influence Radius を必要な範囲に絞ってください。 再生解像度を下げたり、キャッシュを使用してみてください。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica 製品ガイド","item":"https://soyorica.github.io/"},{"@type":"ListItem","position":2,"name":"HairSway","item":"https://soyorica.github.io/hairsway-usage.html"},{"@type":"ListItem","position":3,"name":"HairSway FAQ","item":"https://soyorica.github.io/hairsway-faq.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","name":"HairSway FAQ | Soyorica","url":"https://soyorica.github.io/hairsway-faq.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"install.bat を実行できません。","acceptedAnswer":{"@type":"Answer","text":"様々な原因が考えられるため、確実な解決策を提示することができません。 そのような場合には、手動インストール の手順に従ってください。"}},{"@type":"Question","name":"インストールしてもプラグインが表示されません。","acceptedAnswer":{"@type":"Answer","text":"ZIP をすべて展開し、展開したフォルダの install.bat を実行してから、DaVinci Resolve を再起動してください。HairSway は Fusion ページで使います。Shift + Space を押し、HairSway を検索します。Fusion で見つからない場合 次のフォルダに HairSway.fuse があるか確認してください。 %APPDATA%\\Blackmagic Design\\DaVinci Resolve\\Support\\Fusion\\Fuses コピー ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。"}},{"@type":"Question","name":"Installation complete. と表示されたのに使えません。","acceptedAnswer":{"@type":"Answer","text":"install.bat だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに install.bat を実行してください。"}},{"@type":"Question","name":"Mac / Linux でも install.bat を使えますか？","acceptedAnswer":{"@type":"Answer","text":"install.bat は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。 手動インストール を参考に、類似するフォルダに各ファイルをコピーしてください。ただし、Windows以外での正常な動作は保証できません。"}},{"@type":"Question","name":"更新・アンインストールはどうしますか？","acceptedAnswer":{"@type":"Answer","text":"更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。 更新は DaVinci Resolve を終了し、新しい配布 ZIP を展開して install.bat を実行します。同名のファイルは上書きされます。 アンインストールする際には DaVinci Resolve を終了し、同梱の uninstall.bat を実行してください。 uninstall.bat が正常に動作しない場合には、手動インストールに記載されたフォルダから HairSway.fuse のみを削除します。 ほかのプラグインのファイルや、Fusion フォルダ全体は削除しないでください。 プラグインを使用中のプロジェクトは、削除後に同じように表示できなくなる場合があります。"}},{"@type":"Question","name":"追加しても揺れません。","acceptedAnswer":{"@type":"Answer","text":"ノードが 揺らしたい画像のノード → HairSway → MediaOut の順に接続されているか確認してください。 全体の Enable と、対象グループの Enable Sway が有効か確認します。初期状態では Sway 1 のみが有効です。 ピンを揺らしたい部分に配置し、揺れ幅や Mix が 0 になっていないか確認してください。 タイムラインを再生して変化を確認してください。"}},{"@type":"Question","name":"顔や背景まで動いてしまいます。","acceptedAnswer":{"@type":"Answer","text":"Influence Radius を必要な範囲に絞ってください。 Protection タブの Protection Pin を動かしたくない場所に配置してください。 根元については Root Lock / Root Protection も調整できます。"}},{"@type":"Question","name":"動作が重くなります。","acceptedAnswer":{"@type":"Answer","text":"使っていないグループの Enable Sway を無効にします。 各グループの Influence Radius を必要な範囲に絞ってください。 再生解像度を下げたり、キャッシュを使用してみてください。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica 製品ガイド","item":"https://soyorica.github.io/"},{"@type":"ListItem","position":2,"name":"HairSway","item":"https://soyorica.github.io/hairsway-usage.html"},{"@type":"ListItem","position":3,"name":"HairSway FAQ","item":"https://soyorica.github.io/hairsway-faq.html"}]}]}</script>
 </head>
 <body class="document">
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -19,12 +43,12 @@
     </div>
   </header>
   <main id="main" class="wrap layout" tabindex="-1">
-    <div class="guide-head"><h1 id="section-1"><span>HairSway</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="hairsway-usage.html">使い方</a><a href="hairsway-install.html">インストール</a><a href="hairsway-faq.html" aria-current="page">FAQ</a></nav></div></div>
+    <div class="guide-head"><h1 id="top"><span>HairSway</span> <span>FAQ</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="製品メニュー"><a href="hairsway-usage.html">使い方</a><a href="hairsway-install.html">インストール</a><a href="hairsway-faq.html" aria-current="page">FAQ</a></nav></div></div>
     <aside class="toc"><details open><summary>このページの内容<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="このページの内容"><a href="#installation">インストールについて</a><a href="#product">製品について</a><a href="#support">お問い合わせ</a></nav></details></aside>
     <article>
       <h2 id="installation">インストールについて</h2>
-        <details class="question"><summary><h3 id="bat-error">install.batを実行できません。</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+        <details class="question"><summary><h3 id="bat-error">install.bat を実行できません。</h3>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             様々な原因が考えられるため、確実な解決策を提示することができません。
           </li>
@@ -33,12 +57,12 @@
           </li>
         </ul>
         </div></details><details class="question"><summary><h3 id="missing-plugin">インストールしてもプラグインが表示されません。</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>ZIP をすべて展開し、展開したフォルダの <code>install.bat</code> を実行してから、DaVinci Resolve を再起動してください。</p><p>HairSway は Fusion ページで使います。<code>Shift + Space</code> を押し、<code>HairSway</code> を検索します。</p><p><strong>Fusion で見つからない場合</strong><br>次のフォルダに <code>HairSway.fuse</code> があるか確認してください。</p><div class="path-copy">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p>ZIP をすべて展開し、展開したフォルダの <code>install.bat</code> を実行してから、DaVinci Resolve を再起動してください。</p><p>HairSway は Fusion ページで使います。<code>Shift + Space</code> を押し、<code>HairSway</code> を検索します。</p><p><strong>Fusion で見つからない場合</strong><br>次のフォルダに <code>HairSway.fuse</code> があるか確認してください。</p><div class="path-copy">
   <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses</code>
   <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>コピー</button>
-  <span class="copy-status" role="status"></span>
-</div><p>ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。</p></div></details><details class="question"><summary><h3 id="installer-message"><code>Installation complete.</code> と表示されたのに使えません。</h3><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p><code>install.bat</code> だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに <code>install.bat</code> を実行してください。</p></div></details><details class="question"><summary><h3 id="platforms">Mac / Linux でも install.bat を使えますか？</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+  <span class="copy-status" role="status" aria-live="polite"></span>
+</div><p>ファイルが足りない場合は DaVinci Resolve を終了し、展開したフォルダから不足分をコピーして、再起動してください。</p></div></details><details class="question"><summary><h3 id="installer-message"><code>Installation complete.</code> と表示されたのに使えません。</h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><p><code>install.bat</code> だけを移動すると同梱ファイルをコピーできません。ZIP を再度すべて展開し、フォルダ構成を変えずに <code>install.bat</code> を実行してください。</p></div></details><details class="question"><summary><h3 id="platforms">Mac / Linux でも install.bat を使えますか？</h3>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>install.bat</code>
             は Windows 用です。このサイトのパスとインストール手順も Windows 向けです。
@@ -49,7 +73,7 @@
           </li>
         </ul>
         </div></details><details class="question"><summary><h3 id="updates">更新・アンインストールはどうしますか？</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             更新前には、使用中のプロジェクトと旧バージョンのファイルをバックアップしてください。
           </li>
@@ -57,7 +81,7 @@
             更新は DaVinci Resolve を終了し、新しい配布 ZIP を展開して <code>install.bat</code> を実行します。同名のファイルは上書きされます。
           </li>
           <li>
-            アンインストールする際には DaVinci Resolve を終了し、同封された<code>uninstall.bat</code>を実行してください。
+            アンインストールする際には DaVinci Resolve を終了し、同梱の <code>uninstall.bat</code> を実行してください。
           </li>
           <li>
             <code>uninstall.bat</code>
@@ -72,7 +96,7 @@
         </ul>
         </div></details><h2 id="product">製品について</h2>
         <details class="question"><summary><h3 id="hairsway-motion">追加しても揺れません。</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             ノードが <code>揺らしたい画像のノード</code> → <code>HairSway</code> → <code>MediaOut</code> の順に接続されているか確認してください。
           </li>
@@ -87,7 +111,7 @@
           </li>
         </ul>
         </div></details><details class="question"><summary><h3 id="hairsway-anchors">顔や背景まで動いてしまいます。</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             <code>Influence Radius</code>
             を必要な範囲に絞ってください。
@@ -101,7 +125,7 @@
           </li>
         </ul>
         </div></details><details class="question"><summary><h3 id="hairsway-performance">動作が重くなります。</h3>
-        <svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="answer"><ul>
           <li>
             使っていないグループの <code>Enable Sway</code> を無効にします。
           </li>
@@ -113,7 +137,7 @@
           </li>
         </ul>
         </div></details><h2 id="support">お問い合わせ</h2>
-        <p>解決しない場合は <a href="mailto:soyorica.tools@gmail.com">soyorica.tools@gmail.com</a> までご連絡ください。次の情報があると状況を確認しやすくなります。</p>
+        <p>解決しない場合は <a href="mailto:soyorica.tools@gmail.com?subject=HairSway">soyorica.tools@gmail.com</a> までご連絡ください。次の情報があると状況を確認しやすくなります。</p>
         <ul>
           <li>
             製品名
@@ -122,7 +146,7 @@
             Windows と DaVinci Resolve のバージョン
           </li>
           <li>
-            問題が起きる操作、入力した数式や設定
+            問題が起きる操作や設定
           </li>
           <li>
             エラー文や、個人情報を含まない画面のスクリーンショット

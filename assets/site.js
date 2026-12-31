@@ -47,12 +47,31 @@ const keywords = [
   [/\bpins?\b/i, "ピン"],
   [/sway/i, "揺れ 揺らす"],
   [/formula/i, "数式 関数"],
-  [/font/i, "フォント 書体"],
+  [/font/i, "フォント 書体 文字"],
   [/blur|bokeh/i, "ぼかし ボケ"],
   [/^point count/i, "点の数 粒子数 パーティクル"],
   [/\bglow\b/i, "発光 グロー"],
   [/^write$/i, "書き順 書き出し 描画"],
-  [/^erase$/i, "消去 消す"]
+  [/^erase$/i, "消去 消す"],
+  [/background/i, "背景"],
+  [/camera/i, "カメラ 視点"],
+  [/resolution|samples/i, "解像度 滑らかさ 画質 負荷"],
+  [/axis|axes/i, "軸 座標軸 目盛り"],
+  [/grid/i, "グリッド 格子 格子線"],
+  [/guide/i, "補助線 ガイド 座標値"],
+  [/boundary/i, "境界 境界線 線"],
+  [/region/i, "領域 塗りつぶし"],
+  [/shading|light/i, "陰影 影 光 ライティング"],
+  [/facet/i, "面 ポリゴン ポリ"],
+  [/beam/i, "ビーム パルス 光線"],
+  [/wave/i, "波 波形"],
+  [/noise/i, "ノイズ ゆらぎ 揺らぎ"],
+  [/depth/i, "奥行き 深度 z"],
+  [/vignette/i, "ビネット 周辺減光 四隅"],
+  [/chromatic/i, "色収差 にじみ"],
+  [/reveal/i, "登場 出現 アニメーション"],
+  [/protection|root lock/i, "保護 固定 顔 根元"],
+  [/displace/i, "変位 ディスプレイス マップ"]
 ];
 function aliases(label) {
   return keywords.filter(([pattern]) => pattern.test(label)).map(([,words]) => words).join(" ");
@@ -113,7 +132,7 @@ function setupCatalogue() {
     graphTitle.setAttribute("href", versions[index].querySelector("a").getAttribute("href"));
     graphTitle.setAttribute("aria-label", versions[index].dataset.name + text(" の使い方"," usage"));
     const state = new URLSearchParams({edition: index === 1 ? "lite" : "full"});
-    if (input.value) state.set("q", input.value);
+    if (input.value.trim()) state.set("q", input.value.trim());
     language.search = state.toString();
   }
   document.querySelector(".editions").hidden = false;
@@ -298,6 +317,7 @@ function setupContents() {
     link, heading:document.getElementById(link.hash.slice(1))
   }));
   const shortcut = document.createElement("button");
+  shortcut.type = "button";
   shortcut.className = "contents-button";
   shortcut.textContent = text("目次","Contents");
   shortcut.setAttribute("aria-haspopup","dialog");
@@ -306,28 +326,40 @@ function setupContents() {
   dialog.className = "toc sheet";
   dialog.setAttribute("aria-label",nav.getAttribute("aria-label"));
   const close = document.createElement("button");
+  close.type = "button";
   close.textContent = text("閉じる","Close");
   dialog.append(close);
   document.body.append(shortcut,dialog);
+  let returnFocus = false;
   shortcut.addEventListener("click", () => {
+    returnFocus = true;
     dialog.append(nav);
     dialog.showModal();
     nav.querySelector('[aria-current]')?.scrollIntoView({block:"nearest"});
   });
-  function dismiss() {
-    if (dialog.open) dialog.close();
-    details.append(nav);
+  function restoreNav() {
+    if (nav.parentElement !== details) details.append(nav);
+    if (returnFocus) {
+      returnFocus = false;
+      if (!shortcut.hidden) shortcut.focus();
+    }
   }
-  close.addEventListener("click", dismiss);
-  dialog.addEventListener("cancel", dismiss);
-  dialog.addEventListener("click", e => { if (e.target === dialog) dismiss(); });
+  function dismiss(focusShortcut = true) {
+    returnFocus = focusShortcut;
+    if (dialog.open) dialog.close();
+    else restoreNav();
+  }
+  close.addEventListener("click", () => dismiss(true));
+  dialog.addEventListener("cancel", restoreNav);
+  dialog.addEventListener("close", restoreNav);
+  dialog.addEventListener("click", e => { if (e.target === dialog) dismiss(true); });
   nav.addEventListener("click", e => {
     if (!compact.matches || !e.target.closest("a")) return;
-    if (dialog.open) dismiss();
+    if (dialog.open) dismiss(false);
     details.open = false;
   });
   const adapt = () => {
-    if (dialog.open) dismiss();
+    if (dialog.open) dismiss(false);
     details.open = !compact.matches;
     schedule();
   };

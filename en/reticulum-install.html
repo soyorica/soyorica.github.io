@@ -4,10 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reticulum — Installation | Soyorica</title>
-  <meta name="description" content="Windows installation instructions.">
+  <meta name="description" content="Windows installation guide for Reticulum in DaVinci Resolve and Fusion: install.bat setup, verifying the plugin, and manual copy folders.">
+  <meta name="theme-color" content="#11364f">
+  <link rel="canonical" href="https://soyorica.github.io/en/reticulum-install.html">
+  <link rel="alternate" hreflang="ja" href="https://soyorica.github.io/reticulum-install.html">
+  <link rel="alternate" hreflang="en" href="https://soyorica.github.io/en/reticulum-install.html">
+  <link rel="alternate" hreflang="x-default" href="https://soyorica.github.io/reticulum-install.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Soyorica">
+  <meta property="og:title" content="Reticulum — Installation | Soyorica">
+  <meta property="og:description" content="Windows installation guide for Reticulum in DaVinci Resolve and Fusion: install.bat setup, verifying the plugin, and manual copy folders.">
+  <meta property="og:url" content="https://soyorica.github.io/en/reticulum-install.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:image" content="https://soyorica.github.io/assets/reticulum/neural-cloud.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="360">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reticulum — Installation | Soyorica">
+  <meta name="twitter:description" content="Windows installation guide for Reticulum in DaVinci Resolve and Fusion: install.bat setup, verifying the plugin, and manual copy folders.">
+  <meta name="twitter:image" content="https://soyorica.github.io/assets/reticulum/neural-cloud.jpg">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum","item":"https://soyorica.github.io/en/reticulum-usage.html"},{"@type":"ListItem","position":3,"name":"Reticulum — Installation","item":"https://soyorica.github.io/en/reticulum-install.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum","item":"https://soyorica.github.io/en/reticulum-usage.html"},{"@type":"ListItem","position":3,"name":"Reticulum — Installation","item":"https://soyorica.github.io/en/reticulum-install.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum","item":"https://soyorica.github.io/en/reticulum-usage.html"},{"@type":"ListItem","position":3,"name":"Reticulum — Installation","item":"https://soyorica.github.io/en/reticulum-install.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"Reticulum","item":"https://soyorica.github.io/en/reticulum-usage.html"},{"@type":"ListItem","position":3,"name":"Reticulum — Installation","item":"https://soyorica.github.io/en/reticulum-install.html"}]}]}</script>
 </head>
 <body class="document">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,9 +44,9 @@
   </header>
   <main id="main" class="wrap layout" tabindex="-1">
     <div class="guide-head"><h1 id="top"><span>Reticulum</span> <span>— Installation</span></h1><div class="guide-nav"><nav class="product-nav" aria-label="Product guide"><a href="reticulum-usage.html">Usage</a><a href="reticulum-install.html" aria-current="page">Install</a><a href="reticulum-faq.html">FAQ</a></nav></div></div>
-    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Install with install.bat</a><a href="#find-plugin">Find the plugin</a><a href="#manual-installation">Manual installation</a><a href="#help">If something goes wrong</a></nav></details></aside>
+    <aside class="toc"><details open><summary>On this page<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page"><a href="#installation">Install with install.bat</a><a href="#find-plugin">Find the plugin</a><a href="#manual-installation">Manual installation</a><a href="#help">Need help?</a></nav></details></aside>
     <article>
-      <p>Windows installation instructions.</p>
+      <p>Windows installation instructions. Download packages are available on the <a href="https://soyorica.booth.pm/items/9548647">BOOTH product page</a>.</p>
 <h2 id="installation">Install with install.bat</h2>
 <ol>
   <li>Close DaVinci Resolve.</li>
@@ -33,11 +57,11 @@
 </ol>
 <h2 id="find-plugin">Find the plugin</h2>
 <ul>
-  <li>Look for Reticulum under Effects → Generators on the Edit page.</li><li>In Fusion, press <code>Shift + Space</code> and search for <code>Reticulum</code>. If you can add the <code>Reticulum</code> node, it is installed correctly.</li>
+  <li>Look for <code>Reticulum</code> under Effects → Generators on the Edit page.</li><li>In Fusion, press <code>Shift + Space</code> and search for <code>Reticulum</code>. If you can add the <code>Reticulum</code> node, it is installed correctly.</li>
   <li>For usage instructions, see <a href="reticulum-usage.html">Reticulum usage</a>.</li>
 </ul>
 <h2 id="manual-installation">Manual installation</h2>
-<p>If the plugin does not appear after running <code>install.bat</code>, close DaVinci Resolve and copy the file below. Paste the destination into the File Explorer address bar to open the folder.</p>
+<p>If the plugin does not appear after running <code>install.bat</code>, close DaVinci Resolve and copy the files below. Paste each destination into the File Explorer address bar and create any missing folders.</p>
 <h3 id="manual-fuses">Fuse</h3>
 <p>Copy <code>reticulum.fuse</code> from the extracted <code>Reticulum</code> folder’s <code>Fuses</code> folder to the destination below.</p>
 <div class="path-copy">
@@ -45,12 +69,12 @@
   <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Fuses" hidden>Copy</button>
   <span class="copy-status" role="status" aria-live="polite"></span>
 </div>
-<h3 id="manual-templates">Edit page generator</h3><p>Copy Reticulum.setting and Reticulum.png from the package’s Edit folder to this location.</p><div class="path-copy">
+<h3 id="manual-templates">Edit page generator</h3><p>Copy <code>Reticulum.setting</code> and <code>Reticulum.png</code> from the package’s <code>Edit</code> folder to this location.</p><div class="path-copy">
   <code>%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators</code>
   <button type="button" data-copy="%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Generators" hidden>Copy</button>
   <span class="copy-status" role="status" aria-live="polite"></span>
 </div><p>After copying, restart DaVinci Resolve and <a href="#find-plugin">find the plugin</a>.</p>
-<h2 id="help">If something goes wrong</h2>
+<h2 id="help">Need help?</h2>
 <p>If you still need help, contact <a href="mailto:soyorica.tools@gmail.com?subject=Reticulum">soyorica.tools@gmail.com</a>. Include the product name, your Windows and DaVinci Resolve versions, the step you reached and what happened.</p>
     </article>
   </main>

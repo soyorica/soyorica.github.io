@@ -4,10 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MathMotionGraph Usage | Soyorica</title>
-  <meta name="description" content="A generator for Cartesian, parametric, and polar graphs, as well as inequality regions.">
+  <meta name="description" content="MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.">
+  <meta name="theme-color" content="#11364f">
+  <link rel="canonical" href="https://soyorica.github.io/en/mathmotiongraph-usage.html">
+  <link rel="alternate" hreflang="ja" href="https://soyorica.github.io/mathmotiongraph-usage.html">
+  <link rel="alternate" hreflang="en" href="https://soyorica.github.io/en/mathmotiongraph-usage.html">
+  <link rel="alternate" hreflang="x-default" href="https://soyorica.github.io/mathmotiongraph-usage.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Soyorica">
+  <meta property="og:title" content="MathMotionGraph Usage | Soyorica">
+  <meta property="og:description" content="MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.">
+  <meta property="og:url" content="https://soyorica.github.io/en/mathmotiongraph-usage.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:image" content="https://soyorica.github.io/assets/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MathMotionGraph Usage | Soyorica">
+  <meta name="twitter:description" content="MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.">
+  <meta name="twitter:image" content="https://soyorica.github.io/assets/ogp.png">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"MathMotionGraph","description":"MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion. Plot Cartesian, parametric, and polar curves, shade inequality regions, animate graphs, and look up parameters.","url":"https://soyorica.github.io/en/mathmotiongraph-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"},"sameAs":"https://soyorica.booth.pm/items/8964143"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"MathMotionGraph Usage","item":"https://soyorica.github.io/en/mathmotiongraph-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"MathMotionGraph","description":"MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.","url":"https://soyorica.github.io/en/mathmotiongraph-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"MathMotionGraph Usage","item":"https://soyorica.github.io/en/mathmotiongraph-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"MathMotionGraph","description":"MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.","url":"https://soyorica.github.io/en/mathmotiongraph-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"MathMotionGraph Usage","item":"https://soyorica.github.io/en/mathmotiongraph-usage.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"MathMotionGraph","description":"MathMotionGraph (Full) usage guide for DaVinci Resolve and Fusion: plot Cartesian, parametric, and polar curves, shade inequalities, and animate.","url":"https://soyorica.github.io/en/mathmotiongraph-usage.html","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareRequirements":"DaVinci Resolve / Fusion","inLanguage":"en","publisher":{"@type":"Organization","name":"Soyorica","url":"https://soyorica.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Soyorica Product Guides","item":"https://soyorica.github.io/en/"},{"@type":"ListItem","position":2,"name":"MathMotionGraph Usage","item":"https://soyorica.github.io/en/mathmotiongraph-usage.html"}]}]}</script>
 </head>
 <body class="document">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,7 +50,7 @@
         <h2 id="graph-first">Basic usage</h2>
         <ol>
           <li>
-            Follow <a href="mathmotiongraph-install.html#installation">installation</a> to install MathMotionGraph.
+            Follow the <a href="mathmotiongraph-install.html#installation">installation guide</a> to install MathMotionGraph.
           </li>
           <li>
             On the Edit page, drag <code>MathMotionGraph</code> from Effects → Generators onto the timeline.
@@ -121,82 +145,82 @@
             The default number font is New Computer Modern Math. You can also select another installed font.
           </li>
         </ul>
-        <details class="reference"><summary><h2 id="parameters">Parameters</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="Filter by name or description" placeholder="Filter by name or description"></label><span role="status"></span></div><p>Look up controls by their Inspector labels. Some controls appear only in certain modes or when a feature is enabled.</p><details class="param-section"><summary><h2 id="tab-graph">Graph</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="graph-settings"><dl>
-<div id="graph-settings-graph-type" data-group="Graph"><dt>Graph Type</dt><dd>Choose Cartesian, Parametric or Polar coordinates.</dd></div>
-<div id="graph-settings-formula" data-group="Graph"><dt>Formula</dt><dd>Enter a Cartesian expression. Try y = x^2 for a parabola or y &lt; x^2 for the region below it.</dd></div>
-<div id="graph-settings-parametric-shape" data-group="Graph"><dt>Parametric Shape</dt><dd>Choose Curve (t) for a path or Region (t, s) for a two-parameter surface.</dd></div>
-<div id="graph-settings-x-t-x-t-s" data-group="Graph"><dt>x(t) / x(t, s)</dt><dd>Define the horizontal coordinate. Use cos(t) for a unit circle.</dd></div>
-<div id="graph-settings-y-t-y-t-s" data-group="Graph"><dt>y(t) / y(t, s)</dt><dd>Define the vertical coordinate. Use sin(t) for a unit circle.</dd></div>
-<div id="graph-settings-r" data-group="Graph"><dt>r(θ)</dt><dd>Express the radius as a function of the angle theta.</dd></div>
-<div id="graph-settings-add-second-curve" data-group="Graph"><dt>Add Second Curve</dt><dd>Add another curve to a Cartesian function plot.</dd></div>
-<div id="graph-settings-second-y" data-group="Graph"><dt>Second y</dt><dd>Enter the right side of the second function, such as -sin(x).</dd></div>
-<div id="graph-settings-t-min-t-max" data-group="Graph"><dt>t Min / t Max</dt><dd>Set the start and end of t. Use 0 to about 6.283 for one full circle.</dd></div>
-<div id="graph-settings-s-min-s-max" data-group="Graph"><dt>s Min / s Max</dt><dd>Set the lower and upper bounds of s in Region (t, s).</dd></div>
-<div id="graph-settings-theta-min-theta-max" data-group="Graph"><dt>Theta Min / Theta Max</dt><dd>Set the start and end angles of the polar curve in radians.</dd></div>
-<div id="graph-settings-constants-a-b-c-d" data-group="Graph"><dt>Constants (a, b, c, d)</dt><dd>Assign a value to each letter. In y = a*sin(b*x), a changes the amplitude and b changes the frequency.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-animation">Animation</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-animation"><dl>
-<div id="param-animation-region-animation" data-group="Animation"><dt>Region Animation</dt><dd>Wipe reveals a moving strip. Trace then Fill draws the outline first. Trace and Fill builds both together.</dd></div>
-<div id="param-animation-fill-starts-at" data-group="Animation"><dt>Fill Starts At</dt><dd>Set when filling begins in Trace then Fill. At 0.8, the last 20% is for the fill.</dd></div>
-<div id="param-animation-draw-start" data-group="Animation"><dt>Draw Start</dt><dd>Set the start of the visible range. Increase from 0 to trim from the beginning.</dd></div>
-<div id="param-animation-draw-end" data-group="Animation"><dt>Draw End</dt><dd>Set the end of the visible range. Animate from 0 to 1 to draw the full plot.</dd></div>
-<div id="param-animation-moving-point" data-group="Animation"><dt>Moving Point</dt><dd>Show a movable marker on the graph.</dd></div>
-<div id="param-animation-boundary-path" data-group="Animation"><dt>Boundary Path</dt><dd>Select which boundary the point follows when a plot has several paths.</dd></div>
-<div id="param-animation-closed-path-offset" data-group="Animation"><dt>Closed Path Offset</dt><dd>Shift the starting position on a loop. A value of 0.5 shifts it halfway around.</dd></div>
-<div id="param-animation-reverse-direction" data-group="Animation"><dt>Reverse Direction</dt><dd>Reverse the direction the marker travels along the boundary.</dd></div>
-<div id="param-animation-point-position" data-group="Animation"><dt>Point Position</dt><dd>Place the point from the start of its path at 0 to the end at 1.</dd></div>
-<div id="param-animation-point-size" data-group="Animation"><dt>Point Size</dt><dd>Set the size of the marker.</dd></div>
-<div id="param-animation-point-color" data-group="Animation"><dt>Point Color</dt><dd>Choose the marker color.</dd></div>
-<div id="param-animation-vertical-guide" data-group="Animation"><dt>Vertical Guide</dt><dd>Draw a vertical line from the point to the x-axis.</dd></div>
-<div id="param-animation-horizontal-guide" data-group="Animation"><dt>Horizontal Guide</dt><dd>Draw a horizontal line from the point to the y-axis.</dd></div>
-<div id="param-animation-radial-guide" data-group="Animation"><dt>Radial Guide</dt><dd>Connect the origin to the marker.</dd></div>
-<div id="param-animation-guide-values" data-group="Animation"><dt>Guide Values</dt><dd>Label the coordinates for the active vertical or horizontal guides.</dd></div>
-<div id="param-animation-guide-value-color" data-group="Animation"><dt>Guide Value Color</dt><dd>Choose the color of the guide labels.</dd></div>
-<div id="param-animation-guide-value-size" data-group="Animation"><dt>Guide Value Size</dt><dd>Set the text size of the guide labels.</dd></div>
-<div id="param-animation-guide-value-font" data-group="Animation"><dt>Guide Value Font</dt><dd>Choose the typeface for guide labels.</dd></div>
-<div id="param-animation-guide-font-style" data-group="Animation"><dt>Guide Font Style</dt><dd>Choose a style available in the selected guide font.</dd></div>
-<div id="param-animation-guide-decimals" data-group="Animation"><dt>Guide Decimals</dt><dd>Set the number of decimal places shown in coordinates.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-style-boundary">Boundary</h3><dl>
-<div id="param-style-boundary-show-boundary" data-group="Style · Boundary"><dt>Show Boundary</dt><dd>Show the boundary. Turn it off to leave only the region fill.</dd></div>
-<div id="param-style-boundary-width" data-group="Style · Boundary"><dt>Width</dt><dd>Set the curve or boundary line width.</dd></div>
-<div id="param-style-boundary-boundary-color" data-group="Style · Boundary"><dt>Boundary Color</dt><dd>Choose the color and opacity of the curve or boundary.</dd></div>
-<div id="param-style-boundary-strict-boundary-dashes" data-group="Style · Boundary"><dt>Strict Boundary Dashes</dt><dd>Choose automatic or custom dashes for strict inequalities such as &lt; and &gt;.</dd></div>
-<div id="param-style-boundary-dash-length-px" data-group="Style · Boundary"><dt>Dash Length (px)</dt><dd>Set the length of each dash in Custom mode.</dd></div>
-<div id="param-style-boundary-gap-px" data-group="Style · Boundary"><dt>Gap (px)</dt><dd>Set the gap between dashes in Custom mode.</dd></div>
-<div id="param-style-boundary-second-width" data-group="Style · Boundary"><dt>Second Width</dt><dd>Set the second curve’s width.</dd></div>
-<div id="param-style-boundary-second-boundary-color" data-group="Style · Boundary"><dt>Second Boundary Color</dt><dd>Choose the second curve’s color and opacity.</dd></div>
+        <details class="reference"><summary><h2 id="parameters">Parameters</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="filter"><label class="search" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input type="search" autocomplete="off" aria-label="Filter by name or description" placeholder="Filter by name or description"></label><span role="status" aria-live="polite"></span></div><p>Look up controls by their Inspector labels. Some controls appear only in certain modes or when a feature is enabled.</p><details class="param-section"><summary><h2 id="tab-graph">Graph</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="graph-settings"><dl>
+<div id="graph-settings-graph-type" data-group="Graph"><dt data-group="Graph">Graph Type</dt><dd>Choose Cartesian, Parametric or Polar coordinates.</dd></div>
+<div id="graph-settings-formula" data-group="Graph"><dt data-group="Graph">Formula</dt><dd>Enter a Cartesian expression. Try y = x^2 for a parabola or y &lt; x^2 for the region below it.</dd></div>
+<div id="graph-settings-parametric-shape" data-group="Graph"><dt data-group="Graph">Parametric Shape</dt><dd>Choose Curve (t) for a path or Region (t, s) for a two-parameter surface.</dd></div>
+<div id="graph-settings-x-t-x-t-s" data-group="Graph"><dt data-group="Graph">x(t) / x(t, s)</dt><dd>Define the horizontal coordinate. Use cos(t) for a unit circle.</dd></div>
+<div id="graph-settings-y-t-y-t-s" data-group="Graph"><dt data-group="Graph">y(t) / y(t, s)</dt><dd>Define the vertical coordinate. Use sin(t) for a unit circle.</dd></div>
+<div id="graph-settings-r" data-group="Graph"><dt data-group="Graph">r(θ)</dt><dd>Express the radius as a function of the angle theta.</dd></div>
+<div id="graph-settings-add-second-curve" data-group="Graph"><dt data-group="Graph">Add Second Curve</dt><dd>Add another curve to a Cartesian function plot.</dd></div>
+<div id="graph-settings-second-y" data-group="Graph"><dt data-group="Graph">Second y</dt><dd>Enter the right side of the second function, such as -sin(x).</dd></div>
+<div id="graph-settings-t-min-t-max" data-group="Graph"><dt data-group="Graph">t Min / t Max</dt><dd>Set the start and end of t. Use 0 to about 6.283 for one full circle.</dd></div>
+<div id="graph-settings-s-min-s-max" data-group="Graph"><dt data-group="Graph">s Min / s Max</dt><dd>Set the lower and upper bounds of s in Region (t, s).</dd></div>
+<div id="graph-settings-theta-min-theta-max" data-group="Graph"><dt data-group="Graph">Theta Min / Theta Max</dt><dd>Set the start and end angles of the polar curve in radians.</dd></div>
+<div id="graph-settings-constants-a-b-c-d" data-group="Graph"><dt data-group="Graph">Constants (a, b, c, d)</dt><dd>Assign a value to each letter. In y = a*sin(b*x), a changes the amplitude and b changes the frequency.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-animation">Animation</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-animation"><dl>
+<div id="param-animation-region-animation" data-group="Animation"><dt data-group="Animation">Region Animation</dt><dd>Wipe reveals a moving strip. Trace then Fill draws the outline first. Trace and Fill builds both together.</dd></div>
+<div id="param-animation-fill-starts-at" data-group="Animation"><dt data-group="Animation">Fill Starts At</dt><dd>Set when filling begins in Trace then Fill. At 0.8, the last 20% is for the fill.</dd></div>
+<div id="param-animation-draw-start" data-group="Animation"><dt data-group="Animation">Draw Start</dt><dd>Set the start of the visible range. Increase from 0 to trim from the beginning.</dd></div>
+<div id="param-animation-draw-end" data-group="Animation"><dt data-group="Animation">Draw End</dt><dd>Set the end of the visible range. Animate from 0 to 1 to draw the full plot.</dd></div>
+<div id="param-animation-moving-point" data-group="Animation"><dt data-group="Animation">Moving Point</dt><dd>Show a movable marker on the graph.</dd></div>
+<div id="param-animation-boundary-path" data-group="Animation"><dt data-group="Animation">Boundary Path</dt><dd>Select which boundary the point follows when a plot has several paths.</dd></div>
+<div id="param-animation-closed-path-offset" data-group="Animation"><dt data-group="Animation">Closed Path Offset</dt><dd>Shift the starting position on a loop. A value of 0.5 shifts it halfway around.</dd></div>
+<div id="param-animation-reverse-direction" data-group="Animation"><dt data-group="Animation">Reverse Direction</dt><dd>Reverse the direction the marker travels along the boundary.</dd></div>
+<div id="param-animation-point-position" data-group="Animation"><dt data-group="Animation">Point Position</dt><dd>Place the point from the start of its path at 0 to the end at 1.</dd></div>
+<div id="param-animation-point-size" data-group="Animation"><dt data-group="Animation">Point Size</dt><dd>Set the size of the marker.</dd></div>
+<div id="param-animation-point-color" data-group="Animation"><dt data-group="Animation">Point Color</dt><dd>Choose the marker color.</dd></div>
+<div id="param-animation-vertical-guide" data-group="Animation"><dt data-group="Animation">Vertical Guide</dt><dd>Draw a vertical line from the point to the x-axis.</dd></div>
+<div id="param-animation-horizontal-guide" data-group="Animation"><dt data-group="Animation">Horizontal Guide</dt><dd>Draw a horizontal line from the point to the y-axis.</dd></div>
+<div id="param-animation-radial-guide" data-group="Animation"><dt data-group="Animation">Radial Guide</dt><dd>Connect the origin to the marker.</dd></div>
+<div id="param-animation-guide-values" data-group="Animation"><dt data-group="Animation">Guide Values</dt><dd>Label the coordinates for the active vertical or horizontal guides.</dd></div>
+<div id="param-animation-guide-value-color" data-group="Animation"><dt data-group="Animation">Guide Value Color</dt><dd>Choose the color of the guide labels.</dd></div>
+<div id="param-animation-guide-value-size" data-group="Animation"><dt data-group="Animation">Guide Value Size</dt><dd>Set the text size of the guide labels.</dd></div>
+<div id="param-animation-guide-value-font" data-group="Animation"><dt data-group="Animation">Guide Value Font</dt><dd>Choose the typeface for guide labels.</dd></div>
+<div id="param-animation-guide-font-style" data-group="Animation"><dt data-group="Animation">Guide Font Style</dt><dd>Choose a style available in the selected guide font.</dd></div>
+<div id="param-animation-guide-decimals" data-group="Animation"><dt data-group="Animation">Guide Decimals</dt><dd>Set the number of decimal places shown in coordinates.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-style">Style</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-style-boundary">Boundary</h3><dl>
+<div id="param-style-boundary-show-boundary" data-group="Style · Boundary"><dt data-group="Style · Boundary">Show Boundary</dt><dd>Show the boundary. Turn it off to leave only the region fill.</dd></div>
+<div id="param-style-boundary-width" data-group="Style · Boundary"><dt data-group="Style · Boundary">Width</dt><dd>Set the curve or boundary line width.</dd></div>
+<div id="param-style-boundary-boundary-color" data-group="Style · Boundary"><dt data-group="Style · Boundary">Boundary Color</dt><dd>Choose the color and opacity of the curve or boundary.</dd></div>
+<div id="param-style-boundary-strict-boundary-dashes" data-group="Style · Boundary"><dt data-group="Style · Boundary">Strict Boundary Dashes</dt><dd>Choose automatic or custom dashes for strict inequalities such as &lt; and &gt;.</dd></div>
+<div id="param-style-boundary-dash-length-px" data-group="Style · Boundary"><dt data-group="Style · Boundary">Dash Length (px)</dt><dd>Set the length of each dash in Custom mode.</dd></div>
+<div id="param-style-boundary-gap-px" data-group="Style · Boundary"><dt data-group="Style · Boundary">Gap (px)</dt><dd>Set the gap between dashes in Custom mode.</dd></div>
+<div id="param-style-boundary-second-width" data-group="Style · Boundary"><dt data-group="Style · Boundary">Second Width</dt><dd>Set the second curve’s width.</dd></div>
+<div id="param-style-boundary-second-boundary-color" data-group="Style · Boundary"><dt data-group="Style · Boundary">Second Boundary Color</dt><dd>Choose the second curve’s color and opacity.</dd></div>
 </dl></section><section class="param-group"><h3 id="param-style-region">Region</h3><dl>
-<div id="param-style-region-fill-region" data-group="Style · Region"><dt>Fill Region</dt><dd>Fill the area that satisfies the expression.</dd></div>
-<div id="param-style-region-fill-between-curves" data-group="Style · Region"><dt>Fill Between Curves</dt><dd>Shade the area between two Cartesian functions.</dd></div>
-<div id="param-style-region-fill-closed-curve" data-group="Style · Region"><dt>Fill Closed Curve</dt><dd>Fill the interior of a closed parametric or polar curve.</dd></div>
-<div id="param-style-region-region-color" data-group="Style · Region"><dt>Region Color</dt><dd>Set the fill color and opacity. Lower Alpha to reveal footage behind the graph.</dd></div>
+<div id="param-style-region-fill-region" data-group="Style · Region"><dt data-group="Style · Region">Fill Region</dt><dd>Fill the area that satisfies the expression.</dd></div>
+<div id="param-style-region-fill-between-curves" data-group="Style · Region"><dt data-group="Style · Region">Fill Between Curves</dt><dd>Shade the area between two Cartesian functions.</dd></div>
+<div id="param-style-region-fill-closed-curve" data-group="Style · Region"><dt data-group="Style · Region">Fill Closed Curve</dt><dd>Fill the interior of a closed parametric or polar curve.</dd></div>
+<div id="param-style-region-region-color" data-group="Style · Region"><dt data-group="Style · Region">Region Color</dt><dd>Set the fill color and opacity. Lower Alpha to reveal footage behind the graph.</dd></div>
 </dl></section><section class="param-group"><h3 id="param-channels">Color channels</h3><dl>
-<div id="param-channels-red-green-blue-alpha" data-group="Style · Color channels"><dt>Red / Green / Blue / Alpha</dt><dd>Set red, green and blue for each color. Where available, Alpha ranges from transparent at 0 to opaque at 1.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-canvas">Canvas</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-canvas-view">View</h3><dl>
-<div id="param-canvas-view-x-min-x-max" data-group="Canvas · View"><dt>X Min / X Max</dt><dd>Set the left and right bounds of the x-axis.</dd></div>
-<div id="param-canvas-view-y-min-y-max" data-group="Canvas · View"><dt>Y Min / Y Max</dt><dd>Set the lower and upper bounds of the y-axis.</dd></div>
-<div id="param-canvas-view-keep-equal-scale" data-group="Canvas · View"><dt>Keep Equal Scale</dt><dd>Keep one unit the same length on both axes so circles stay round.</dd></div>
+<div id="param-channels-red-green-blue-alpha" data-group="Style · Color channels"><dt data-group="Style · Color channels">Red / Green / Blue / Alpha</dt><dd>Set red, green and blue for each color. Where available, Alpha ranges from transparent at 0 to opaque at 1.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-canvas">Canvas</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group"><h3 id="param-canvas-view">View</h3><dl>
+<div id="param-canvas-view-x-min-x-max" data-group="Canvas · View"><dt data-group="Canvas · View">X Min / X Max</dt><dd>Set the left and right bounds of the x-axis.</dd></div>
+<div id="param-canvas-view-y-min-y-max" data-group="Canvas · View"><dt data-group="Canvas · View">Y Min / Y Max</dt><dd>Set the lower and upper bounds of the y-axis.</dd></div>
+<div id="param-canvas-view-keep-equal-scale" data-group="Canvas · View"><dt data-group="Canvas · View">Keep Equal Scale</dt><dd>Keep one unit the same length on both axes so circles stay round.</dd></div>
 </dl></section><section class="param-group"><h3 id="param-canvas-axes">Axes</h3><dl>
-<div id="param-canvas-axes-axes" data-group="Canvas · Axes"><dt>Axes</dt><dd>Show both coordinate axes.</dd></div>
-<div id="param-canvas-axes-arrowheads" data-group="Canvas · Axes"><dt>Arrowheads</dt><dd>Add arrowheads to the axes.</dd></div>
-<div id="param-canvas-axes-axis-color" data-group="Canvas · Axes"><dt>Axis Color</dt><dd>Set the axis color and opacity.</dd></div>
-<div id="param-canvas-axes-axis-width" data-group="Canvas · Axes"><dt>Axis Width</dt><dd>Set the thickness of the axes.</dd></div>
-<div id="param-canvas-axes-arrowhead-size" data-group="Canvas · Axes"><dt>Arrowhead Size</dt><dd>Resize the arrowheads.</dd></div>
-<div id="param-canvas-axes-axis-number" data-group="Canvas · Axes"><dt>Axis Number</dt><dd>Show numeric labels on the axes.</dd></div>
-<div id="param-canvas-axes-x-number-step-y-number-step" data-group="Canvas · Axes"><dt>X Number Step / Y Number Step</dt><dd>Set label spacing independently on each axis. Increase it if numbers overlap.</dd></div>
-<div id="param-canvas-axes-number-size" data-group="Canvas · Axes"><dt>Number Size</dt><dd>Set the size of the axis labels.</dd></div>
-<div id="param-canvas-axes-number-font" data-group="Canvas · Axes"><dt>Number Font</dt><dd>Choose the typeface for the axis labels.</dd></div>
-<div id="param-canvas-axes-font-style" data-group="Canvas · Axes"><dt>Font Style</dt><dd>Select an available style of the axis font.</dd></div>
+<div id="param-canvas-axes-axes" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Axes</dt><dd>Show both coordinate axes.</dd></div>
+<div id="param-canvas-axes-arrowheads" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Arrowheads</dt><dd>Add arrowheads to the axes.</dd></div>
+<div id="param-canvas-axes-axis-color" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Axis Color</dt><dd>Set the axis color and opacity.</dd></div>
+<div id="param-canvas-axes-axis-width" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Axis Width</dt><dd>Set the thickness of the axes.</dd></div>
+<div id="param-canvas-axes-arrowhead-size" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Arrowhead Size</dt><dd>Resize the arrowheads.</dd></div>
+<div id="param-canvas-axes-axis-number" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Axis Number</dt><dd>Show numeric labels on the axes.</dd></div>
+<div id="param-canvas-axes-x-number-step-y-number-step" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">X Number Step / Y Number Step</dt><dd>Set label spacing independently on each axis. Increase it if numbers overlap.</dd></div>
+<div id="param-canvas-axes-number-size" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Number Size</dt><dd>Set the size of the axis labels.</dd></div>
+<div id="param-canvas-axes-number-font" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Number Font</dt><dd>Choose the typeface for the axis labels.</dd></div>
+<div id="param-canvas-axes-font-style" data-group="Canvas · Axes"><dt data-group="Canvas · Axes">Font Style</dt><dd>Select an available style of the axis font.</dd></div>
 </dl></section><section class="param-group"><h3 id="param-canvas-grid">Grid</h3><dl>
-<div id="param-canvas-grid-grid" data-group="Canvas · Grid"><dt>Grid</dt><dd>Show grid lines behind the graph.</dd></div>
-<div id="param-canvas-grid-grid-step-x-grid-step-y" data-group="Canvas · Grid"><dt>Grid Step X / Grid Step Y</dt><dd>X spaces the vertical lines and Y spaces the horizontal lines.</dd></div>
-<div id="param-canvas-grid-grid-color" data-group="Canvas · Grid"><dt>Grid Color</dt><dd>Set the grid color and opacity.</dd></div>
+<div id="param-canvas-grid-grid" data-group="Canvas · Grid"><dt data-group="Canvas · Grid">Grid</dt><dd>Show grid lines behind the graph.</dd></div>
+<div id="param-canvas-grid-grid-step-x-grid-step-y" data-group="Canvas · Grid"><dt data-group="Canvas · Grid">Grid Step X / Grid Step Y</dt><dd>X spaces the vertical lines and Y spaces the horizontal lines.</dd></div>
+<div id="param-canvas-grid-grid-color" data-group="Canvas · Grid"><dt data-group="Canvas · Grid">Grid Color</dt><dd>Set the grid color and opacity.</dd></div>
 </dl></section><section class="param-group"><h3 id="param-canvas-background">Background</h3><dl>
-<div id="param-canvas-background-transparent" data-group="Canvas · Background"><dt>Transparent</dt><dd>Use a transparent background to show the track below.</dd></div>
-<div id="param-canvas-background-background-color" data-group="Canvas · Background"><dt>Background Color</dt><dd>Choose background color and opacity when Transparent is off.</dd></div>
-</dl></section></details><details class="param-section"><summary><h2 id="tab-advanced">Advanced</h2><svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-advanced"><dl>
-<div id="param-advanced-region-resolution-long-edge" data-group="Advanced"><dt>Region Resolution (long edge)</dt><dd>Set the sampling resolution along the longer edge. Higher values refine boundaries but take longer.</dd></div>
-<div id="param-advanced-curve-samples" data-group="Advanced"><dt>Curve Samples</dt><dd>Increase the number of sampled points if the curve looks angular.</dd></div>
-<div id="param-advanced-region-t-samples-region-s-samples" data-group="Advanced"><dt>Region t Samples / Region s Samples</dt><dd>Set sampling density along t and s independently for a parametric region.</dd></div>
+<div id="param-canvas-background-transparent" data-group="Canvas · Background"><dt data-group="Canvas · Background">Transparent</dt><dd>Use a transparent background to show the track below.</dd></div>
+<div id="param-canvas-background-background-color" data-group="Canvas · Background"><dt data-group="Canvas · Background">Background Color</dt><dd>Choose background color and opacity when Transparent is off.</dd></div>
+</dl></section></details><details class="param-section"><summary><h2 id="tab-advanced">Advanced</h2><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><section class="param-group" id="param-advanced"><dl>
+<div id="param-advanced-region-resolution-long-edge" data-group="Advanced"><dt data-group="Advanced">Region Resolution (long edge)</dt><dd>Set the sampling resolution along the longer edge. Higher values refine boundaries but take longer.</dd></div>
+<div id="param-advanced-curve-samples" data-group="Advanced"><dt data-group="Advanced">Curve Samples</dt><dd>Increase the number of sampled points if the curve looks angular.</dd></div>
+<div id="param-advanced-region-t-samples-region-s-samples" data-group="Advanced"><dt data-group="Advanced">Region t Samples / Region s Samples</dt><dd>Set sampling density along t and s independently for a parametric region.</dd></div>
 </dl></section></details></details><h2 id="related">Related pages</h2>
         <ul>
           <li>
@@ -204,6 +228,13 @@
           </li>
           <li>
             <a href="mathmotiongraph-faq.html">MathMotionGraph FAQ</a>
+          </li>
+          <li>
+            <a href="https://youtu.be/MvySkQBW2us">How to plot math graphs on the Edit page in DaVinci Resolve</a>
+            (opens YouTube; Japanese video).
+          </li>
+          <li>
+            <a href="https://soyorica.booth.pm/items/8964143">BOOTH product page</a>
           </li>
         </ul>
     </article>
